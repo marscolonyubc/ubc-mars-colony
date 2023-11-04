@@ -1,0 +1,58 @@
+* {
+    font-family: 'Noto Sans', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    height: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 256px;
+}
+
+.text-part{
+    width: 50%;
+}
+
+.main-title{
+    font-size: 64px;
+}
+
+.main-description{
+    padding-top: 10px;
+    font-size: 1.75rem;
+}
+
+.container .hero-swiper{
+    position: absolute;
+    width: 100%;
+    z-index: -5;
+    height: 100%;
+}
+
+.swiper-slide.image-hero{
+    background: rgba(21, 2, 2, 0.49);
+    background-image: url("images/hero-carousel/1.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-blend-mode: saturation;
+    background-repeat: no-repeat;
+}
+

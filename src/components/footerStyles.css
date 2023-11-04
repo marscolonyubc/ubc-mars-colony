@@ -1,0 +1,8 @@
+.footerFlex {
+  flex-direction: row;
+}
+@media only screen and (max-width: 600px) {
+  .footerFlex {
+    flex-direction: column;
+  }
+}
