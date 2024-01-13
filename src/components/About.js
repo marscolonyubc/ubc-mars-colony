@@ -1,5 +1,4 @@
 import React from "react";
-
 import iac from "../images/iac.jpg";
 import pastCompetion2 from "../images/pastCompetion2.png";
 import pastCompetion3 from "../images/pastCompetion3.jpg";
@@ -84,7 +83,7 @@ const About = () => {
                 className="mt-16 text-center font-medium w-full"
                 style={{ color: "#a83939", fontWeight: 700 }}
               >
-                Past Competions
+                Past Competitons
               </h3>
               <div className="row mt-4">
                 <div className="col-lg-4 justify-center">

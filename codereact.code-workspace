@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"name": ".idea",
+			"path": "../../../Downloads/marscolony-master/.idea"
+		},
+		{
+			"name": "mars_colony",
+			"path": "."
+		},
+		{
+			"name": "public",
+			"path": "../../../Downloads/marscolony-master/public"
+		},
+		{
+			"name": "react-multilevel-dropdown-menu",
+			"path": "../../../Downloads/marscolony-master/react-multilevel-dropdown-menu"
+		},
+		{
+			"name": "src",
+			"path": "../../../Downloads/marscolony-master/src"
+		}
+	],
+	"settings": {}
+}
