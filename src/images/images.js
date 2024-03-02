@@ -23,7 +23,7 @@ const IMAGES = {
     sponsor_10: require('./Sponsors/Misumi_logo.png'),
     sponsor_11: require('./Sponsors/Protocase_logo.png'),
     sponsor_12: require('./Sponsors/EGBC_logo.png'),
-    navLogo: require('./Mars_Colony_Logo_White.png'),
+    navLogo: require('./newLogo.png'),
     sabatierImg: require('./sabatier-img.png'),
     farmingImg: require('./plantThingy.jpg'),
     heliosImg: require('./helios.jpg'),

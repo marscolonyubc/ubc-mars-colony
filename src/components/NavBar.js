@@ -19,11 +19,11 @@ const NavBar = (props) => {
             <Navbar key={expand} expand={expand} className="mb-3 p-3 justify-center"
                     fixed={"top"} variant={"dark"} bg={"dark"}>
               <Container fluid>
-                <Navbar.Brand href="/" className="nav-brand">
+                {/* <Navbar.Brand href="/" className="nav-brand"> */}
                     <img src={IMAGES.navLogo} className="nav-logo" alt="logo" />
 
-                    <h2 className="navbar-logo">UBC MARS COLONY</h2>
-                </Navbar.Brand>
+                    {/* <h2 className="navbar-logo">UBC MARS COLONY</h2> */}
+                {/* </Navbar.Brand> */}
                 <Navbar.Toggle aria-controls={`offcanvasNavbar-expand-${expand}`} />
                 <Navbar.Offcanvas
                     id={`offcanvasNavbar-expand-${expand}`}
@@ -31,9 +31,9 @@ const NavBar = (props) => {
                     placement="end"
                 >
                   <Offcanvas.Header closeButton>
-                    <Offcanvas.Title id={`offcanvasNavbarLabel-expand-${expand}`}>
-                      UBC Mars Colony
-                    </Offcanvas.Title>
+                    {/* <Offcanvas.Title id={`offcanvasNavbarLabel-expand-${expand}`}> */}
+                      {/* UBC Mars Colony */}
+                    {/* </Offcanvas.Title> */}
                   </Offcanvas.Header>
                   <Offcanvas.Body>
                       <Nav className="align-items-center gap-5 justify-content-end flex-grow-1 pe-3">
@@ -55,10 +55,10 @@ const NavBar = (props) => {
 
                           {/*Uncomment these shit when recruitment opens and change
                           the link as well as the one found in HomeTextPart*/}
-                          {/*<ApplyButton*/}
-                          {/*        text={"Apply"}*/}
-                          {/*        target_link={*/}
-                          {/*            "https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"}/>*/}
+                          <ApplyButton
+                             text={"Apply"}
+                                 target_link=
+                                     "https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"/>
                       </Nav>
 
 
