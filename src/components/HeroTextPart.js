@@ -12,6 +12,8 @@ function HeroTextPart(props) {
                 <h1 className='hero-title'>UBC MARS COLONY</h1>
             </div>
             <Socials/>
+            
+            {/* //uncomment */}
             {/*<div className="button-area">*/}
             {/*    <CustomButton target={"_blank"} target_link={"https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"} text={"Apply Now!"} color={""}/>*/}
             {/*</div>*/}

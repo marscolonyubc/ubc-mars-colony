@@ -45,7 +45,7 @@ function App() {
     setLoading(true);
     setTimeout(() => {
       setLoading(false);
-    }, 1600);
+    }, 1200);
   }, []);
 
   const [currentTheme] = useState("light");

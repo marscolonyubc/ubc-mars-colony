@@ -53,12 +53,12 @@ const NavBar = (props) => {
                           <Nav.Link href="/sponsors"
                                     className="coolLink">Sponsors</Nav.Link>
 
-                          {/*Uncomment these shit when recruitment opens and change
+                          {/*Uncomment these  when recruitment opens and change
                           the link as well as the one found in HomeTextPart*/}
-                          <ApplyButton
+                          {/* <ApplyButton
                              text={"Apply"}
                                  target_link=
-                                     "https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"/>
+                                     "https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"/> */}
                       </Nav>
 
 

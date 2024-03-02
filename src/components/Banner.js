@@ -50,7 +50,7 @@ const Banner = (props) => {
             </ul>
           </div>
           <ul class={`sub-menu ${subMenuOpen === 0 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               No. We consider people from all backgrounds, the most important
               requirement is an eagerness to learn!
             </li>
@@ -81,7 +81,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 1 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               No. We are a passionate group of volunteers.
             </li>
           </ul>
@@ -110,7 +110,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 2 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               Yes, first years are welcome to apply, there are first years who
               successfully join UBC Mars Colony every year.
             </li>
@@ -140,7 +140,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 3 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               We have 2 recruitment sessions, one in September and the other in
               January. But we are always accepting applications. Please feel
               free to send to ubcmarscolony.@gmail.com
@@ -204,7 +204,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 5 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item ">
+            <li style={{ fontSize: 15 }} class="menu-item ">
               We have around 30 members in our whole team divided into smaller
               sub-teams.
             </li>
@@ -234,7 +234,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 6 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               No. Although we do share some facilities with UBC Rocket, we are
               completely separate organizations.
             </li>
@@ -294,7 +294,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 8 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               The available opportunities are always changing, so please check
               back often on our social media and website.
             </li>
