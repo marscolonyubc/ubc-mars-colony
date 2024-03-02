@@ -1,5 +1,7 @@
 // react
 import React, { useState, useEffect } from "react";
+// Using ES6 import syntax
+import 'normalize.css/normalize.css';
 
 // components
 import Navbar from "./components/NavBar";
@@ -14,7 +16,6 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import {
   BrowserRouter as Router,
   Route,
-  Switch,
   Routes,
 } from "react-router-dom";
 // styles
@@ -47,7 +48,7 @@ function App() {
     }, 1600);
   }, []);
 
-  const [currentTheme, setCurrentTheme] = useState("light");
+  const [currentTheme] = useState("light");
 
   //  useEffect(() => {
   //   const timer = setTimeout(() => {

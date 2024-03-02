@@ -3,7 +3,7 @@
     display: flex;
     height: 90%;
     flex-direction: column;
-    justify-content: end;
+    justify-content: flex-end;
     color: #F5F5F5;
 
 }

@@ -3,6 +3,9 @@ import ReactDOM from 'react-dom';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+// Using ES6 import syntax
+import 'normalize.css/normalize.css';
+
 
 ReactDOM.render(
   <React.StrictMode>
