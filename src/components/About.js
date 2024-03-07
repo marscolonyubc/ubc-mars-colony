@@ -118,10 +118,10 @@ const About = () => {
               <div className="container">
                 <div className="row">
                   <div className="col-md-12">
-                    <div className="main-title text-center wow fadeIn">
+                    <div className="text-center wow fadeIn">
                       <h3
                         className="text-center font-medium w-full"
-                        style={{ color: "#a83939", fontWeight: 700 }}
+                        style={{ color: "#a83939", fontWeight: 700, }}
                       >
                         Values
                       </h3>
