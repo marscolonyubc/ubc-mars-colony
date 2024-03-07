@@ -135,6 +135,10 @@ html {
   font-size: 20px;
 }
 
+.offcanvas.offcanvas-end {
+  width: 50%;
+}
+
 
 @media screen and (max-width: 767px) {
   .coolLink {
@@ -144,6 +148,11 @@ html {
   .coolLink:after {
     background: black !important;
   }
+
+  .offcanvas.offcanvas-end {
+    width: 50%;
+  }
+
 }
 
 
