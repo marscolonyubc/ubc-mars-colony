@@ -15,6 +15,10 @@
   padding: 10px;
 }
 
+.submenu-headings {
+  font-size: 17px;
+}
+
 .submenu-list ul {
   margin: 0px;
   padding: 0px;
