@@ -4,12 +4,12 @@ import React, { useState, useEffect } from "react";
 import 'normalize.css/normalize.css';
 
 // components
-import Navbar from "./components/NavBar";
-import Spinner from "./components/Spinner";
-import Home from "./components/Home";
-import Projects from "./components/Projects";
-import About from "./components/About";
-import Sponserships from "./components/Sponserships";
+import Navbar from "./components//Nav Bar/NavBar";
+import Spinner from "./components/Spinner/Spinner";
+import Home from "./components//Home Page/Home";
+import Projects from "./components/Projects/Projects";
+import About from "./components/About Us/About";
+import Sponserships from "./components/Sponsorships/Sponserships";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 // react-router
@@ -25,11 +25,11 @@ import { ThemeProvider } from "styled-components";
 import { GlobalStyle } from "../src/styles";
 import "../src/styles.css";
 import "./App.css";
-import SabatierPage from "./components/SabatierPage";
-import FarmingPage from "./components/FarmingPage";
-import AirlockPage from "./components/AirlockPage";
-import HeliosPage from "./components/HeliosPage";
-import MarsChamber from "./components/MarsChamber";
+import SabatierPage from "./components/Projects/Sub Projects/SabatierPage";
+import FarmingPage from "./components/Projects/Sub Projects/FarmingPage";
+import AirlockPage from "./components/Projects/Sub Projects/AirlockPage";
+import HeliosPage from "./components/Projects/Sub Projects/HeliosPage";
+import MarsChamber from "./components/Projects/Sub Projects/MarsChamber";
 
 const theme = {
   light: {
