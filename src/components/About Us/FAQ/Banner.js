@@ -26,7 +26,7 @@ const Banner = (props) => {
         >
           <div>
             <ul>
-              <li>
+              <li className="submenu-headings">
                 <Link
                   to="#"
                   onClick={() => toggleMenu(0)}
@@ -66,7 +66,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(1)}
@@ -95,7 +95,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(2)}
@@ -125,7 +125,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(3)}
@@ -156,7 +156,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(4)}
@@ -171,7 +171,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 4 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item ">
+            <li style={{ fontSize: 15 }} class="menu-item ">
               “Yes. However, this is limited to non-hands on activities. This is
               because UBC APSC is not able to grant the same safety insurance
               which typical UBC student members receive after their training.
@@ -189,7 +189,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(5)}
@@ -219,7 +219,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(6)}
@@ -249,7 +249,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(7)}
@@ -264,7 +264,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul class={`sub-menu ${subMenuOpen === 7 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 20 }} class="menu-item">
+            <li style={{ fontSize: 15 }} class="menu-item">
               We have 5 hour minimum commitment in-person for general team
               members every Saturday.
             </li>
@@ -279,7 +279,7 @@ const Banner = (props) => {
           className="submenu-list col-xl-5 col-lg-5 my-2"
         >
           <ul>
-            <li>
+            <li className="submenu-headings">
               <Link
                 to="#"
                 onClick={() => toggleMenu(8)}
