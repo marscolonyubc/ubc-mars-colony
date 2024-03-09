@@ -5,7 +5,7 @@ import pastCompetion3 from "../../images/pastCompetion3.jpg";
 import Team from "../../images/MicrosoftTeams-image (1).png";
 import IMAGES from "../../images/images.js";
 import TeamMembers from "./TeamMembers.js";
-import quotes from "../quotes.png";
+import quotes from "../../images/quotes.png";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import "./About.css";
