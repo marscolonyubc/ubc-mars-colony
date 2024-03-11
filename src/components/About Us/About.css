@@ -16,6 +16,11 @@ video {
   min-width: 100% !important;
 }
 
+.about-flexbox {
+  display: flex;
+  flex-direction: column;
+}
+
 .auction-card {
   margin-bottom: 25px;
 }

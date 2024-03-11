@@ -47,13 +47,13 @@ const About = () => {
 
       <div className="w-full flex justify-center">
         <div className="w-9/12">
+          <div className="about-flexbox">
           <h3
             className="mt-16 text-center font-medium w-full"
             style={{ color: "#a83939", fontWeight: 700 }}
           >
             Our Mission
           </h3>
-          <p className="text-left w-full">
             <div
               style={{
                 borderLeft: "4px solid #A83939",
@@ -76,7 +76,7 @@ const About = () => {
                 />
               </span>
             </div>
-
+          </div>
             <a style={{ color: "#a83939" }} target="_blank" rel="noreferrer">
               {" "}
               <h3
@@ -112,7 +112,6 @@ const About = () => {
                 </div>
               </div>
             </a>
-          </p>
           <div id="skill">
             <div className="skill-main">
               <div className="container">
