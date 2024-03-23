@@ -1,4 +1,4 @@
-.about-informations{
+.about-informations {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -7,7 +7,7 @@
     height: 100vh;
 }
 
-.about-title{
+.about-title {
     display: flex;
     gap: 5rem;
     width: 90%;
@@ -15,25 +15,49 @@
     justify-content: center;
 }
 
-.big-title{
+.big-title {
     font-size: 5rem;
     text-align: right;
 }
 
-.about-photo{
+.about-photo {
     width: 400px;
     height: 250px;
     object-fit: cover;
 }
 
-.about-desc{
+.about-desc {
     text-align: center;
     width: 57%;
     padding: 1rem;
 }
 
-.sliding-img{
+.sliding-img {
     width: 511px;
     height: 300px;
     object-fit: cover;
+}
+
+@media screen and (max-width: 780px) {
+    .about-title {
+        gap: 2rem;
+    }
+
+    .big-title {
+        font-size: 3.5rem;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .about-title {
+        gap: 1.5rem;
+    }
+
+    .sliding-img {
+        width: 400px;
+    }
+
+    .big-title {
+        font-size: 2.5rem;
+    }
 }
