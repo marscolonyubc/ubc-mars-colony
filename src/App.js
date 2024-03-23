@@ -40,12 +40,22 @@ const theme = {
 
 
 function App() {
-  const [loading, setLoading] = useState(false);
+  // const [loading, setLoading] = useState(false);
+  // useEffect(() => {
+  //   setLoading(true);
+  //   setTimeout(() => {
+  //     setLoading(false);
+  //   }, 1200);
+  // }, []);
+
+  const [loading, setLoading] = useState(true);
+
   useEffect(() => {
-    setLoading(true);
-    setTimeout(() => {
+    const timeoutId = setTimeout(() => {
       setLoading(false);
-    }, 1200);
+    }, 12000000);
+
+    return () => clearTimeout(timeoutId);
   }, []);
 
   const [currentTheme] = useState("light");
@@ -78,7 +88,7 @@ function App() {
               <Route path="/farming" element={<FarmingPage />} />
               <Route path="/airlock" element={<AirlockPage />} />
               <Route path="/helios" element={<HeliosPage />} />
-              <Route path="/chamber" element={<MarsChamber/>} />
+              <Route path="/chamber" element={<MarsChamber />} />
             </Routes>
           </ThemeProvider>
         )}
