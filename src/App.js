@@ -1,7 +1,7 @@
 // react
 import React, { useState, useEffect } from "react";
 // Using ES6 import syntax
-import 'normalize.css/normalize.css';
+import "normalize.css/normalize.css";
 
 // components
 import Navbar from "./components//Nav Bar/NavBar";
@@ -13,11 +13,7 @@ import Sponserships from "./components/Sponsorships/Sponserships";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 // react-router
-import {
-  BrowserRouter as Router,
-  Route,
-  Routes,
-} from "react-router-dom";
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 // styles
 
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -38,7 +34,6 @@ const theme = {
   },
 };
 
-
 function App() {
   // const [loading, setLoading] = useState(false);
   // useEffect(() => {
@@ -53,7 +48,7 @@ function App() {
   useEffect(() => {
     const timeoutId = setTimeout(() => {
       setLoading(false);
-    }, 12000000);
+    }, 1200);
 
     return () => clearTimeout(timeoutId);
   }, []);
