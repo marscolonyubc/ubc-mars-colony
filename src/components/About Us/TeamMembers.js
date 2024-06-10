@@ -120,7 +120,7 @@ export default function TeamMembers() {
               <div className="team-card">
                 <div className="team-member-img">
                   <img
-                    src={require("../../images/Justin_Headshot_Square.jpeg")}
+                    src={require("../../images/Justin_Headshot_Square.jpeg")} //TODO::
                     alt="Image"
                     className="img-fluid"
                   />
@@ -130,14 +130,17 @@ export default function TeamMembers() {
                       <li></li>
 
                       <li>
-                        <a target="_blank" href="mailto:jng2002@student.ubc.ca">
+                        <a
+                          target="_blank"
+                          href="mailto:corashao@student.ubc.ca"
+                        >
                           <i className="fa fa-envelope"></i>
                         </a>
                       </li>
                       <li>
                         <a
                           target="_blank"
-                          href="https://ca.linkedin.com/in/ngjstn"
+                          href="https://ca.linkedin.com/in/ngjstn" //TODO::
                         >
                           <i className="fa-brands fa-linkedin-in"></i>
                         </a>
@@ -156,24 +159,21 @@ export default function TeamMembers() {
                 <div className="team-member-img">
                   <img
                     className="img-fluid"
-                    src={require("../../images/Caleb_Headshot.png")}
+                    src={require("../../images/Caleb_Headshot.png")} //TODO::
                     alt="Image"
                   />
                   <div className="member-social">
                     <i className="fa-solid fa-share-nodes"></i>
                     <ul className="social-profile list-style style1">
                       <li>
-                        <a
-                          target="_blank"
-                          href="mailto:creynard@student.ubc.ca"
-                        >
+                        <a target="_blank" href="mailto:hsnow@student.ubc.ca">
                           <i className="fa fa-envelope"></i>
                         </a>
                       </li>
                       <li>
                         <a
                           target="_blank"
-                          href="https://ca.linkedin.com/in/calebreynard"
+                          href="https://ca.linkedin.com/in/calebreynard" //TODO::
                         >
                           <i className="fa-brands fa-linkedin-in"></i>
                         </a>
@@ -233,16 +233,13 @@ export default function TeamMembers() {
                 <div className="team-member-img">
                   <img
                     className="img-fluid"
-                    src={require("../../images/Douglas_Headshot_Square.jpeg")}
+                    src={require("../../images/Douglas_Headshot_Square.jpeg")} //TODO::
                   />
                   <div className="member-social">
                     <i className="fa-solid fa-share-nodes"></i>
                     <ul className="social-profile list-style style1">
                       <li>
-                        <a
-                          target="_blank"
-                          href="mailto:dzhu2003@student.ubc.ca"
-                        >
+                        <a target="_blank" href="mailto:iabro@student.ubc.ca">
                           <i className="fa fa-envelope"></i>
                         </a>
                       </li>
@@ -250,7 +247,7 @@ export default function TeamMembers() {
                       <li>
                         <a
                           target="_blank"
-                          href="https://ca.linkedin.com/in/douglas-zhu-518a3a268"
+                          href="https://ca.linkedin.com/in/douglas-zhu-518a3a268" //TODO::
                         >
                           <i className="fa-brands fa-linkedin-in"></i>
                         </a>
