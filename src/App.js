@@ -1,7 +1,7 @@
 // react
 import React, { useState, useEffect } from "react";
 // Using ES6 import syntax
-import 'normalize.css/normalize.css';
+import "normalize.css/normalize.css";
 
 // components
 import Navbar from "./components//Nav Bar/NavBar";
@@ -13,11 +13,7 @@ import Sponserships from "./components/Sponsorships/Sponserships";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 // react-router
-import {
-  BrowserRouter as Router,
-  Route,
-  Routes,
-} from "react-router-dom";
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 // styles
 
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -38,14 +34,23 @@ const theme = {
   },
 };
 
-
 function App() {
-  const [loading, setLoading] = useState(false);
+  // const [loading, setLoading] = useState(false);
+  // useEffect(() => {
+  //   setLoading(true);
+  //   setTimeout(() => {
+  //     setLoading(false);
+  //   }, 1200);
+  // }, []);
+
+  const [loading, setLoading] = useState(true);
+
   useEffect(() => {
-    setLoading(true);
-    setTimeout(() => {
+    const timeoutId = setTimeout(() => {
       setLoading(false);
     }, 1200);
+
+    return () => clearTimeout(timeoutId);
   }, []);
 
   const [currentTheme] = useState("light");
@@ -78,7 +83,7 @@ function App() {
               <Route path="/farming" element={<FarmingPage />} />
               <Route path="/airlock" element={<AirlockPage />} />
               <Route path="/helios" element={<HeliosPage />} />
-              <Route path="/chamber" element={<MarsChamber/>} />
+              <Route path="/chamber" element={<MarsChamber />} />
             </Routes>
           </ThemeProvider>
         )}
