@@ -7,6 +7,7 @@ import Spon from "../../Assets/SponsorshipGuide22-23v2.pdf";
 import Contacts from "../Extras/Contacts";
 import data from "bootstrap/js/src/dom/data";
 import { useEffect, useState } from "react";
+import CustomButton from "../Extras/CustomButton.js";
 
 async function fetchSponsors() {
   let data = await fetch(
@@ -94,25 +95,25 @@ function Sponserships() {
         <p className="text-start w-9/12">
           Thank you! We rely heavily on the support to industry and community
           partners like all those listed on this page. Their generosity has
-          allowed us to achieve more that any of us thought possible. Click here
-          for our{" "}
-          <span style={{ fontWeight: "bold" }}>
-            <a style={{ color: "#a83939" }} href={Spon} target="_blank">
-              Sponsorship Guide
-            </a>
-          </span>{" "}
-          or ready to make a difference?{" "}
-          <span style={{ fontWeight: "bold" }}>
-            <a
-              style={{ color: "#a83939" }}
-              href="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Click here to sponsor us now
-            </a>
-          </span>
+          allowed us to achieve more that any of us thought possible.
         </p>
+      </div>
+
+      <div className="flex justify-center content-center">
+        <CustomButton
+          text={"Sponsorship Guide"}
+          color={"red"}
+          target_link={Spon}
+          className="!w-[200px] !mr-4"
+        />
+        <CustomButton
+          text={"Sponsor us now"}
+          color={"red"}
+          target_link={
+            "https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316"
+          }
+          className="!w-[200px] !ml-4"
+        />
       </div>
 
       <div
