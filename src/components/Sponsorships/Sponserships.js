@@ -6,18 +6,19 @@ import IMAGES from "../../images/images.js";
 import Spon from "../../Assets/SponsorshipGuide22-23v2.pdf";
 import Contacts from "../Extras/Contacts";
 import data from "bootstrap/js/src/dom/data";
-import {useEffect, useState} from "react";
+import { useEffect, useState } from "react";
 
 async function fetchSponsors() {
-    let data = await fetch("https://script.google.com/macros/s/AKfycbyD8Z9zH5mi6r7QQYfVKrW_2mamsVsaJCho956BGWJL0I-gYhsnHp56OrJ9TGxiDnBvzw/exec");
-    let finalized = data.json();
-    return finalized;
+  let data = await fetch(
+    "https://script.google.com/macros/s/AKfycbyD8Z9zH5mi6r7QQYfVKrW_2mamsVsaJCho956BGWJL0I-gYhsnHp56OrJ9TGxiDnBvzw/exec"
+  );
+  let finalized = data.json();
+  return finalized;
 }
 
-
 function Sponserships() {
-    // let sponsors = fetchSponsors();
-    const card = [
+  // let sponsors = fetchSponsors();
+  const card = [
     {
       img: IMAGES.sponsor_1,
     },
@@ -54,28 +55,28 @@ function Sponserships() {
     {
       img: IMAGES.sponsor_12,
     },
-    ];
+  ];
 
-    const [sponsorsData, setSponsorsData] = useState([]);
+  const [sponsorsData, setSponsorsData] = useState([]);
 
-    useEffect(() => {
-        fetchData();
-    }, []);
+  useEffect(() => {
+    fetchData();
+  }, []);
 
-    const fetchData = async () => {
-        try {
-            const data = await fetchSponsors();
-            if (Array.isArray(data.data)) {
-                setSponsorsData(data.data);
-            } else {
-                console.log(data);
-            }
-        } catch (error) {
-            console.error(error);
-        }
-    };
+  const fetchData = async () => {
+    try {
+      const data = await fetchSponsors();
+      if (Array.isArray(data.data)) {
+        setSponsorsData(data.data);
+      } else {
+        console.log(data);
+      }
+    } catch (error) {
+      console.error(error);
+    }
+  };
 
-    return (
+  return (
     <>
       <div class="containerr">
         <img src={Marsbg} className="h-[400px] w-full mt-16 stretch" />
@@ -94,9 +95,13 @@ function Sponserships() {
           Thank you! We rely heavily on the support to industry and community
           partners like all those listed on this page. Their generosity has
           allowed us to achieve more that any of us thought possible. Click here
-            for our <span style={{ fontWeight: "bold" }}><a style={{ color: "#a83939" }}
-                             href={Spon}
-        target="_blank">Sponsorship Guide</a></span> or ready to make a difference?{" "}
+          for our{" "}
+          <span style={{ fontWeight: "bold" }}>
+            <a style={{ color: "#a83939" }} href={Spon} target="_blank">
+              Sponsorship Guide
+            </a>
+          </span>{" "}
+          or ready to make a difference?{" "}
           <span style={{ fontWeight: "bold" }}>
             <a
               style={{ color: "#a83939" }}
@@ -119,7 +124,7 @@ function Sponserships() {
       >
         <div style={{ width: "60%" }}>
           <Box
-            className="mt-10 justify-center "
+            className="mt-10 justify-center"
             sx={{
               display: "flex",
               flexWrap: "wrap",
@@ -129,11 +134,12 @@ function Sponserships() {
                 height: 200,
                 borderRadius: 2,
               },
+              justifyContent: "center",
             }}
           >
-              {sponsorsData.map((sponsor) => (
-                  <SponserShipCards imgPath={sponsor.logo} link={sponsor.link}/>
-              ))}
+            {sponsorsData.map((sponsor) => (
+              <SponserShipCards imgPath={sponsor.logo} link={sponsor.link} />
+            ))}
             {/*{sponsors.then().data.map((item) => (*/}
             {/*    <h1>{item}</h1>*/}
             {/*  // <SponserShipCards imgPath={item?.img} link={item.} />*/}
@@ -153,6 +159,6 @@ function Sponserships() {
         © 2023 Copyright: UBCmarscolony.com
       </div>
     </>
-    );
+  );
 }
 export default Sponserships;
