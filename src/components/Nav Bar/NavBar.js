@@ -61,7 +61,7 @@ const NavBar = (props) => {
                           the link as well as the one found in HomeTextPart*/}
                   <ApplyButton
                     text={"Apply"}
-                    target_link="https://ubc.ca1.qualtrics.com/jfe/form/SV_4MWLzMTPxXDgm34"
+                    target_link="https://ubc.ca1.qualtrics.com/jfe/form/SV_3PBKBRVXDZrtnvw"
                   />
                 </Nav>
               </Offcanvas.Body>
