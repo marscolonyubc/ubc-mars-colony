@@ -83,7 +83,7 @@ export default function TeamMembers() {
               </div>
             </div>
 
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -115,8 +115,8 @@ export default function TeamMembers() {
                   <span>Operations Lead</span>
                 </div>
               </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            </div> */}
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -153,8 +153,8 @@ export default function TeamMembers() {
                   <span>Elec Lead</span>
                 </div>
               </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            </div> */}
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -186,8 +186,8 @@ export default function TeamMembers() {
                   <span>Chem Lead</span>
                 </div>
               </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            </div> */}
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -200,16 +200,12 @@ export default function TeamMembers() {
                       <li>
                         <a
                           target="_blank"
-                          href="mailto:caseyek@student.ubc.ca
-"
-                        >
+                          href="mailto:caseyek@student.ubc.ca">
                           <i className="fa fa-envelope"></i>
                         </a>
                       </li>
                       <li>
-                        {/* <a target="_blank" href="https://twitter.com/">
-                          <i class="fa-brands fa-twitter"></i>
-                        </a> */}
+
                       </li>
                       <li>
                         <a
@@ -227,8 +223,8 @@ export default function TeamMembers() {
                   <span> Mech Lead</span>
                 </div>
               </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            </div> */}
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -260,6 +256,38 @@ export default function TeamMembers() {
                   <span> Mech Lead</span>
                 </div>
               </div>
+            </div> */}
+          </div>
+        </div>
+        <div className="flex flex-wrap flex-[15%] flex-row gap-8 justify-center">
+          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
+            <div className="team-member-imfo mt-10">
+              <h3>Thanooshan </h3>
+              <span> Operatoins Lead</span>
+            </div>
+          </div>
+          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
+            <div className="team-member-imfo mt-10">
+              <h3>Cora </h3>
+              <span> Elec Lead</span>
+            </div>
+          </div>
+          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
+            <div className="team-member-imfo mt-10">
+              <h3>Heidi </h3>
+              <span> Chem Lead</span>
+            </div>
+          </div>
+          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
+            <div className="team-member-imfo mt-10">
+              <h3>Casey </h3>
+              <span> Mech Lead</span>
+            </div>
+          </div>
+          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
+            <div className="team-member-imfo mt-10">
+              <h3>Ibaad </h3>
+              <span> Mech Lead</span>
             </div>
           </div>
         </div>
