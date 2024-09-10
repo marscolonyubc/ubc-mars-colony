@@ -46,7 +46,7 @@ export default function TeamMembers() {
               </div>
             </div>
 
-            <div className="col-xl-3 col-lg-4 col-md-6">
+            {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
@@ -80,8 +80,8 @@ export default function TeamMembers() {
                   <h3>Caleb </h3>
                   <span> Captain</span>
                 </div>
-              </div>
-            </div>
+              </div> */}
+            {/* </div> */}
 
             {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
@@ -262,8 +262,8 @@ export default function TeamMembers() {
         <div className="flex flex-wrap flex-[15%] flex-row gap-8 justify-center">
           <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
             <div className="team-member-imfo mt-10">
-              <h3>Thanooshan </h3>
-              <span> Operatoins Lead</span>
+              <h3>Harshit </h3>
+              <span> Operations Lead</span>
             </div>
           </div>
           <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
@@ -276,12 +276,6 @@ export default function TeamMembers() {
             <div className="team-member-imfo mt-10">
               <h3>Heidi </h3>
               <span> Chem Lead</span>
-            </div>
-          </div>
-          <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
-            <div className="team-member-imfo mt-10">
-              <h3>Casey </h3>
-              <span> Mech Lead</span>
             </div>
           </div>
           <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
