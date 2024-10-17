@@ -7,10 +7,6 @@ function Statistics(props) {
         <div className="statistics-container">
             <Row className="statistics-row1">
                 <Col>
-                    <h1 className="statistics-number">100+</h1>
-                    <h1 className="statistics-number">Applicants</h1>
-                </Col>
-                <Col>
                     <h1 className="statistics-number">23</h1>
                     <h1 className="statistics-number">Members</h1>
                 </Col>
