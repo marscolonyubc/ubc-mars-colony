@@ -10,6 +10,7 @@ import Home from "./components//Home Page/Home";
 import Projects from "./components/Projects/Projects";
 import About from "./components/About Us/About";
 import Sponserships from "./components/Sponsorships/Sponserships";
+import News from "./components/News/News";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 // react-router
@@ -78,6 +79,7 @@ function App() {
               <Route path="/projects" element={<Projects />} />
               <Route path="/about" element={<About />} />
 
+              <Route path="/news" element={<News />} />
               <Route path="/sponsors" element={<Sponserships />} />
               <Route path="/sabatier" element={<SabatierPage />} />
               <Route path="/farming" element={<FarmingPage />} />
