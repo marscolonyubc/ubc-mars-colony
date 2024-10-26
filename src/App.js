@@ -28,6 +28,8 @@ import AirlockPage from "./components/Projects/Sub Projects/AirlockPage";
 import HeliosPage from "./components/Projects/Sub Projects/HeliosPage";
 import MarsChamber from "./components/Projects/Sub Projects/MarsChamber";
 
+import Article001 from "./components/News/Articles/Article001";
+
 const theme = {
   light: {
     mainColor: "black",
@@ -79,13 +81,15 @@ function App() {
               <Route path="/projects" element={<Projects />} />
               <Route path="/about" element={<About />} />
 
-              <Route path="/news" element={<News />} />
               <Route path="/sponsors" element={<Sponserships />} />
               <Route path="/sabatier" element={<SabatierPage />} />
               <Route path="/farming" element={<FarmingPage />} />
               <Route path="/airlock" element={<AirlockPage />} />
               <Route path="/helios" element={<HeliosPage />} />
               <Route path="/chamber" element={<MarsChamber />} />
+
+              <Route path="/news" element={<News />} />
+              <Route path="/temporary-path-name" element={<Article001 />} />
             </Routes>
           </ThemeProvider>
         )}
