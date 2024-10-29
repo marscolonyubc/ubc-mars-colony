@@ -12,7 +12,7 @@ const News = () => {
         <div className="bg-[#f0f0f0]">
             {/* Header */}
             <section className="containerr">
-                <img src={Marsbg} className="h-[400px] w-full mt-16 stretch"/>
+                <img src={Marsbg} alt="" className="h-[400px] w-full mt-16 stretch"/>
 
                 <div className="centered text-6xl">Recent News</div>
             </section>
@@ -21,14 +21,10 @@ const News = () => {
             <section className="article-section">
                 <div>
                     <ArticlePreview link={"temporary-path-name"}
-                                    date={"October 25, 2024"}
-                                    title={"Mars Colony at Careers in Space"}
+                                    date={"October 28, 2024"}
+                                    title={"UBC Mars Colony at Careers in Space"}
                                     imageLink={eventImage1}
                     />
-                    {/* <ArticlePreview link={"temporary-path-name"}
-                                    date={"October 20, 2024"}
-                                    title={"Article Title 1"}
-                    /> */}
                 </div>
             </section>
 

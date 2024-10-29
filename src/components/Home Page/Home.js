@@ -68,8 +68,8 @@ const Home = () => {
 
       <div className="slider-box">
         <SponsorsSlider />
-        <SponsorsSlider direction={"reverse"} />
-        <SponsorsSlider direction={"delayed"} />
+        {/* <SponsorsSlider direction={"reverse"} />
+        <SponsorsSlider direction={"delayed"} /> */}
       </div>
       {/*End about us section*/}
 

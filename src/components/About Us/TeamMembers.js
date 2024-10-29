@@ -1,7 +1,7 @@
 import React from "react";
 import { SiGmail } from "react-icons/si";
-
 import "./TeamMem.css";
+import TeamMember from "./TeamMember";
 
 export default function TeamMembers() {
   return (
@@ -9,42 +9,12 @@ export default function TeamMembers() {
       <>
         <div className="container">
           <div style={{ justifyContent: "center" }} className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6">
-              <div className="team-card">
-                <div className="team-member-img">
-                  <img
-                    className="img-fluid"
-                    src={require("../../images/Douglas_Headshot_Square.jpeg")}
-                  />
-                  <div className="member-social">
-                    <i className="fa-solid fa-share-nodes"></i>
-                    <ul className="social-profile list-style style1">
-                      <li>
-                        <a
-                          target="_blank"
-                          href="mailto:dzhu2003@student.ubc.ca"
-                        >
-                          <i className="fa fa-envelope"></i>
-                        </a>
-                      </li>
-
-                      <li>
-                        <a
-                          target="_blank"
-                          href="https://ca.linkedin.com/in/douglas-zhu-518a3a268"
-                        >
-                          <i className="fa-brands fa-linkedin-in"></i>
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-                <div className="team-member-imfo">
-                  <h3>Douglas </h3>
-                  <span> Captain</span>
-                </div>
-              </div>
-            </div>
+            <TeamMember imageLink={require("../../images/Douglas_Headshot_Square.jpeg")}
+                        email={"mailto:dzhu2003@student.ubc.ca"}
+                        linkedin={"https://ca.linkedin.com/in/douglas-zhu-518a3a268"}
+                        name={"Douglas"}
+                        title={"Captain"}
+            />
 
             {/* <div className="col-xl-3 col-lg-4 col-md-6">
               <div className="team-card">
@@ -272,6 +242,8 @@ export default function TeamMembers() {
               <span> Elec Lead</span>
             </div>
           </div>
+        </div>
+        <div className="flex flex-wrap flex-[15%] flex-row gap-8 justify-center">
           <div className="team-card bg-white shadow-[0_0_25px_rgba(0,0,0,0.09)] h-[10rem] w-[20rem]">
             <div className="team-member-imfo mt-10">
               <h3>Heidi </h3>

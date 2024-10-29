@@ -1,7 +1,6 @@
 import React from "react";
 import Contacts from "../../Extras/Contacts.js";
 import eventImage from "../../../images/articleImages/careers-in-space-open-house.jpeg";
-import {Col, Row} from "react-bootstrap";
 
 const Article001 = () => {
     return (
@@ -19,26 +18,26 @@ const Article001 = () => {
                 <section>
                     <h1>UBC Mars Colony at Careers in Space</h1>
                     <hr></hr>
-                    <h6>Operations Sub-Team • <em>October 25, 2025</em></h6>
+                    <h6>Operations Sub-Team • <em>October 28, 2024</em></h6>
                 </section>
             
                 <figure>
-                    <img src={eventImage} className="event-image"></img>
-                    <figcaption><em>Image caption here. (this is a sample image)</em></figcaption>
+                    <img src={eventImage} className="event-image" alt=""></img>
+                    <figcaption><em>Catch us at this year's Careers in Space event!</em></figcaption>
                 </figure>
 
                 <section>
                     <br></br>
-                    <p>Catch us at the Henry Angus Building on [Date] at the Careers in Space open house! Don't miss this opportunity to meet a few of the team members and take a look at our completed Sabatier Reactor.</p>
-                    <p>Body text! Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc placerat convallis nisi nec consectetur. Aenean scelerisque vel neque et mollis. Phasellus justo sapien, finibus accumsan iaculis eu, consectetur at felis. Mauris dictum ante non bibendum tempor. Aenean placerat blandit libero, at elementum massa imperdiet quis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Morbi quis ante eget tellus imperdiet rutrum venenatis non est. Nulla convallis dolor vel ipsum tincidunt iaculis.</p>
-                    <p>Body text! Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc placerat convallis nisi nec consectetur. Aenean scelerisque vel neque et mollis. Phasellus justo sapien, finibus accumsan iaculis eu, consectetur at felis. Mauris dictum ante non bibendum tempor. Aenean placerat blandit libero, at elementum massa imperdiet quis. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Morbi quis ante eget tellus imperdiet rutrum venenatis non est. Nulla convallis dolor vel ipsum tincidunt iaculis.</p>
+                    <p>Curious about the future of space and eager to explore opportunities in this rapidly growing field? Join UBC Mars Colony and other space-focused student teams at <em>The Rise of Space Commercialization - Careers in Space</em> open house tomorrow, October 29th, in the Henry Angus Building! Hosted by CIM-MES and space teams from across UBC, this event offers an inside look at how commercial space activities are transforming industries, from resource and environmental management to remote health services and to space engineering. </p>
+                    <p>Whether you're an engineering, mining, or business student—or simply have a passion for space—this open house is a fantastic opportunity to connect with experts and discover potential pathways in space commercialization. Learn from industry leaders like Raman Chawla, former ISRO Scientist, and Jeff Plate, CEO of Interstellar Mining, who'll share insights on navigating a career in this innovative sector.</p>
+                    <p>Don't miss this chance to connect, ask questions, and explore how to get involved in space innovation. We hope to see you there!</p>
                     <br></br>
                 </section>
                 
                 <p className="last-updated">----</p>
-                <p className="last-updated"><em>Last Updated: October 25, 2024</em></p>
+                <p className="last-updated"><em>Last Updated: October 28, 2024</em></p>
             </div>
-
+    
             {/* Footer */}
             <section>
                 <div className="contact-us">

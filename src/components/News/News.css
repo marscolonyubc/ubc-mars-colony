@@ -6,7 +6,8 @@
 .article-container {
     margin: auto;
     margin-top: 15px;
-    width: 65%;
+    width: 90%;
+    max-width: 50rem;
     justify-content: center;
     border-radius: 15px;
     height: 100px;
@@ -67,7 +68,9 @@
 .main-content {
     padding-bottom: 4rem;
     margin: auto;
-    width: 60%;
+    width: 90%;
+    max-width: 45rem;
+
 }
 
 .event-image {
