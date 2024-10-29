@@ -89,7 +89,7 @@ function App() {
               <Route path="/chamber" element={<MarsChamber />} />
 
               <Route path="/news" element={<News />} />
-              <Route path="/temporary-path-name" element={<Article001 />} />
+              <Route path="/UBC-Mars-Colony-at-Careers-in-Space" element={<Article001 />} />
             </Routes>
           </ThemeProvider>
         )}
