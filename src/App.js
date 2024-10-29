@@ -10,6 +10,7 @@ import Home from "./components//Home Page/Home";
 import Projects from "./components/Projects/Projects";
 import About from "./components/About Us/About";
 import Sponserships from "./components/Sponsorships/Sponserships";
+import News from "./components/News/News";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 // react-router
@@ -26,6 +27,8 @@ import FarmingPage from "./components/Projects/Sub Projects/FarmingPage";
 import AirlockPage from "./components/Projects/Sub Projects/AirlockPage";
 import HeliosPage from "./components/Projects/Sub Projects/HeliosPage";
 import MarsChamber from "./components/Projects/Sub Projects/MarsChamber";
+
+import Article001 from "./components/News/Articles/Article001";
 
 const theme = {
   light: {
@@ -84,6 +87,9 @@ function App() {
               <Route path="/airlock" element={<AirlockPage />} />
               <Route path="/helios" element={<HeliosPage />} />
               <Route path="/chamber" element={<MarsChamber />} />
+
+              <Route path="/news" element={<News />} />
+              <Route path="/temporary-path-name" element={<Article001 />} />
             </Routes>
           </ThemeProvider>
         )}

@@ -57,12 +57,16 @@ const NavBar = (props) => {
                     Sponsors
                   </Nav.Link>
 
+                  <Nav.Link href="/news" className="coolLink">
+                    News
+                  </Nav.Link>
+
                   {/*Uncomment these  when recruitment opens and change
                           the link as well as the one found in HomeTextPart*/}
-                  <ApplyButton
+                  {/* <ApplyButton
                     text={"Apply"}
                     target_link="https://ubc.ca1.qualtrics.com/jfe/form/SV_3PBKBRVXDZrtnvw"
-                  />
+                  /> */}
                 </Nav>
               </Offcanvas.Body>
             </Navbar.Offcanvas>

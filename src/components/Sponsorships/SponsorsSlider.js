@@ -13,9 +13,9 @@ function SponsorsSlider(props) {
                     <a><img src={IMAGES.sponsor_4} alt=""/></a>
                     <a><img src={IMAGES.sponsor_5} alt=""/></a>
                     <a><img src={IMAGES.sponsor_6} alt=""/></a>
+                    <a><img src={IMAGES.sponsor_7} alt=""/></a>
                     <a><img src={IMAGES.sponsor_8} alt=""/></a>
                     <a><img src={IMAGES.sponsor_9} alt=""/></a>
-                    <a><img src={IMAGES.sponsor_7} alt=""/></a>
                     <a><img src={IMAGES.sponsor_10} alt=""/></a>
                     <a><img src={IMAGES.sponsor_11} alt=""/></a>
                     <a><img src={IMAGES.sponsor_1} alt=""/></a>

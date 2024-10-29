@@ -210,37 +210,7 @@ const Banner = (props) => {
             </li>
           </ul>
         </div>
-
-        <div
-          style={{
-            maxHeight: subMenuOpen !== 6 ? 100 : undefined,
-            width: "100%",
-          }}
-          className="submenu-list col-xl-5 col-lg-5 my-2"
-        >
-          <ul>
-            <li className="submenu-headings">
-              <Link
-                to="#"
-                onClick={() => toggleMenu(6)}
-                style={{ color: "white" }}
-              >
-                Are you affiliated with UBC rocket?{" "}
-                <FontAwesomeIcon
-                  className="text-white"
-                  icon={subMenuOpen === 6 ? faMinus : faPlus}
-                />
-              </Link>
-            </li>
-          </ul>
-          <ul className={`sub-menu ${subMenuOpen === 6 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
-              No. Although we do share some facilities with UBC Rocket, we are
-              completely separate organizations.
-            </li>
-          </ul>
-        </div>
-
+        
         <div
           style={{
             maxHeight: subMenuOpen !== 7 ? 100 : undefined,
