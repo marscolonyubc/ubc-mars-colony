@@ -20,7 +20,7 @@ const News = () => {
             {/* Main Content */}
             <section className="article-section">
                 <div>
-                    <ArticlePreview link={"temporary-path-name"}
+                    <ArticlePreview link={"UBC-Mars-Colony-at-Careers-in-Space"}
                                     date={"October 28, 2024"}
                                     title={"UBC Mars Colony at Careers in Space"}
                                     imageLink={eventImage1}
