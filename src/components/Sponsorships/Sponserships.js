@@ -8,6 +8,7 @@ import Contacts from "../Extras/Contacts";
 import data from "bootstrap/js/src/dom/data";
 import { useEffect, useState } from "react";
 import CustomButton from "../Extras/CustomButton.js";
+import SponsorsSlider from "../Sponsorships/SponsorsSlider";
 
 async function fetchSponsors() {
   let data = await fetch(
@@ -82,11 +83,14 @@ function Sponserships() {
       <div class="containerr">
         <img src={Marsbg} className="h-[400px] w-full mt-16 stretch" />
 
-        <div class="centered text-6xl  ">Our Sponsors</div>
+        <div class="centered text-6xl">Our Sponsors</div>
+      </div>
+      <div className="mt-6"> 
+        <SponsorsSlider />  
       </div>
       <div className="justify-center" style={{ marginLeft: "18vw" }}>
         <h3
-          className="mt-16 text-start font-medium w-9/12"
+          className="mt-8 text-start font-medium w-9/12"
           style={{ color: "#a83939" }}
         >
           We've partnered with
@@ -138,13 +142,13 @@ function Sponserships() {
               justifyContent: "center",
             }}
           >
-            {sponsorsData.map((sponsor) => (
+            {/* {sponsorsData.map((sponsor) => (
               <SponserShipCards imgPath={sponsor.logo} link={sponsor.link} />
             ))}
-            {/*{sponsors.then().data.map((item) => (*/}
-            {/*    <h1>{item}</h1>*/}
-            {/*  // <SponserShipCards imgPath={item?.img} link={item.} />*/}
-            {/*))}*/}
+            {sponsors.then().data.map((item) => (
+               <h1>{item}</h1>
+               <SponserShipCards imgPath={item?.img} link={item.} />
+            ))} */}
           </Box>
         </div>
       </div>
