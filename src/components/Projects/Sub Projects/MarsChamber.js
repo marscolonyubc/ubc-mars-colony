@@ -20,7 +20,7 @@ function MarsChamber(props) {
                 <div className="ideaInformations-airlock">
                     <h1 className="idea-title">THE IDEA</h1>
                     <div>
-                        <p className="idea-text">The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team is currently (2023) building a Mars Atmosphere Simulation Chamber (MASC) for this express purpose, to be used by the team in future experiments. Our chamber aims to simulate the pressure, temperature, and atmospheric conditions on Mars in a safe-sized chamber.</p>
+                        <p className="idea-text">The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team is currently (2024) building a Mars Atmosphere Simulation Chamber (MASC) for this express purpose, to be used by the team in future experiments. Our chamber aims to simulate the pressure, temperature, and atmospheric conditions on Mars in a safe-sized chamber.</p>
                     </div>
                 </div>
             </section>
@@ -56,7 +56,7 @@ function MarsChamber(props) {
             </div>
 
             <div className="text-center p-3 text-white" style={{backgroundColor: "black"}}>
-                © 2022 Copyright: UBCmarscolony.com
+                © 2024 Copyright: UBCmarscolony.com
             </div>
         </div>
     );

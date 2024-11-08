@@ -104,7 +104,7 @@ const Home = () => {
         className="text-center p-3 text-white"
         style={{ backgroundColor: "black" }}
       >
-        © 2023 Copyright: UBCmarscolony.com
+        © 2024 Copyright: UBCmarscolony.com
       </div>
       {/*end contacts section*/}
     </div>

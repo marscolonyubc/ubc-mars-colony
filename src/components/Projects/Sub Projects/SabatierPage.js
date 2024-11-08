@@ -16,7 +16,7 @@ function SabatierPage(props) {
     return (
         <div>
             <section id="sec-sabatier-title">
-                <div className="main-title">
+                <div className="main-title-airlock">
                     <div>
                         <h4>
                             <Badge pill bg="success">Ongoing-Project</Badge>
