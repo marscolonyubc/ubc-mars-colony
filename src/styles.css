@@ -414,7 +414,6 @@ html {
   color: white;
   text-align: center;
   display: flex;
-  margin-top: 4rem;
   max-width: 100%;
   overflow-x: scroll;
 }
@@ -495,7 +494,7 @@ html {
   }
 
   .sponsors-part h1 {
-    font-size: 3rem;
+    font-size: 6rem;
     text-align: center;
   }
 

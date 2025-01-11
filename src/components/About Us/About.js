@@ -208,7 +208,7 @@ const About = () => {
 
                   <div>
                     <h3
-                      className="mt-16 text-center font-medium w-full"
+                      className="mt-16 text-center font-medium w-full pb-4"
                       style={{ color: "#a83939", fontWeight: 700 }}
                     >
                       Team Leads

@@ -44,34 +44,7 @@ const Home = () => {
         <Statistics />
         <AboutInfo />
       </div>
-      <div className="sponsors-part">
-        <h1 className="text-center">OUR SUPPORTERS</h1>
-        <p>
-          Thank you! We rely heavily on the support to industry and community
-          partners like all those listed on this page. Their generosity has
-          allowed us to achieve more that any of us thought possible.
-        </p>
-        <div className="buttons">
-          <CustomButtonDown
-            target_link="/sponsors"
-            text={"Learn More"}
-            color={"startingred"}
-          />
-          <CustomButton
-            target="_blank"
-            target_link="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316"
-            text={"Sponsor Us"}
-            color={"red"}
-          />
-        </div>
-      </div>
-
-      <div className="slider-box">
-        <SponsorsSlider />
-        {/* <SponsorsSlider direction={"reverse"} />
-        <SponsorsSlider direction={"delayed"} /> */}
-      </div>
-      {/*End about us section*/}
+      {/* End About Us section */}
 
       {/*Projects section*/}
       <div className="projects">
@@ -95,6 +68,38 @@ const Home = () => {
       </div>
       {/*end projects section*/}
 
+      {/* Sponsors sections */}
+      <div className="mb-16">
+        <div className="sponsors-part">
+          <h1 className="text-center">OUR SUPPORTERS</h1>
+          <p>
+            Thank you! We rely heavily on the support to industry and community
+            partners like all those listed on this page. Their generosity has
+            allowed us to achieve more that any of us thought possible.
+          </p>
+          <div className="buttons">
+            <CustomButtonDown
+              target_link="/sponsors"
+              text={"Learn More"}
+              color={"startingred"}
+            />
+            <CustomButton
+              target="_blank"
+              target_link="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316"
+              text={"Sponsor Us"}
+              color={"red"}
+            />
+          </div>
+        </div>
+
+        <div className="slider-box">
+          <SponsorsSlider/>
+          {/* <SponsorsSlider direction={"reverse"} />
+          <SponsorsSlider direction={"delayed"} /> */}
+        </div>
+      </div>
+      {/*End sponsors section*/}
+
       {/*Contacts footer*/}
       <div className="contact-us">
         <Contacts bgcolor={"red-footer"} />
@@ -104,7 +109,7 @@ const Home = () => {
         className="text-center p-3 text-white"
         style={{ backgroundColor: "black" }}
       >
-        © 2024 Copyright: UBCmarscolony.com
+        © 2025 Copyright: UBCmarscolony.com
       </div>
       {/*end contacts section*/}
     </div>

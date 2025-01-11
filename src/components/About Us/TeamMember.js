@@ -3,7 +3,7 @@ import "./TeamMem.css";
 
 function TeamMember(props) {
     return (
-        <div className="col-xl-3 col-lg-4 col-md-6">
+        <div className="m-3">
               <div className="team-card">
                 <div className="team-member-img">
                   <img
