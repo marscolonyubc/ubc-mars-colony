@@ -44,6 +44,31 @@ const Home = () => {
         <Statistics />
         <AboutInfo />
       </div>
+      {/* End About Us section */}
+
+      {/*Projects section*/}
+      <div className="projects">
+        <div className="project-main-title">
+          <h1>OUR PROJECTS</h1>
+        </div>
+        <div className="cards">
+          <ProjectBigCard
+            bgImg={IMAGES.marsChamber}
+            title="Mars Chamber"
+            link="Chamber"
+            desc="The Martian Atmospheric Simulation Chamber (MASC) project aims to build a simulation chamber where products can be tested in a low temperature and pressure environment."
+          />
+          <ProjectBigCard
+            bgImg={IMAGES.sabatierImg}
+            title="Sabatier Fuel Plant"
+            link="sabatier"
+            desc="The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture."
+          />
+        </div>
+      </div>
+      {/*end projects section*/}
+
+      {/* Sponsors sections */}
       <div className="sponsors-part">
         <h1 className="text-center">OUR SUPPORTERS</h1>
         <p>
@@ -71,29 +96,7 @@ const Home = () => {
         {/* <SponsorsSlider direction={"reverse"} />
         <SponsorsSlider direction={"delayed"} /> */}
       </div>
-      {/*End about us section*/}
-
-      {/*Projects section*/}
-      <div className="projects">
-        <div className="project-main-title">
-          <h1>OUR PROJECTS</h1>
-        </div>
-        <div className="cards">
-          <ProjectBigCard
-            bgImg={IMAGES.marsChamber}
-            title="Mars Chamber"
-            link="Chamber"
-            desc="The Martian Atmospheric Simulation Chamber (MASC) project aims to build a simulation chamber where products can be tested in a low temperature and pressure environment."
-          />
-          <ProjectBigCard
-            bgImg={IMAGES.sabatierImg}
-            title="Sabatier Fuel Plant"
-            link="sabatier"
-            desc="The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture."
-          />
-        </div>
-      </div>
-      {/*end projects section*/}
+      {/*End sponsors section*/}
 
       {/*Contacts footer*/}
       <div className="contact-us">
