@@ -50,7 +50,7 @@ const Banner = (props) => {
             </ul>
           </div>
           <ul className={`sub-menu ${subMenuOpen === 0 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               No. We consider people from all backgrounds, the most important
               requirement is an eagerness to learn!
             </li>
@@ -81,7 +81,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 1 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               No. We are a passionate group of volunteers.
             </li>
           </ul>
@@ -110,7 +110,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 2 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               Yes, first years are welcome to apply, there are first years who
               successfully join UBC Mars Colony every year.
             </li>
@@ -140,7 +140,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 3 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               We have 2 recruitment sessions, one in September and the other in
               January. But we are always accepting applications. Please feel
               free to send to ubcmarscolony.@gmail.com
@@ -171,7 +171,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 4 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item ">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item ">
               “Yes. However, this is limited to non-hands on activities. This is
               because UBC APSC is not able to grant the same safety insurance
               which typical UBC student members receive after their training.
@@ -204,7 +204,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 5 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item ">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item ">
               We have around 30 members in our whole team divided into smaller
               sub-teams.
             </li>
@@ -234,7 +234,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 7 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               We have 5 hour minimum commitment in-person for general team
               members every Saturday.
             </li>
@@ -264,7 +264,7 @@ const Banner = (props) => {
             </li>
           </ul>
           <ul className={`sub-menu ${subMenuOpen === 8 ? "is-open" : ""}`}>
-            <li style={{ fontSize: 15 }} className="menu-item">
+            <li style={{ fontSize: 15, fontWeight: 350 }} className="menu-item">
               The available opportunities are always changing, so please check
               back often on our social media and website.
             </li>

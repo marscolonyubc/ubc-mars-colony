@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.a672f28c.css",
-    "main.js": "/static/js/main.deb3d922.js",
-    "static/js/496.217b56a8.chunk.js": "/static/js/496.217b56a8.chunk.js",
+    "main.css": "/static/css/main.520ec897.css",
+    "main.js": "/static/js/main.ff3d1883.js",
+    "static/js/488.56303938.chunk.js": "/static/js/488.56303938.chunk.js",
     "static/media/bg-with-logo.png": "/static/media/bg-with-logo.0592539d899507668ecc.png",
     "static/media/mars-bg.jpg": "/static/media/mars-bg.1193f378645defd42041.jpg",
     "static/media/Andrew.png": "/static/media/Andrew.f927646417012d6aeb6f.png",
@@ -28,7 +28,11 @@
     "static/media/sabatier-img-dark.png": "/static/media/sabatier-img-dark.c500d9a74901f53018bb.png",
     "static/media/6.png": "/static/media/6.16138e83f892ebd43767.png",
     "static/media/4.png": "/static/media/4.8db8f616d336a81f6643.png",
+    "static/media/Heidi_Headshot_Square.jpg": "/static/media/Heidi_Headshot_Square.69de64bd48908ff88e2c.jpg",
     "static/media/plantThingy.jpg": "/static/media/plantThingy.fc78c0c403007c1c7772.jpg",
+    "static/media/Harshit_Headshot_Square.jpg": "/static/media/Harshit_Headshot_Square.c1e445bcb186f808ecd5.jpg",
+    "static/media/Ibaad_Headshot_Square.jpg": "/static/media/Ibaad_Headshot_Square.4d3e53873548906ed382.jpg",
+    "static/media/Cora_Headshot_Square.jpg": "/static/media/Cora_Headshot_Square.522c8b9b513c4ddbffc0.jpg",
     "static/media/Alyona.png": "/static/media/Alyona.bfb84f5e4ee467f0af99.png",
     "static/media/helios.jpg": "/static/media/helios.202b28d00b11910eae4a.jpg",
     "static/media/iac.jpg": "/static/media/iac.202b28d00b11910eae4a.jpg",
@@ -61,12 +65,12 @@
     "static/media/Global_logo.png": "/static/media/Global_logo.a5db01c2581fc490e496.png",
     "static/media/GeneralDynamics_logo.png": "/static/media/GeneralDynamics_logo.3fb25a7193627db46340.png",
     "index.html": "/index.html",
-    "main.a672f28c.css.map": "/static/css/main.a672f28c.css.map",
-    "main.deb3d922.js.map": "/static/js/main.deb3d922.js.map",
-    "496.217b56a8.chunk.js.map": "/static/js/496.217b56a8.chunk.js.map"
+    "main.520ec897.css.map": "/static/css/main.520ec897.css.map",
+    "main.ff3d1883.js.map": "/static/js/main.ff3d1883.js.map",
+    "488.56303938.chunk.js.map": "/static/js/488.56303938.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a672f28c.css",
-    "static/js/main.deb3d922.js"
+    "static/css/main.520ec897.css",
+    "static/js/main.ff3d1883.js"
   ]
 }

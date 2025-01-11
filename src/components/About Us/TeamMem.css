@@ -25,25 +25,6 @@ img {
   margin-left: calc(-0.5 * var(--bs-gutter-x));
 }
 
-@media (min-width: 768px) {
-  .col-md-6 {
-    flex: 0 0 auto;
-    width: 50%;
-  }
-}
-@media (min-width: 992px) {
-  .col-lg-4 {
-    flex: 0 0 auto;
-    width: 33.33333333%;
-  }
-}
-@media (min-width: 1200px) {
-  .col-xl-3 {
-    flex: 0 0 auto;
-    width: 25%;
-  }
-}
-
 i[class^="flaticon-"]:before {
   font-family: flaticon !important;
   font-style: normal;
@@ -307,10 +288,11 @@ img {
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .team-card .team-member-img {
-    width: 212px;
+    /* width: 212px; */
     height: 212px;
+    padding-bottom: 250px;
   }
-}
+} 
 @media only screen and (min-width: 1400px) {
   .team-card .team-member-img {
     width: 255px;
