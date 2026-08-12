@@ -57,6 +57,12 @@ export default function TeamMembers() {
                         name={"Kevin Wong"}
                         title={"Mechanical Lead"}
             /> 
+             <TeamMember 
+                        email={"mailto:sqian18@student.ubc.ca"}
+                        linkedin={"https://www.linkedin.com/in/stephanie-qian-020a74303/"}
+                        name={"Stephanie Qian"}
+                        title={"Operations Lead"}
+            /> 
           </div>
         </div>
       </>
