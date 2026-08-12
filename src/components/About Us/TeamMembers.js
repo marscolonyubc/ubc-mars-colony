@@ -2,11 +2,11 @@ import React from "react";
 import { SiGmail } from "react-icons/si";
 import "./TeamMem.css";
 import TeamMember from "./TeamMember";
-
 export default function TeamMembers() {
   return (
     <div>
       <>
+        <h1 className="team-leads-heading">Team Leads</h1>
         <div className="container flex justify-center">
           <div style={{ justifyContent: "center" }} className="flex flex-wrap max-w-screen-lg">
             <TeamMember 
@@ -17,12 +17,12 @@ export default function TeamMembers() {
             />
             <TeamMember 
                         email={"mailto:rrueda@student.ubc.ca"}
-                        linkedin={"www.linkedin.com/in/ryza-rueda"}
+                        linkedin={"https://www.linkedin.com/in/ryza-rueda"}
                         name={"Ryza Rueda"}
                         title={"Captain"}
             />     
             <TeamMember
-                        email={"clyeung@student.ubc.ca"}
+                        email={"mailto:clyeung@student.ubc.ca"}
                         linkedin={"https://www.linkedin.com/in/clement-ly-yeung-b056aa394/"}
                         name={"Clement Yeung"}
                         title={"Chemical Lead"}
@@ -41,7 +41,7 @@ export default function TeamMembers() {
             />
             <TeamMember 
                         email={"mailto:acheng84@student.ubc.ca"}
-                        linkedin={"hhttps://www.linkedin.com/in/alan-chengg/"}
+                        linkedin={"https://www.linkedin.com/in/alan-chengg/"}
                         name={"Alan Cheng"}
                         title={"Electrical Lead"}
             />
