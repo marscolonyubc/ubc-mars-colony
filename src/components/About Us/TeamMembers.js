@@ -6,7 +6,6 @@ export default function TeamMembers() {
   return (
     <div>
       <>
-        <h1 className="team-leads-heading">Team Leads</h1>
         <div className="container flex justify-center">
           <div style={{ justifyContent: "center" }} className="flex flex-wrap max-w-screen-lg">
             <TeamMember 
