@@ -9,36 +9,54 @@ export default function TeamMembers() {
       <>
         <div className="container flex justify-center">
           <div style={{ justifyContent: "center" }} className="flex flex-wrap max-w-screen-lg">
-            <TeamMember imageLink={require("../../images/Douglas_Headshot_Square.jpeg")}
-                        email={"mailto:dzhu2003@student.ubc.ca"}
-                        linkedin={"https://ca.linkedin.com/in/douglas-zhu-518a3a268"}
-                        name={"Douglas"}
-                        title={"Captain"}
-            />
-            <TeamMember imageLink={require("../../images/Heidi_Headshot_Square.jpg")}
-                        email={"mailto:hsnow@student.ubc.ca"}
-                        linkedin={"https://www.linkedin.com/in/heidi-snow/"}
-                        name={"Heidi"}
-                        title={"Chem Lead"}
-            />
-            <TeamMember imageLink={require("../../images/Ibaad_Headshot_Square.jpg")}
+            <TeamMember 
                         email={"mailto:iabro@student.ubc.ca"}
                         linkedin={"https://www.linkedin.com/in/ibaadabro/"}
-                        name={"Ibaad"}
-                        title={"Mech Lead"}
+                        name={"Ibaad Abro"}
+                        title={"Captain"}
             />
-            <TeamMember imageLink={require("../../images/Cora_Headshot_Square.jpg")}
+            <TeamMember 
+                        email={"mailto:rrueda@student.ubc.ca"}
+                        linkedin={"www.linkedin.com/in/ryza-rueda"}
+                        name={"Ryza Rueda"}
+                        title={"Captain"}
+            />     
+            <TeamMember
+                        email={"clyeung@student.ubc.ca"}
+                        linkedin={"https://www.linkedin.com/in/clement-ly-yeung-b056aa394/"}
+                        name={"Clement Yeung"}
+                        title={"Chemical Lead"}
+            />
+            <TeamMember 
+                        email={"mailto:ggracey3@student.ubc.ca"}
+                        linkedin={"https://www.linkedin.com/in/gus-gracey-4bb699382/"}
+                        name={"Gus Gracey"}
+                        title={"Chemical Lead"}
+            />
+            <TeamMember 
                         email={"mailto:corashao@student.ubc.ca"}
                         linkedin={"https://www.linkedin.com/in/cora-shao-ece/"}
-                        name={"Cora"}
-                        title={"Elec Lead"}
+                        name={"Cora Shao"}
+                        title={"Electrical Lead"}
             />
-            <TeamMember imageLink={require("../../images/Harshit_Headshot_Square.jpg")}
-                        email={"mailto:hsethi02@student.ubc.ca"}
-                        linkedin={"https://www.linkedin.com/in/harshit-sethi-0b9b2422a/"}
-                        name={"Harshit"}
-                        title={"Operations Lead"}
+            <TeamMember 
+                        email={"mailto:acheng84@student.ubc.ca"}
+                        linkedin={"hhttps://www.linkedin.com/in/alan-chengg/"}
+                        name={"Alan Cheng"}
+                        title={"Electrical Lead"}
             />
+            <TeamMember 
+                        email={"mailto:amlee27@student.ubc.ca"}
+                        linkedin={"https://www.linkedin.com/in/amber-lee-8a327a302/"}
+                        name={"Amber Lee"}
+                        title={"Mechanical Lead"}
+            />
+             <TeamMember 
+                        email={"mailto:kwong002@student.ubc.ca"}
+                        linkedin={"https://www.linkedin.com/in/kevinwong4947/"}
+                        name={"Kevin Wong"}
+                        title={"Mechanical Lead"}
+            /> 
           </div>
         </div>
       </>
