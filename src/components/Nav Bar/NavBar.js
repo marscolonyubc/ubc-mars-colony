@@ -65,7 +65,7 @@ const NavBar = (props) => {
                           the link as well as the one found in HomeTextPart*/}
                   {<ApplyButton
                     text={"Apply"}
-                    target_link="h https://forms.gle/RgRZqEqwXWYuBBJM9"
+                    target_link="https://forms.gle/RgRZqEqwXWYuBBJM9"
                   />}
                 </Nav>
               </Offcanvas.Body>
