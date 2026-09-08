@@ -3,9 +3,9 @@ import "./custom-button.css";
 
 function CustomButton(props) {
   return (
-    <a target={props.target} href={props.target_link}>
+    <a target={props.target} rel="noopener noreferrer" href={props.target_link}>
       <button
-        href="#aboutBreakSec"
+        type="button"
         className={`custom-btn btn-14 ${props.color} ${props.className}`}
       >
         {props.text}
