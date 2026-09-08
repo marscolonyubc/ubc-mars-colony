@@ -3,7 +3,7 @@ import Box from "@mui/material/Box";
 import SponserShipCards from "./SponserShipCard.js";
 import Marsbg from "../../images/mars-bg.jpg";
 import IMAGES from "../../images/images.js";
-import Spon from "src/Assets/MarsColonyUBC26-27Sponsorship Guide.pdf";
+import Spon from "src/Assets/MarsColonyUBC26-27SponsorshipGuide.pdf";
 import Contacts from "../Extras/Contacts";
 import data from "bootstrap/js/src/dom/data";
 import { useEffect, useState } from "react";
