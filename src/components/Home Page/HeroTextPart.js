@@ -12,13 +12,11 @@ function HeroTextPart(props) {
                 <h1 className='hero-title'>UBC MARS COLONY</h1>
             </div>
             <Socials/>
-            
-            {/* //uncomment */}
-            {/*<div className="button-area">*/}
-            {/*    <CustomButton target={"_blank"} target_link={"https://forms.gle/RgRZqEqwXWYuBBJM9"} text={"Apply Now!"} color={""}/>*/}
-            {/*</div>*/}
+
+            <div className="button-area">
+                <CustomButton target={"_blank"} target_link={"https://forms.gle/RgRZqEqwXWYuBBJM9"} text={"Apply Now!"} color={""}/>
+            </div>
         </div>
     );
 }
-
 export default HeroTextPart;
