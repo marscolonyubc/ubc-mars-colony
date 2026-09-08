@@ -15,7 +15,7 @@ function HeroTextPart(props) {
             
             {/* //uncomment */}
             {/*<div className="button-area">*/}
-            {/*    <CustomButton target={"_blank"} target_link={"https://ubc.ca1.qualtrics.com/jfe/form/SV_5zL4WGSMOouKCnI"} text={"Apply Now!"} color={""}/>*/}
+            {/*    <CustomButton target={"_blank"} target_link={"https://forms.gle/RgRZqEqwXWYuBBJM9"} text={"Apply Now!"} color={""}/>*/}
             {/*</div>*/}
         </div>
     );
