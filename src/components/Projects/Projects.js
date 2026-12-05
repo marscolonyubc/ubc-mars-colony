@@ -16,15 +16,6 @@ const Projects = () => {
       </div>
         <div className="Projects-center">
             <div className="card-containers">
-                <FeaturedProject Title={"Mars Chamber"}
-                                 Subtitle={"Test for Mars on Earth"}
-
-                                 desc={"The Martian Atmospheric Simulation Chamber (MASC) project aims to build a simulation chamber where products can be tested in a low temperature and pressure environment."}
-                                 ImageLink={IMAGES.marsChamber}
-                                 link={"Chamber"}
-                                 ongoing={true}
-                                 reversed={false}
-                />
                 <FeaturedProject Title={"Sabatier Fuel Plant"}
                                  Subtitle={"The quest for fuel on Mars"}
                                  desc={"The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture."}
@@ -32,6 +23,13 @@ const Projects = () => {
                                  link={"Sabatier"}
                                  ongoing={true}
                                  reversed={true}
+                />
+                <FeaturedProject Title={"Mars Chamber"}
+                                 Subtitle={"Test for Mars on Earth"}
+                                 desc={"The Martian Atmospheric Simulation Chamber (MASC) is a completed project that built a chamber for testing products in simulated Martian low-temperature and low-pressure conditions."}
+                                 ImageLink={IMAGES.marsChamber}
+                                 link={"Chamber"}
+                                 ongoing={false}
                 />
                 <FeaturedProject Title={"Mars Farming Project"}
                                  Subtitle={"Bringing all your food along for a two-year mission is impractical"}

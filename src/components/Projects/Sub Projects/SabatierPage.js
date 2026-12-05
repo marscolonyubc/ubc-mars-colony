@@ -55,7 +55,7 @@ function SabatierPage(props) {
 
             <Chrono
                 cardWidth={400}
-                items={items}
+                items={[...items].reverse()}
                 mode={"VERTICAL_ALTERNATING"}
                 useReadMore={true}
                 hideControls={"true"}

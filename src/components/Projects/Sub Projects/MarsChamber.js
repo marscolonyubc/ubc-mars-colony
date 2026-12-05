@@ -10,7 +10,7 @@ function MarsChamber(props) {
         <div>
             <section id="MarsChamber">
                 <div className="main-title-airlock">
-                    <ProjectStatus ongoing={true}/>
+                    <ProjectStatus ongoing={false}/>
                     <h1> Mars Chamber </h1>
                     <h3><i>Test for Mars, on Earth.</i></h3>
                 </div>
@@ -20,7 +20,7 @@ function MarsChamber(props) {
                 <div className="ideaInformations-airlock">
                     <h1 className="idea-title">THE IDEA</h1>
                     <div>
-                        <p className="idea-text">The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team is currently (2024) building a Mars Atmosphere Simulation Chamber (MASC) for this express purpose, to be used by the team in future experiments. Our chamber aims to simulate the pressure, temperature, and atmospheric conditions on Mars in a safe-sized chamber.</p>
+                        <p className="idea-text">The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team has completed the Mars Atmosphere Simulation Chamber (MASC) for use in future experiments. The chamber simulates Martian pressure, temperature, and atmospheric conditions in a safe-sized environment.</p>
                     </div>
                 </div>
             </section>
