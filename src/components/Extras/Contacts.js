@@ -1,5 +1,11 @@
 import React from "react";
-import Styles from "./footerStyles.css";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaLinkedinIn,
+  FaTwitter,
+} from "react-icons/fa";
+import "./footerStyles.css";
 
 const Contacts = (props) => {
   return (
@@ -12,29 +18,37 @@ const Contacts = (props) => {
               className="btn btn-outline-light btn-floating m-1"
               href="https://www.facebook.com/ubcmarscolony/"
               target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
             >
-              <i className="fab fa-facebook-f"></i>
+              <FaFacebookF aria-hidden="true" />
             </a>
             <a
               className="btn btn-outline-light btn-floating m-1"
               href="https://twitter.com/ubc_mars_colony?lang=en"
               target="_blank"
+              rel="noreferrer"
+              aria-label="Twitter"
             >
-              <i className="fab fa-twitter"></i>
+              <FaTwitter aria-hidden="true" />
             </a>
             <a
               className="btn btn-outline-light btn-floating m-1"
               href="https://www.instagram.com/ubcmarscolony/?hl=en"
               target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
             >
-              <i className="fab fa-instagram"></i>
+              <FaInstagram aria-hidden="true" />
             </a>
             <a
               className="btn btn-outline-light btn-floating m-1"
               href="https://ca.linkedin.com/company/ubc-mars-colony"
               target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
             >
-              <i className="fab fa-linkedin-in"></i>
+              <FaLinkedinIn aria-hidden="true" />
             </a>
           </section>
         </div>

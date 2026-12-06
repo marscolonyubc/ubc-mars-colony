@@ -22,3 +22,5 @@
 - Use a feature branch for requested GitHub work. Do not commit, push, open a pull request, or deploy unless the user asks; never push directly to the production/default branch.
 - Use Netlify branch/deploy previews for review when available. Confirm the existing Netlify dashboard settings before changing deployment configuration; there is no `netlify.toml` in the repository.
 - Never add credentials, tokens, or other secrets to source files or commits.
+
+# MAKE SURE TO MAKE NO MISTAKES

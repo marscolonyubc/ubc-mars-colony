@@ -46,13 +46,13 @@
 .main-title-farming h1{
     font-size: 5rem;
     text-shadow: 5px 5px black;
-    font-family: "video-game";
+    font-family: "video-game", "Arial Black", Arial, sans-serif;
 }
 
 .main-title-farming h3{
     font-weight: normal;
     letter-spacing: 2px;
-    font-family: "Open Sans";
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     color: white;
 }
 /* Title section ends */
@@ -88,7 +88,7 @@
 
 .idea-title-farming{
     color: #f4c15d;
-    font-family: "Times New Roman";
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 4rem;
 }
 
@@ -99,17 +99,38 @@
 
 .idea-text-farming{
     display: grid;
-    font-family: "Times New Roman";
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 1rem;
     color: #f7f7f7;
 }
 
 @media (max-width: 750px) {
+    #sec-farming-title,
+    #sec-helios-title {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 6rem 1rem 3rem;
+    }
+
     .ideaInformations-farming {
-        padding: 0;
+        padding: 2rem 1.25rem;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
 
+    .main-title-farming {
+        padding: 0 1rem;
+    }
+
+    .main-title-farming h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+        line-height: 1.15;
+    }
+
+    .main-title h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+        line-height: 1.15;
+    }
 }

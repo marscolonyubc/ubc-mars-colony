@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.c5e0fdb5.css",
-    "main.js": "/static/js/main.dc1c9f60.js",
+    "main.css": "/static/css/main.4270519e.css",
+    "main.js": "/static/js/main.b50b607d.js",
     "static/js/488.bcb42c09.chunk.js": "/static/js/488.bcb42c09.chunk.js",
     "static/media/bg-with-logo.png": "/static/media/bg-with-logo.0592539d899507668ecc.png",
     "static/media/mars-bg.jpg": "/static/media/mars-bg.1193f378645defd42041.jpg",
@@ -60,12 +60,12 @@
     "static/media/Global_logo.png": "/static/media/Global_logo.a5db01c2581fc490e496.png",
     "static/media/GeneralDynamics_logo.png": "/static/media/GeneralDynamics_logo.3fb25a7193627db46340.png",
     "index.html": "/index.html",
-    "main.c5e0fdb5.css.map": "/static/css/main.c5e0fdb5.css.map",
-    "main.dc1c9f60.js.map": "/static/js/main.dc1c9f60.js.map",
+    "main.4270519e.css.map": "/static/css/main.4270519e.css.map",
+    "main.b50b607d.js.map": "/static/js/main.b50b607d.js.map",
     "488.bcb42c09.chunk.js.map": "/static/js/488.bcb42c09.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c5e0fdb5.css",
-    "static/js/main.dc1c9f60.js"
+    "static/css/main.4270519e.css",
+    "static/js/main.b50b607d.js"
   ]
 }

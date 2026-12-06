@@ -21,11 +21,16 @@ html {
 
 .nav-logo {
   width: 170px;
+  max-width: 100%;
+  height: auto;
 }
 
 @font-face {
   font-family: "video-game";
-  src: url(./Assets/GN-Koharuiro_Sunray.ttf);
+  src: url(./Assets/GN-Koharuiro_Sunray.ttf) format("truetype");
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
 }
 
 .project-main-title{
@@ -206,8 +211,8 @@ html {
   position: relative;
   text-align: center;
   color: white;
-  font-family: "video-game";
-  font-size: 1000px;
+  font-family: "video-game", "Arial Black", Arial, sans-serif;
+  font-size: 1rem;
 }
 
 .centered {
@@ -477,7 +482,7 @@ html {
   }
 
   .big-title {
-    font-size: 5rem;
+    font-size: clamp(2.25rem, 8vw, 3rem);
     text-align: center;
   }
 
@@ -494,7 +499,7 @@ html {
   }
 
   .sponsors-part h1 {
-    font-size: 6rem;
+    font-size: clamp(2rem, 8vw, 3.25rem);
     text-align: center;
   }
 
@@ -660,4 +665,196 @@ a {
   background-color: rgba(0, 0, 0, 0.69);
 
   box-shadow: 0px 2px 16px #999;
+}
+
+@media screen and (max-width: 768px) {
+  .nav-logo {
+    width: clamp(7rem, 26vw, 10.625rem);
+    max-width: 42vw;
+  }
+
+  .Main-hero-part {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .main-hero-text-part {
+    width: 100%;
+  }
+
+  .text-part-container {
+    height: auto;
+    min-height: 70vh;
+    padding: 7rem 1.25rem 2rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.15;
+  }
+
+  .Description {
+    font-size: clamp(1rem, 4vw, 1.25rem);
+    line-height: 1.5;
+  }
+
+  .projects {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .cards {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .project-card-main {
+    width: 100%;
+    min-height: 42vh;
+  }
+
+  .clickable {
+    height: auto;
+    min-height: 42vh;
+  }
+
+  .project-main-title {
+    margin: 1rem;
+    justify-content: center;
+  }
+
+  .project-main-title h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    text-align: center;
+  }
+
+  .Projects-center {
+    padding: 1.25rem;
+  }
+
+  .card-containers {
+    width: 100%;
+    gap: 2rem;
+  }
+
+  .proj,
+  .proj-reversed {
+    width: 100%;
+    gap: 1.25rem;
+  }
+
+  .proj-text {
+    width: 100%;
+  }
+
+  .proj-images {
+    width: 100%;
+    max-height: none;
+  }
+
+  .img-project {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .sponsors-part {
+    padding: 2rem 1rem;
+  }
+
+  .sponsors-part h1 {
+    font-size: clamp(2rem, 8vw, 3.25rem);
+  }
+
+  .sponsors-part p {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .sponsors-slide {
+    gap: 1.5rem;
+  }
+
+  .title-seperator {
+    min-height: 4rem;
+    height: auto;
+    padding: 0.75rem;
+  }
+
+  .title-seperator h1 {
+    font-size: clamp(1.5rem, 7vw, 2.25rem);
+    text-align: center;
+  }
+
+  .ideaInformations,
+  .ideaInformations-airlock,
+  .ideaInformations-farming {
+    padding: 2rem 1.25rem;
+  }
+
+  .idea-text {
+    width: 100%;
+    padding: 0;
+    line-height: 1.6;
+  }
+
+  #sec-details {
+    padding: 1.25rem;
+  }
+
+  .main-title h1,
+  .main-title-airlock h1,
+  .main-title-farming h1 {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    line-height: 1.15;
+  }
+
+  .peoples,
+  .prevCaptains {
+    width: 100%;
+  }
+
+  video {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0 !important;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .about-informations {
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .about-title {
+    width: 100%;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .about-photo,
+  .sliding-img {
+    width: 100%;
+    max-width: 32rem;
+    height: auto;
+  }
+
+  .about-desc {
+    width: 100%;
+    padding: 1rem 0;
+  }
+
+  .sponsors-part .buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .red-footer .vl {
+    height: auto;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+  }
 }

@@ -1,4 +1,5 @@
 import React from "react";
+import { FaEnvelope, FaLinkedinIn } from "react-icons/fa";
 import "./TeamMem.css";
 
 function TeamMember(props) {
@@ -10,10 +11,10 @@ function TeamMember(props) {
           <span className="member-title">{props.title}</span>
           <div className="member-links">
             <a target="_blank" rel="noreferrer" href={props.email}>
-              <i className="fa fa-envelope"></i> Email
+              <FaEnvelope aria-hidden="true" /> Email
             </a>
             <a target="_blank" rel="noreferrer" href={props.linkedin}>
-              <i className="fa-brands fa-linkedin-in"></i> LinkedIn
+              <FaLinkedinIn aria-hidden="true" /> LinkedIn
             </a>
           </div>
         </div>
