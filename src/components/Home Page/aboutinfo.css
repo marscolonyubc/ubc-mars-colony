@@ -16,7 +16,10 @@
 .about-slideshow {
     aspect-ratio: 3 / 2;
     overflow: hidden;
-    background: #d9d9d9;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: 0 1rem 2.5rem #0005;
 }
 
 .about-slideshow .mySwiper,

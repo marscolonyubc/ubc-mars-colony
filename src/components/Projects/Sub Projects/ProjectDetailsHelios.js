@@ -14,10 +14,10 @@ function ProjectDetails() {
     }
     
     .nav-link {
-        color: black;
+        color: #bdc7d6;
     }
      .nav-link:hover {
-        color: #bb3b3b;
+        color: #ef9a82;
     }
     
     `}

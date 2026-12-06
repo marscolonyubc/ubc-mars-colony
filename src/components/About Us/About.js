@@ -44,12 +44,12 @@ export default function About() {
             </div>
           </section>
 
-          <section className="about-section">
-            <h2>Team leads</h2>
+          <section className="about-section about-team-leadership">
+            <h2>Team leadership</h2>
             <TeamMembers />
           </section>
 
-          <section className="about-section">
+          <section className="about-section about-faq">
             <h2>Frequently asked questions</h2>
             <Banner />
           </section>

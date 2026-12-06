@@ -8,6 +8,7 @@ import { GlobalStyle } from "./styles";
 import Navbar from "./components/Nav Bar/NavBar";
 import Home from "./components/Home Page/Home";
 import "./styles.css";
+import loaderLogo from "./images/Mars_Colony_Logo_White.png";
 
 const Projects = lazy(() => import("./components/Projects/Projects"));
 const About = lazy(() => import("./components/About Us/About"));
@@ -20,9 +21,9 @@ const HeliosPage = lazy(() => import("./components/Projects/Sub Projects/HeliosP
 const MarsChamber = lazy(() => import("./components/Projects/Sub Projects/MarsChamber"));
 
 const theme = {
-  light: {
-    mainColor: "black",
-    backgroundColor: "white",
+  space: {
+    mainColor: "#edf2fb",
+    backgroundColor: "#040507",
   },
 };
 
@@ -30,10 +31,19 @@ function App() {
   return (
     <Router>
       <div className="App">
-        <ThemeProvider theme={theme.light}>
+        <ThemeProvider theme={theme.space}>
           <GlobalStyle />
           <Navbar />
-          <Suspense fallback={<div className="route-loading" role="status">Loading page...</div>}>
+          <Suspense
+            fallback={
+              <div className="route-loading" role="status">
+                <div className="route-loader" aria-hidden="true">
+                  <img src={loaderLogo} alt="" width="487" height="563" />
+                </div>
+                <span className="visually-hidden">Loading page...</span>
+              </div>
+            }
+          >
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/projects" element={<Projects />} />

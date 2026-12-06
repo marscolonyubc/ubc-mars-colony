@@ -1,12 +1,52 @@
+.team-role-groups {
+  display: grid;
+  gap: clamp(2rem, 5vw, 3.5rem);
+}
+
+.team-role-group > h3 {
+  margin: 0 0 1.25rem;
+  color: var(--red-heading);
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+.team-subteam-groups {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2rem);
+}
+
+.team-subteam > h4 {
+  width: fit-content;
+  margin: 0 auto 0.8rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--red);
+  color: var(--red-heading);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 16rem));
+  justify-content: center;
   gap: 0.75rem 1.25rem;
 }
 
+.about-team-leadership > h2 {
+  text-align: center;
+}
+
 .team-card {
-  padding-block: 0.9rem;
-  border-top: 1px solid var(--line);
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff08;
+  text-align: center;
 }
 
 .team-card h3 {
@@ -23,6 +63,7 @@
 .member-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.25rem 1rem;
   margin-top: 0.25rem;
 }

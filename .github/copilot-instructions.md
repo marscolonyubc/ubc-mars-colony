@@ -11,6 +11,7 @@
 
 - Install dependencies with `npm ci --legacy-peer-deps`. `react-gradient-progress` declares a React 16 peer dependency while this app uses React 18.
 - Start the dev server with `npm start`; create a production build with `npm run build`.
+- Before starting another dev server, check whether a matching server is already responding and reuse it for browser checks. Reuse an existing project terminal/session when it is exposed to the available tools; otherwise, do not assume an unexposed VS Code terminal can be controlled.
 - `package-lock.json` and `yarn.lock` are both present. Prefer npm for the documented workflow, and keep both lockfiles consistent when changing dependencies.
 - `build/` is generated output and is tracked in Git. Make source changes rather than editing generated files directly.
 - The app uses `react-scripts` 5.0.1 and Swiper 8.x. The active carousel imports its modules using the Swiper 8 API; upgrade Swiper only when updating and testing those imports too.

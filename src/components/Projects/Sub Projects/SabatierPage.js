@@ -15,7 +15,7 @@ function SabatierPage() {
                 <div className="main-title-airlock">
                     <div>
                         <h4>
-                            <Badge pill bg="success">Ongoing-Project</Badge>
+                            <Badge pill bg="success">Ongoing</Badge>
                         </h4>
                     </div>
                     <h1> SABATIER <br/> FUEL PLANT</h1>

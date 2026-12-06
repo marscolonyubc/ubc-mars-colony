@@ -20,7 +20,11 @@
 .project-list-photo {
   display: block;
   aspect-ratio: 3 / 2;
-  background: #d9d9d9;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 1rem 2.5rem #0005;
 }
 
 .project-list-photo img {
@@ -28,6 +32,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.project-list-photo:hover img {
+  transform: scale(1.035);
 }
 
 .project-list-copy p {
@@ -37,18 +46,42 @@
 }
 
 .project-list-copy .project-list-status {
-  margin-bottom: 0.45rem;
-  color: var(--red-heading);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.85rem;
+  border: 0;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
+}
+
+.project-list-copy .project-list-status.is-ongoing {
+  background: #15803d;
+  color: #fff;
+}
+
+.project-list-copy .project-list-status.is-past {
+  background: #1d4ed8;
+  color: #fff;
 }
 
 .project-list-copy .project-list-subtitle {
   margin: 0.65rem 0;
-  color: var(--ink);
+  color: #edf2fb;
   font-weight: 600;
+}
+
+.project-learn-more {
+  margin-top: 0.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-list-photo img {
+    transition: none;
+  }
 }
 
 @media (max-width: 700px) {

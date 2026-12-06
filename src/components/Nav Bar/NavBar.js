@@ -10,7 +10,7 @@ const navLinks = [
   ["/about", "About"],
   ["/projects", "Projects"],
   ["/sponsors", "Sponsors"],
-  ["/papers", "IAC Papers"],
+  ["/papers", "Papers"],
 ];
 
 export default function NavBar() {
@@ -24,8 +24,11 @@ export default function NavBar() {
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="site-menu" label="Toggle navigation" />
         <Navbar.Offcanvas id="site-menu" aria-labelledby="site-menu-title" placement="end" className="site-menu">
-          <Offcanvas.Header closeButton>
-            <Offcanvas.Title id="site-menu-title">Menu</Offcanvas.Title>
+          <Offcanvas.Header closeButton closeVariant="white">
+            <Offcanvas.Title id="site-menu-title">
+              <img src={navLogo} className="site-menu-logo" alt="" width="540" height="187" />
+              <span className="visually-hidden">Menu</span>
+            </Offcanvas.Title>
           </Offcanvas.Header>
           <Offcanvas.Body>
             <Nav className="site-nav-links">

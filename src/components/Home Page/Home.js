@@ -79,7 +79,7 @@ export default function Home() {
           <div className="site-width">
             <div className="section-heading">
               <h2>Our projects</h2>
-              <a className="text-link" href="/projects">View all projects</a>
+              <a className="site-button site-button-outline" href="/projects">View all projects</a>
             </div>
             <div className="home-project-grid">
               <ProjectBigCard
@@ -99,7 +99,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="home-supporters section-space">
+        <section className="home-supporters light-theme section-space">
           <div className="site-width">
             <div className="supporters-intro">
               <h2>Our supporters</h2>
@@ -107,7 +107,7 @@ export default function Home() {
                 <p>Our industry and community partners make this work possible. Thank you for supporting the team.</p>
                 <div className="site-actions">
                   <a className="site-button" href="/sponsors">Become a sponsor</a>
-                  <a className="text-link" href="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316" target="_blank" rel="noreferrer">Donate</a>
+                  <a className="site-button site-button-secondary" href="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316" target="_blank" rel="noreferrer">Donate</a>
                 </div>
               </div>
             </div>

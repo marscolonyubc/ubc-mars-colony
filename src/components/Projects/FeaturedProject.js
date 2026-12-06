@@ -5,11 +5,13 @@ export default function FeaturedProject({ Title, Subtitle, desc, ImageLink, link
         <img className={contain ? "project-image-contained" : undefined} loading="lazy" decoding="async" alt="" src={ImageLink} />
       </a>
       <div className="project-list-copy">
-        <p className="project-list-status">{ongoing ? "Ongoing" : "Past project"}</p>
+        <p className={`project-list-status ${ongoing ? "is-ongoing" : "is-past"}`}>
+          {ongoing ? "Ongoing" : "Past project"}
+        </p>
         <h2>{Title}</h2>
         <p className="project-list-subtitle">{Subtitle}</p>
         <p>{desc}</p>
-        <a className="text-link" href={link} aria-label={`Learn more about ${Title}`}>
+        <a className="site-button site-button-secondary project-learn-more" href={link} aria-label={`Learn more about ${Title}`}>
           Learn more
         </a>
       </div>

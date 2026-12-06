@@ -32,7 +32,7 @@ function AboutInfo() {
                 <div className="home-about-copy">
                     <h2>Who are we?</h2>
                     <p>We are a UBC engineering design team working to make life on Mars sustainable. We build and test new technologies and bring STEM education to our local communities.</p>
-                    <a className="text-link" href="/about">Meet the team</a>
+                    <a className="site-button site-button-outline" href="/about">Meet the team</a>
                 </div>
                 <div className="about-slideshow" ref={slideArea}>
                     <Suspense fallback={cover}>{loadSlider ? <AboutUsSlider /> : cover}</Suspense>

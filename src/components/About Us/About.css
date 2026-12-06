@@ -4,7 +4,8 @@
 
 .about-page-header h1 {
   margin: 0 0 clamp(1.25rem, 4vw, 2.5rem);
-  font: clamp(2.1rem, 5.5vw, 4rem)/1.05 "video-game", "Arial Black", sans-serif;
+  font: var(--heading-weight) clamp(2.1rem, 5.5vw, 4rem)/1.05 var(--font-sans);
+  letter-spacing: -0.01em;
 }
 
 .about-page-header img {
@@ -13,7 +14,10 @@
   aspect-ratio: 16 / 9;
   object-fit: cover;
   object-position: center 48%;
-  background: #d9d9d9;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 1.25rem 3rem #0005;
 }
 
 .about-section {
@@ -27,8 +31,13 @@
 }
 
 .about-section h2 {
-  color: var(--red-heading);
+  color: var(--red-bold);
+  font-weight: var(--heading-weight);
   margin-bottom: 1.25rem;
+}
+
+.about-faq h2 {
+  margin-bottom: 0.85rem;
 }
 
 .about-mission,
@@ -66,7 +75,9 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: #d9d9d9;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
 }
 
 @media (max-width: 650px) {

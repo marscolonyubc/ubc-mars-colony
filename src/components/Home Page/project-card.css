@@ -1,5 +1,15 @@
 .home-project-card {
-    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: #ffffff08;
+    box-shadow: 0 1rem 2.5rem #0004;
+    transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.home-project-card:hover {
+    transform: translateY(-3px);
+    border-color: #ffffff61;
 }
 
 .home-project-card a {
@@ -19,22 +29,32 @@
     width: 100%;
     aspect-ratio: 3 / 2;
     object-fit: cover;
-    background: #d9d9d9;
+    background: var(--surface);
 }
 
 .home-project-copy {
-    padding-block: 1rem 1.15rem;
+    padding: 1rem clamp(1rem, 2.5vw, 1.5rem) 1.25rem;
 }
 
 .home-project-copy h3 {
     margin: 0 0 0.4rem;
     font-size: clamp(1.3rem, 2.5vw, 1.85rem);
-    font-weight: 700;
-    letter-spacing: -0.03em;
+    font-weight: var(--heading-weight);
+    letter-spacing: -0.01em;
 }
 
 .home-project-copy p {
     max-width: 55ch;
     margin: 0;
     color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-project-card {
+        transition: none;
+    }
+
+    .home-project-card:hover {
+        transform: none;
+    }
 }

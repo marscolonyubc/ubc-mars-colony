@@ -32,7 +32,7 @@
 .main-title h3{
     font-weight: lighter;
     letter-spacing: 2px;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: var(--font-sans);
 }
 /* Title section ends */
 /* The Idea Section */
@@ -58,12 +58,12 @@
 
 .idea-title{
     color: #f4c15d;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
     font-size: 3rem;
 }
 
 .idea-text{
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
     color: #f7f7f7;
     text-align: center;
     padding: 0 10%;
@@ -84,7 +84,7 @@
 
 .title-seperator h1{
     color: #f4c15d;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
     font-size: 3rem;
 }
 
@@ -100,12 +100,12 @@
     align-self: center;
     font-size: 3rem;
     color: #973a34;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
 }
 
 .prevCapt-title{
     color: #b5a37f;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-sans);
     font-size: 2.5rem;
 }
 
@@ -308,28 +308,63 @@
 
 }
 .sabatier-timeline {
+    --timeline-indent: 3rem;
+    position: relative;
     scroll-margin-top: var(--nav-height);
     list-style: none;
     margin-block: 0;
-    padding: 0;
+    padding: 1rem 0 1rem var(--timeline-indent);
+}
+
+.sabatier-timeline::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 1.25rem;
+    width: 2px;
+    border-radius: 999px;
+    background: linear-gradient(var(--red-heading), var(--project-gold));
+    content: "";
 }
 
 .sabatier-timeline li {
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
     align-items: start;
     gap: 1rem clamp(1.5rem, 5vw, 4rem);
-    padding-block: clamp(1.25rem, 4vw, 2.5rem);
-    border-bottom: 1px solid var(--line);
+    padding-block: clamp(1rem, 3vw, 1.75rem);
 }
 
-.sabatier-timeline li:last-child {
-    border-bottom: 0;
+.sabatier-timeline li::before {
+    position: absolute;
+    top: calc(clamp(1rem, 3vw, 1.75rem) + 0.35rem);
+    left: -2.25rem;
+    width: 1rem;
+    height: 1rem;
+    border: 3px solid var(--night);
+    border-radius: 50%;
+    background: var(--project-gold);
+    box-shadow: 0 0 0 1px #ffffff55;
+    content: "";
+}
+
+.sabatier-milestone {
+    padding: clamp(1rem, 2.5vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-inline-start: 3px solid var(--red-heading);
+    border-radius: var(--radius);
+    background: #ffffff08;
 }
 
 .sabatier-milestone-date {
+    margin-bottom: 0.55rem;
     color: var(--red-heading);
+    font-size: 0.82rem;
     font-weight: 650;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
 }
 
 .sabatier-milestone h3 {
@@ -345,6 +380,9 @@
 
 .sabatier-timeline figure {
     margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
 }
 
 .sabatier-timeline img {
@@ -352,11 +390,15 @@
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: contain;
-    background: #f2f2f2;
+    background: var(--surface);
 }
 
 @media (max-width: 650px) {
     .sabatier-timeline li {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .sabatier-timeline figure {
+        grid-column: 1;
     }
 }
