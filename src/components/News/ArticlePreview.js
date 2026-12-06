@@ -1,6 +1,6 @@
 import React from 'react';
 import {Col, Row} from "react-bootstrap";
-import Marsbg from "../../images/mars-bg.jpg";
+import Marsbg from "../../images/mars-bg.webp";
 
 function ArticlePreview(props) { 
     return (
@@ -15,7 +15,7 @@ function ArticlePreview(props) {
                     {/* Image & gradient overlay */}
                     <Col xs="4" className="gradient-image">
                         <div className="gradient"></div>
-                        <img src={props.imageLink ? props.imageLink : Marsbg}/>
+                        <img loading="lazy" decoding="async" alt="" src={props.imageLink ? props.imageLink : Marsbg}/>
                     </Col>
                 </Row>
             </a>

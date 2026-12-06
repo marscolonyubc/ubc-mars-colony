@@ -6,7 +6,7 @@ import Container from "react-bootstrap/Container";
 import { Link } from "react-router-dom";
 
 import { Styled } from "../Extras/styles";
-import IMAGES from "../../images/images.js";
+import navLogo from "../../images/newLogo.webp";
 import ApplyButton from "./applyButton.js";
 import Offcanvas from "react-bootstrap/Offcanvas";
 
@@ -24,7 +24,7 @@ const NavBar = (props) => {
         >
           <Container fluid>
             {/* <Navbar.Brand href="/" className="nav-brand"> */}
-            <img src={IMAGES.navLogo} className="nav-logo" alt="logo" />
+            <img src={navLogo} className="nav-logo" alt="logo" />
 
             {/* <h2 className="navbar-logo">UBC MARS COLONY</h2> */}
             {/* </Navbar.Brand> */}

@@ -3,7 +3,7 @@ import Particles from "react-tsparticles";
 import { loadFull } from "tsparticles";
 import "./particles-style.css";
 
-function ParticleBg(props) {
+function ParticleBg() {
   const particlesInit = useCallback(async (engine) => {
     //console.log(engine);
     // you can initiate the tsParticles instance (engine) here, adding custom shapes or presets
@@ -12,16 +12,12 @@ function ParticleBg(props) {
     await loadFull(engine);
   }, []);
 
-  const particlesLoaded = useCallback(async (container) => {
-    await console.log(container);
-  }, []);
-
   return (
     <Particles
       id="tsparticles"
       init={particlesInit}
-      loaded={particlesLoaded}
       options={{
+        pauseOnOutsideViewport: true,
         fullScreen: {
           enable: false,
         },

@@ -2,7 +2,6 @@ import React from 'react';
 import './hero-text-part.css';
 import CustomButton from "../Extras/CustomButton";
 import Socials from "../Extras/Socials";
-import IMAGES from "../../images/images";
 
 function HeroTextPart(props) {
     return (

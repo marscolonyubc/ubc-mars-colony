@@ -1,6 +1,6 @@
 import React from "react";
 import Contacts from "../Extras/Contacts.js";
-import Marsbg from "../../images/mars-bg.jpg";
+import Marsbg from "../../images/mars-bg.webp";
 import "./News.css";
 import ArticlePreview from "./ArticlePreview";
 

@@ -7,7 +7,7 @@ function FeaturedProject(props) {
         return (
             <div className="proj-reversed">
                 <div className="proj-images">
-                    <img className="img-project" src={props.ImageLink}/>
+                    <img loading="lazy" decoding="async" alt="" className="img-project" src={props.ImageLink}/>
                 </div>
                 <div className="proj-text">
                     <div className="proj-titles">
@@ -30,7 +30,7 @@ function FeaturedProject(props) {
     return (
         <div className="proj">
             <div className="proj-images">
-                <img className="img-project" src={props.ImageLink}/>
+                <img loading="lazy" decoding="async" alt="" className="img-project" src={props.ImageLink}/>
             </div>
             <div className="proj-text">
                 <div className="proj-titles">

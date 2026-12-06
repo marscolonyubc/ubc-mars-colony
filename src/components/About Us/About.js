@@ -1,9 +1,8 @@
-import React from "react";
-import iac from "../../images/iac.jpg";
-import pastCompetion2 from "../../images/pastCompetion2.png";
-import pastCompetion3 from "../../images/pastCompetion3.jpg";
-import Team from "../../images/MicrosoftTeams-image (1).png";
-import IMAGES from "../../images/images.js";
+import React, { useEffect } from "react";
+import iac from "../../images/iac.webp";
+import pastCompetion2 from "../../images/pastCompetion2.webp";
+import pastCompetion3 from "../../images/pastCompetion3.webp";
+import Team from "../../images/MicrosoftTeams-image (1).webp";
 import TeamMembers from "./TeamMembers.js";
 import quotes from "../../images/quotes.png";
 import AOS from "aos";
@@ -12,33 +11,23 @@ import "./About.css";
 import Banner from "./FAQ/Banner.js";
 import Contacts from "../Extras/Contacts.js";
 const About = () => {
-  AOS.init({
-    disable: false,
-    startEvent: "DOMContentLoaded",
-    initClassName: "aos-init",
-    animatedClassName: "aos-animate",
-    useClassNames: false,
-    disableMutationObserver: false,
-    debounceDelay: 50,
-    easing: "ease",
-    once: false, // whether animation should happen only once - while scrolling down
-    mirror: true,
-    anchorPlacement: "top-bottom",
-  });
-  const images = [
-    {
-      img: IMAGES.sample,
-    },
-    {
-      img: IMAGES.sample,
-    },
-  ];
+  const animateQuotes = window.matchMedia?.(
+    "(min-width: 769px) and (pointer: fine) and (prefers-reduced-motion: no-preference)"
+  ).matches;
+
+  useEffect(() => {
+    if (!animateQuotes) return;
+
+    AOS.init({ mirror: true, anchorPlacement: "top-bottom" });
+  }, [animateQuotes]);
 
   return (
     <>
       <div className="container-fluid">
         <img
           src={Team}
+          alt="UBC Mars Colony team"
+          fetchpriority="high"
           width={"100%"}
           
           style={{ objectFit: "cover", maxHeight: 700 }}
@@ -69,7 +58,7 @@ const About = () => {
                 <img
                   data-aos-offset="20"
                   data-aos-delay="80"
-                  data-aos="slide-left"
+                  data-aos={animateQuotes ? "slide-left" : undefined}
                   className="img-fluid py-1 float-right"
                   src={quotes}
                   alt=""
@@ -89,7 +78,7 @@ const About = () => {
                 <div className="col-lg-4 justify-center">
                   <div className="auction-card style10 justify-center">
                     <div className="auction-img">
-                      <img style={{minHeight : 265}} className="w-100" src={iac} alt="" />
+                      <img loading="lazy" decoding="async" style={{minHeight : 265}} className="w-100" src={iac} alt="" />
                     </div>
                   </div>
                 </div>
@@ -97,7 +86,7 @@ const About = () => {
                 <div className="col-lg-4 justify-center">
                   <div className="auction-card style10 justify-center">
                     <div className="auction-img">
-                      <img style={{minHeight : 265, objectFit : "cover"
+                      <img loading="lazy" decoding="async" style={{minHeight : 265, objectFit : "cover"
                       }} className="w-100" src={pastCompetion2} alt="" />
                     </div>
                   </div>
@@ -106,7 +95,7 @@ const About = () => {
                 <div className="col-lg-4 justify-center">
                   <div className="auction-card style10 justify-center">
                     <div className="auction-img">
-                      <img style={{minHeight : 265, objectFit : "cover"}} className="w-100" src={pastCompetion3} alt="" />
+                      <img loading="lazy" decoding="async" style={{minHeight : 265, objectFit : "cover"}} className="w-100" src={pastCompetion3} alt="" />
                     </div>
                   </div>
                 </div>
@@ -179,7 +168,7 @@ const About = () => {
                           <img
                             data-aos-offset="20"
                             data-aos-delay="80"
-                            data-aos="slide-left"
+                            data-aos={animateQuotes ? "slide-left" : undefined}
                             className="img-fluid py-1 float-right"
                             src={quotes}
                             alt=""

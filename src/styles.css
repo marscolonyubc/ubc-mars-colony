@@ -33,6 +33,15 @@ html {
   font-display: swap;
 }
 
+@font-face {
+  font-family: "video-game";
+  src: url(./Assets/GN-Koharuiro_Sunray-latin.woff2) format("woff2");
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F;
+}
+
 .project-main-title{
   margin: 2rem;
   display: flex;
@@ -274,58 +283,61 @@ html {
   align-items: center;
 }
 
+.sponsors-slider {
+  --sponsor-gap: 5rem;
+  --sponsor-width: 100px;
+  position: relative;
+  height: 6rem;
+  overflow: hidden;
+}
+
+.sponsors-track {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: flex;
+  width: max-content;
+  animation: sponsor-marquee 24s linear infinite;
+}
+
 .sponsors-slide {
   display: flex;
   align-items: center;
-  gap: 5rem;
+  gap: var(--sponsor-gap);
+  padding-inline-end: var(--sponsor-gap);
 }
 
-@keyframes marquee {
-  0% {
-    left: 0;
-  }
-  100% {
-    left: -150%;
-  }
-}
-.animate {
-  width: 1800%;
-  animation: marquee 15s linear infinite;
-  top: 50%;
-  transform: translate(0, -50%);
+.sponsors-slide img {
+  width: var(--sponsor-width);
+  max-height: 6rem;
+  object-fit: contain;
 }
 
-.animate.reverse {
-  animation-direction: reverse;
+@keyframes sponsor-marquee {
+  from { transform: translate(0, -50%); }
+  to { transform: translate(-50%, -50%); }
 }
 
-.animate.delayed {
-  transform: translate(2%, -50%);
+@media (max-width: 1023px) {
+  .sponsors-slider {
+    --sponsor-width: 80px;
+  }
 }
 
-.logo a {
-  width: 80px;
-  -webkit-transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
-}
-@screen lg {
-  @keyframes marquee {
-    0% {
-      left: 0;
-    }
-    100% {
-      left: -150%;
-    }
+@media (prefers-reduced-motion: reduce) {
+  .sponsors-slider {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
   }
-  .animate {
-    width: 750%;
-    animation: marquee 10s linear infinite;
-    top: 50%;
-    transform: translate(0, -50%);
+
+  .sponsors-track {
+    position: static;
+    animation: none;
   }
-  .logo a {
-    width: 100px;
-    -webkit-transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
-    cursor: default;
+
+  .sponsors-slide + .sponsors-slide {
+    display: none;
   }
 }
 
@@ -429,7 +441,7 @@ html {
 }
 
 .red-footer{
-  background: url("./images/mars-bg.jpg");
+  background: url("./images/mars-bg.webp");
   color: white;
   padding: 1rem;
 }
@@ -657,7 +669,7 @@ a {
   justify-content: center;
   align-items: center;
 
-  background: url("images/MarsChamber.png");
+  background: url("images/MarsChamber.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -687,6 +699,19 @@ a {
     height: auto;
     min-height: 70vh;
     padding: 7rem 1.25rem 2rem;
+  }
+
+  .static-hero picture img {
+    filter: brightness(0.8);
+  }
+
+  .static-hero .text-part-container {
+    min-height: 100vh;
+    min-height: 100svh;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: clamp(2rem, 9vh, 5rem);
+    text-align: center;
   }
 
   .hero-title {
@@ -772,8 +797,8 @@ a {
     line-height: 1.5;
   }
 
-  .sponsors-slide {
-    gap: 1.5rem;
+  .sponsors-slider {
+    --sponsor-gap: 1.5rem;
   }
 
   .title-seperator {

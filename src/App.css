@@ -45,3 +45,29 @@ body{
 
 
 
+
+.static-hero {
+  position: relative;
+  isolation: isolate;
+  background-color: #202020;
+}
+
+.static-hero picture,
+.static-hero picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.static-hero picture {
+  z-index: -1;
+}
+
+.static-hero picture img {
+  object-fit: cover;
+}
+
+.route-loading {
+  padding: 7rem 1.25rem 2rem;
+}

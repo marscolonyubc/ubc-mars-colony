@@ -4,7 +4,7 @@
   background: #a83939;
   padding:25px;*/
 
-  background-image: url(../../../images/bg2.webp);
+  background-image: url(../../../images/bg2-screen.webp);
   background-attachment: fixed;
   background-size: cover;
   background-repeat: no-repeat;
@@ -55,5 +55,11 @@
 @media only screen and (max-width: 600px) {
   .query {
     margin-top: 10px !important;
+  }
+}
+
+@media (max-width: 768px), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .submenu-list {
+    background-attachment: scroll;
   }
 }

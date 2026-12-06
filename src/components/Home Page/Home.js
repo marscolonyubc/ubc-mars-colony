@@ -1,42 +1,80 @@
 // react
-import React from "react";
+import React, { lazy, Suspense, useEffect, useState } from "react";
 
 // import Preloader from "../src/components/Pre";
-import "../../App.css";
 import HeroTextPart from "./HeroTextPart";
-import "bootstrap/dist/css/bootstrap.min.css";
 import Statistics from "../Extras/statistics";
-import ParticleBg from "./ParticleBg";
 import AboutInfo from "./AboutInfo";
 import Contacts from "../Extras/Contacts";
 
-import { Styled } from "../Extras/styles";
 import SponsorsSlider from "../Sponsorships/SponsorsSlider";
-import { Background, Parallax } from "react-parallax";
+import { Parallax } from "react-parallax";
 import IMAGES from "../../images/images.js";
 import CustomButton from "../Extras/CustomButton";
+import mobileHero from "../../images/main-bg-mobile.webp";
 import ProjectBigCard from "./ProjectBigCard";
 import CustomButtonDown from "../Extras/CustomButtonDown";
 
-const Home = () => {
-  {
-    /* <Preloader load={load} /> */
-  }
-  return (
-    <div>
-      {/*Hero-section*/}
+const ParticleBg = lazy(() => import("./ParticleBg"));
+const desktopMotionQuery =
+  "(min-width: 769px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)";
+
+function HomeHero() {
+  const [animate, setAnimate] = useState(() => window.matchMedia?.(desktopMotionQuery).matches ?? false);
+
+  useEffect(() => {
+    const query = window.matchMedia?.(desktopMotionQuery);
+    if (!query) return;
+
+    const update = () => setAnimate(query.matches);
+
+    if (query.addEventListener) {
+      query.addEventListener("change", update);
+      return () => query.removeEventListener("change", update);
+    }
+
+    query.addListener(update);
+    return () => query.removeListener(update);
+  }, []);
+
+  const text = (
+    <div className="main-hero-text-part">
+      <HeroTextPart />
+    </div>
+  );
+
+  if (animate) {
+    return (
       <Parallax
         bgImage={IMAGES.mainTrans}
         bgImageStyle={{ width: "100%", objectFit: "cover", height: "100vh" }}
         strength={150}
       >
         <div className="Main-hero-part">
-          <div className="main-hero-text-part">
-            <HeroTextPart />
-          </div>
-          <ParticleBg />
+          {text}
+          <Suspense fallback={null}>
+            <ParticleBg />
+          </Suspense>
         </div>
       </Parallax>
+    );
+  }
+
+  return (
+    <div className="Main-hero-part static-hero">
+      <picture>
+        <source media="(orientation: portrait) and (max-width: 768px)" srcSet={mobileHero} />
+        <img src={IMAGES.mainTrans} alt="" fetchpriority="high" />
+      </picture>
+      {text}
+    </div>
+  );
+}
+
+const Home = () => {
+  return (
+    <div>
+      <HomeHero />
       {/*End hero-section*/}
 
       {/*About us section*/}
@@ -94,8 +132,6 @@ const Home = () => {
 
         <div className="slider-box">
           <SponsorsSlider/>
-          {/* <SponsorsSlider direction={"reverse"} />
-          <SponsorsSlider direction={"delayed"} /> */}
         </div>
       </div>
       {/*End sponsors section*/}

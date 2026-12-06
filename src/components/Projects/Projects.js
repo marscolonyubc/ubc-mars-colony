@@ -1,5 +1,5 @@
 import React from 'react';
-import Marsbg from "../../images/mars-bg.jpg";
+import Marsbg from "../../images/mars-bg.webp";
 import SponserShipCard from "../Sponsorships/SponserShipCard";
 import IMAGES from "../../images/images";
 import Contacts from "../Extras/Contacts";

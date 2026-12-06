@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
 
-    background: url("../../../images/sabatier-img-dark.png");
+    background: url("../../../images/sabatier-img-dark.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -50,7 +50,7 @@
     align-items: center;
     justify-content: center;
 
-    background: url("../../../images/sabatierPage/sabatierbg.jpg");
+    background: url("../../../images/sabatierPage/sabatierbg.webp");
     background-size: 102%;
     background-position: center;
     background-repeat: repeat-y;
@@ -72,7 +72,7 @@
 /* The Idea ends */
 
 .title-seperator{
-    background: url("../../../images/mars-bg.jpg");
+    background: url("../../../images/mars-bg.webp");
     height: 5rem;
     display: flex;
     justify-content: center;
@@ -156,37 +156,37 @@
 }
 
 .person.dagen{
-    background: url("../../../images/sabatierPage/team/DaganSchoen.png");
+    background: url("../../../images/sabatierPage/team/DaganSchoen.webp");
     background-size: cover;
     background-position: center;
 }
 
 .joya{
-    background: url("../../../images/sabatierPage/team/Joya.png");
+    background: url("../../../images/sabatierPage/team/Joya.webp");
     background-size: cover;
     background-position: center;
 }
 
 .hang{
-    background: url("../../../images/sabatierPage/team/Hang.png");
+    background: url("../../../images/sabatierPage/team/Hang.webp");
     background-size: cover;
     background-position: center;
 }
 
 .person.alyona{
-    background: url("../../../images/sabatierPage/team/Alyona.png");
+    background: url("../../../images/sabatierPage/team/Alyona.webp");
     background-size: cover;
     background-position: center;
 }
 
 .person.joanne{
-    background: url("../../../images/sabatierPage/team/Joanne.jpeg");
+    background: url("../../../images/sabatierPage/team/Joanne.webp");
     background-size: cover;
     background-position: center;
 }
 
 .person.kenza{
-    background: url("../../../images/sabatierPage/team/kenza.jpg");
+    background: url("../../../images/sabatierPage/team/kenza.webp");
     background-size: cover;
     background-position: center;
 }
@@ -198,14 +198,14 @@
 }
 
 .Andrew{
-    background: url("../../../images/sabatierPage/team/Andrew.png");
+    background: url("../../../images/sabatierPage/team/Andrew.webp");
     background-size: cover;
     background-position: center;
 }
 
 
 .Yash{
-    background: url("../../../images/sabatierPage/team/Yash.png");
+    background: url("../../../images/sabatierPage/team/Yash.webp");
     background-size: cover;
     background-position: center;
 }

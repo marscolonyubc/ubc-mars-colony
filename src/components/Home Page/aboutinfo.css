@@ -82,3 +82,12 @@
         padding: 1rem 0;
     }
 }
+.about-slideshow {
+    aspect-ratio: 511 / 300;
+}
+
+.about-slideshow .mySwiper,
+.about-slideshow img {
+    width: 100%;
+    height: 100%;
+}
