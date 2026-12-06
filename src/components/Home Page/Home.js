@@ -1,7 +1,5 @@
-// react
 import React, { lazy, Suspense, useEffect, useState } from "react";
 
-// import Preloader from "../src/components/Pre";
 import HeroTextPart from "./HeroTextPart";
 import Statistics from "../Extras/statistics";
 import AboutInfo from "./AboutInfo";
@@ -10,10 +8,8 @@ import Contacts from "../Extras/Contacts";
 import SponsorsSlider from "../Sponsorships/SponsorsSlider";
 import { Parallax } from "react-parallax";
 import IMAGES from "../../images/images.js";
-import CustomButton from "../Extras/CustomButton";
 import mobileHero from "../../images/main-bg-mobile.webp";
 import ProjectBigCard from "./ProjectBigCard";
-import CustomButtonDown from "../Extras/CustomButtonDown";
 
 const ParticleBg = lazy(() => import("./ParticleBg"));
 const desktopMotionQuery =
@@ -38,7 +34,7 @@ function HomeHero() {
   }, []);
 
   const text = (
-    <div className="main-hero-text-part">
+    <div className="site-width home-hero-inner">
       <HeroTextPart />
     </div>
   );
@@ -47,7 +43,7 @@ function HomeHero() {
     return (
       <Parallax
         bgImage={IMAGES.mainTrans}
-        bgImageStyle={{ width: "100%", objectFit: "cover", height: "100vh" }}
+        bgImageStyle={{ width: "100%", objectFit: "cover", height: "var(--hero-height)" }}
         strength={150}
       >
         <div className="Main-hero-part">
@@ -71,85 +67,55 @@ function HomeHero() {
   );
 }
 
-const Home = () => {
+export default function Home() {
   return (
-    <div>
-      <HomeHero />
-      {/*End hero-section*/}
-
-      {/*About us section*/}
-      <div className="about-us">
+    <>
+      <main className="home-page">
+        <HomeHero />
         <Statistics />
         <AboutInfo />
-      </div>
-      {/* End About Us section */}
 
-      {/*Projects section*/}
-      <div className="projects">
-        <div className="project-main-title">
-          <h1>OUR PROJECTS</h1>
-        </div>
-        <div className="cards">
-          <ProjectBigCard
-            bgImg={IMAGES.sabatierImg}
-            title="Sabatier Fuel Plant"
-            link="sabatier"
-            desc="The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture."
-          />
-          <ProjectBigCard
-            bgImg={IMAGES.marsChamber}
-            title="Mars Chamber"
-            link="Chamber"
-            desc="The Martian Atmospheric Simulation Chamber (MASC) is a completed project that built a chamber for testing products in simulated Martian low-temperature and low-pressure conditions."
-          />
-        </div>
-      </div>
-      {/*end projects section*/}
-
-      {/* Sponsors sections */}
-      <div className="mb-16">
-        <div className="sponsors-part">
-          <h1 className="text-center">OUR SUPPORTERS</h1>
-          <p>
-            Thank you! We rely heavily on the support to industry and community
-            partners like all those listed on this page. Their generosity has
-            allowed us to achieve more that any of us thought possible.
-          </p>
-          <div className="buttons">
-            <CustomButtonDown
-              target_link="/sponsors"
-              text={"Learn More"}
-              color={"startingred"}
-            />
-            <CustomButton
-              target="_blank"
-              target_link="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316"
-              text={"Sponsor Us"}
-              color={"red"}
-            />
+        <section className="home-projects section-space">
+          <div className="site-width">
+            <div className="section-heading">
+              <h2>Our projects</h2>
+              <a className="text-link" href="/projects">View all projects</a>
+            </div>
+            <div className="home-project-grid">
+              <ProjectBigCard
+                bgImg={IMAGES.sabatierImg}
+                title="Sabatier Fuel Plant"
+                link="/sabatier"
+                desc="Designing a full-scale plant to manufacture rocket propellant on Mars."
+              />
+              <ProjectBigCard
+                bgImg={IMAGES.marsChamber}
+                contain
+                title="Mars Chamber"
+                link="/chamber"
+                desc="A chamber that recreates Martian temperatures and pressures for testing on Earth."
+              />
+            </div>
           </div>
-        </div>
+        </section>
 
-        <div className="slider-box">
-          <SponsorsSlider/>
-        </div>
-      </div>
-      {/*End sponsors section*/}
-
-      {/*Contacts footer*/}
-      <div className="contact-us">
-        <Contacts bgcolor={"red-footer"} />
-      </div>
-
-      <div
-        className="text-center p-3 text-white"
-        style={{ backgroundColor: "black" }}
-      >
-        © 2025 Copyright: UBCmarscolony.com
-      </div>
-      {/*end contacts section*/}
-    </div>
+        <section className="home-supporters section-space">
+          <div className="site-width">
+            <div className="supporters-intro">
+              <h2>Our supporters</h2>
+              <div>
+                <p>Our industry and community partners make this work possible. Thank you for supporting the team.</p>
+                <div className="site-actions">
+                  <a className="site-button" href="/sponsors">Become a sponsor</a>
+                  <a className="text-link" href="https://donate.give.ubc.ca/page/80953/donate/1?transaction.dirgift=UBC+Mars+Colony%20G2316" target="_blank" rel="noreferrer">Donate</a>
+                </div>
+              </div>
+            </div>
+            <SponsorsSlider />
+          </div>
+        </section>
+      </main>
+      <Contacts />
+    </>
   );
-};
-
-export default Home;
+}

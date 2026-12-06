@@ -13,18 +13,6 @@ html {
   --imp-text-color: #ffffff;
 }
 
-.nav-brand {
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-}
-
-.nav-logo {
-  width: 170px;
-  max-width: 100%;
-  height: auto;
-}
-
 @font-face {
   font-family: "video-game";
   src: url(./Assets/GN-Koharuiro_Sunray.ttf) format("truetype");
@@ -41,136 +29,6 @@ html {
   font-display: swap;
   unicode-range: U+0000-00FF, U+2000-206F;
 }
-
-.project-main-title{
-  margin: 2rem;
-  display: flex;
-  align-items: center;
-}
-
-.project-main-title h1{
-  font-size: 3rem;
-}
-
-.coolLink {
-  color: #fff !important;
-  text-transform: uppercase;
-  text-decoration: none;
-  letter-spacing: 0.15em;
-
-  display: inline-block;
-  position: relative;
-}
-
-.coolLink:after {
-  background: none repeat scroll 0 0 transparent;
-  bottom: 0;
-  content: "";
-  display: block;
-  height: 2px;
-  left: 50%;
-  position: absolute;
-  background: #fff;
-  transition: width 0.3s ease 0s, left 0.3s ease 0s;
-  width: 0;
-}
-.coolLink:hover:after {
-  width: 100%;
-  left: 0;
-}
-
-/* --------- */
-/* Navbar Section  */
-/* --------- */
-
-/*
-@media screen and (max-width: 820px) {
-  .navbar {
-    padding: 1rem 2rem !important;
-    font-size: 1.4rem !important;
-    background-color: #212529 !important;
-    color: white !important
-  }
-
-  .navbar-nav .nav-item {
-    display: none !important;
-    //color: white !important 
-  }
-
-  .btn-14-n {
-    display: none;
-  }
-
-  .projects {
-    flex-direction: column;
-  }
-
-  .cards {
-    flex-direction: column;
-  }
-
-  .project-card-main {
-    width: 100%;
-  }
-
-  .project-main-title {
-    margin: 1rem;
-    justify-content: center;
-  }
-
-  .project-main-title h1 {
-    font-size: 2rem;
-    text-align: center;
-  }
-
-  .project-card-main .clickable {
-    height: 300px;
-  }
-
-  .contact-us .red-footer footer{
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-  }
- 
-
-  .red-footer footer .vl {
-    margin: 0 !important;
-    padding: 0 !important;
-    height: auto;
-  }
-
-  .red-footer footer .p-4 {
-    padding: 0.5rem !important;
-  }
-}
-
-.navbar-logo {
-  margin-top: 10px;
-  font-size: 20px;
-}
-
-.offcanvas.offcanvas-end {
-  width: 50%;
-}
-*/
-
-
-@media screen and (max-width: 767px) {
-  .coolLink {
-    color: black !important;
-  }
-
-  .coolLink:after {
-    background: black !important;
-  }
-
-  .offcanvas.offcanvas-end {
-    width: 50%;
-  }
-
-}
-
 
   @media screen and (max-width: 750px) {
     .navbar-logo {
@@ -216,25 +74,6 @@ html {
   box-shadow: 0 4px 4px 5px rgba(72, 72, 72, 0.57) !important;
 }
 
-.containerr {
-  position: relative;
-  text-align: center;
-  color: white;
-  font-family: "video-game", "Arial Black", Arial, sans-serif;
-  font-size: 1rem;
-}
-
-.centered {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-.stretch {
-  object-fit: cover;
-  height: 370px;
-  width: 100%;
-}
 .bg-daark {
   --bs-bg-opacity: 1;
   background-color: #202020 !important;
@@ -243,37 +82,6 @@ html {
 .text-whitee {
   --bs-text-opacity: 1;
   color: white !important;
-}
-
-/* vertical lines in footer */
-.vl {
-  border-left: 1px solid white;
-  height: 150px;
-}
-
-.sponsors-part {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 8rem 8rem 4rem 8rem;
-}
-
-.sponsors-part h1 {
-  font-size: 4rem;
-  font-weight: bolder;
-}
-
-.sponsors-part p {
-  font-size: 1.3rem;
-  text-align: center;
-  width: 75%;
-}
-
-.sponsors-part .buttons {
-  display: flex;
-  gap: 1rem;
 }
 
 .sliders {
@@ -339,14 +147,6 @@ html {
   .sponsors-slide + .sponsors-slide {
     display: none;
   }
-}
-
-.slider-box {
-  background: linear-gradient(
-    to right,
-    rgba(255, 255, 255, 0.04) 0%,
-    rgb(255, 255, 255) 100%
-  );
 }
 
 /* skill */
@@ -426,25 +226,6 @@ html {
   color: white;
 }
 
-.projects {
-  background: #202020;
-  color: white;
-  text-align: center;
-  display: flex;
-  max-width: 100%;
-  overflow-x: scroll;
-}
-
-
-.cards {
-  display: flex;
-}
-
-.red-footer{
-  background: url("./images/mars-bg.webp");
-  color: white;
-  padding: 1rem;
-}
 .black-footer {
   background-color: #000000;
 
@@ -452,91 +233,6 @@ html {
 }
 
 /*This Part is for ALL OF THE mobile view*/
-
-@media screen and (max-width: 540px){
-  .main-hero-text-part {
-    width: 100%;
-  }
-
-  .Description {
-    font-size: 1rem;
-    width: 100%;
-  }
-
-  .text-part-container {
-    padding: 10rem 0 0 0;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-
-  .hero-title {
-    text-align: center;
-  }
-
-  .statistics-container {
-    padding-top: 1rem;
-    margin: 0;
-  }
-
-  .statistics-number {
-    font-size: 1.5rem;
-  }
-
-  .about-informations {
-    padding-top: 3rem;
-    justify-content: normal;
-    height: auto;
-  }
-
-  .about-title {
-    flex-direction: column;
-  }
-
-  .big-title {
-    font-size: clamp(2.25rem, 8vw, 3rem);
-    text-align: center;
-  }
-
-  .sliding-img {
-    width: 100%;
-  }
-
-  .about-desc {
-    width: 100%;
-  }
-
-  .sponsors-part {
-    padding: 1rem;
-  }
-
-  .sponsors-part h1 {
-    font-size: clamp(2rem, 8vw, 3.25rem);
-    text-align: center;
-  }
-
-  .sponsors-part p {
-    width: 100%;
-    text-align: center;
-  }
-}
-
-.Projects-center {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 10rem;
-  background: #f0f0f0;
-}
-
-.card-containers {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20vh;
-  flex-wrap: wrap;
-}
 
 .item:hover {
   --expand: 1;
@@ -589,78 +285,6 @@ a {
   width: 256px;
 }
 
-
-
-.proj{
-  display: flex;
-  justify-content: center;
-  height: auto;
-  gap: 5rem;
-  flex-direction: row-reverse;
-  flex-wrap: wrap;
-}
-
-.proj-reversed{
-  display: flex;
-  justify-content: center;
-  height: auto;
-  gap: 5rem;
-  flex-direction: row;
-  flex-wrap: wrap;
-}
-
-.proj-text{
-  display: flex;
-  flex-direction: column;
-  width: 30%;
-}
-
-.proj-titles{
-  line-height: .3rem;
-}
-
-.proj-images{
-  border-radius: 1rem;
-  max-width: 480px;
-  max-height: 312px;
-  box-shadow: 8px 8px 16px 2px rgba(0,0,0,0.3);
-}
-
-.img-project{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  border-radius: 1rem;
-}
-
-.proj-description{
-  border-radius: 1rem;
-  width: 100%;
-}
-
-@media(max-width: 1120px) {
-  .proj-text {
-    width: 100%;
-  }
-  .proj {
-    gap: 1rem;
-  }
-  .proj-titles {
-    text-align: center;
-  }
-
-  .Projects-center {
-    padding: 1rem;
-  }
-  .proj-description {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-}
-
 #MarsChamber {
   width: 100%;
   height: 100vh;
@@ -680,122 +304,6 @@ a {
 }
 
 @media screen and (max-width: 768px) {
-  .nav-logo {
-    width: clamp(7rem, 26vw, 10.625rem);
-    max-width: 42vw;
-  }
-
-  .Main-hero-part {
-    height: auto;
-    min-height: 100vh;
-    min-height: 100svh;
-  }
-
-  .main-hero-text-part {
-    width: 100%;
-  }
-
-  .text-part-container {
-    height: auto;
-    min-height: 70vh;
-    padding: 7rem 1.25rem 2rem;
-  }
-
-  .static-hero picture img {
-    filter: brightness(0.8);
-  }
-
-  .static-hero .text-part-container {
-    min-height: 100vh;
-    min-height: 100svh;
-    align-items: center;
-    justify-content: flex-end;
-    padding-bottom: clamp(2rem, 9vh, 5rem);
-    text-align: center;
-  }
-
-  .hero-title {
-    font-size: clamp(2rem, 8vw, 3rem);
-    line-height: 1.15;
-  }
-
-  .Description {
-    font-size: clamp(1rem, 4vw, 1.25rem);
-    line-height: 1.5;
-  }
-
-  .projects {
-    flex-direction: column;
-    overflow-x: hidden;
-  }
-
-  .cards {
-    width: 100%;
-    flex-direction: column;
-  }
-
-  .project-card-main {
-    width: 100%;
-    min-height: 42vh;
-  }
-
-  .clickable {
-    height: auto;
-    min-height: 42vh;
-  }
-
-  .project-main-title {
-    margin: 1rem;
-    justify-content: center;
-  }
-
-  .project-main-title h1 {
-    font-size: clamp(2rem, 8vw, 3rem);
-    text-align: center;
-  }
-
-  .Projects-center {
-    padding: 1.25rem;
-  }
-
-  .card-containers {
-    width: 100%;
-    gap: 2rem;
-  }
-
-  .proj,
-  .proj-reversed {
-    width: 100%;
-    gap: 1.25rem;
-  }
-
-  .proj-text {
-    width: 100%;
-  }
-
-  .proj-images {
-    width: 100%;
-    max-height: none;
-  }
-
-  .img-project {
-    height: auto;
-    aspect-ratio: 3 / 2;
-  }
-
-  .sponsors-part {
-    padding: 2rem 1rem;
-  }
-
-  .sponsors-part h1 {
-    font-size: clamp(2rem, 8vw, 3.25rem);
-  }
-
-  .sponsors-part p {
-    width: 100%;
-    font-size: 1rem;
-    line-height: 1.5;
-  }
 
   .sponsors-slider {
     --sponsor-gap: 1.5rem;
@@ -844,42 +352,5 @@ a {
     width: 100%;
     max-width: 100%;
     min-width: 0 !important;
-  }
-}
-
-@media screen and (max-width: 540px) {
-  .about-informations {
-    height: auto;
-    padding: 2rem 1rem;
-  }
-
-  .about-title {
-    width: 100%;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .about-photo,
-  .sliding-img {
-    width: 100%;
-    max-width: 32rem;
-    height: auto;
-  }
-
-  .about-desc {
-    width: 100%;
-    padding: 1rem 0;
-  }
-
-  .sponsors-part .buttons {
-    width: 100%;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .red-footer .vl {
-    height: auto;
-    border-left: 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.5);
   }
 }

@@ -1,182 +1,85 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+.about-page {
+  padding-block: calc(var(--nav-height) + clamp(2rem, 6vw, 4.5rem)) var(--section-space);
 }
 
-.container-fluid {
-  padding-left: 0rem;
-  padding-right: 0rem;
+.about-page-header h1 {
+  margin: 0 0 clamp(1.25rem, 4vw, 2.5rem);
+  font: clamp(2.1rem, 5.5vw, 4rem)/1.05 "video-game", "Arial Black", sans-serif;
 }
 
-video {
-  margin-top: 67px;
-  object-fit: cover;
-  height: auto;
+.about-page-header img {
+  display: block;
   width: 100%;
-  max-width: 100%;
-  min-width: 0 !important;
-}
-
-.about-flexbox {
-  display: flex;
-  flex-direction: column;
-}
-
-.auction-card {
-  margin-bottom: 25px;
-}
-
-.auction-card .auction-img {
-  position: relative;
-  overflow: hidden;
-}
-
-.auction-card .auction-img img {
-  -webkit-transition: 0.4s;
-  transition: 0.4s;
-}
-
-.auction-card.style10 {
-  border-radius: 0 0px 0 0px;
-  padding: 4px 4px 4px;
-  -webkit-box-shadow: 0 0 25px rgba(0, 0, 0, 0.07);
-  box-shadow: 0 0 8px rgb(255, 142, 142);
-}
-
-.auction-card.style10 .auction-img {
-  border-radius: 0 0px 0 0px;
-}
-
-.auction-card.style10 .auction-img img {
-  border-radius: 0 0px 0 0px;
-}
-
-.auction-card.style10:hover .auction-img img {
-  -webkit-transform: scale(1.05);
-  transform: scale(1.05);
-}
-
-@media screen and (max-width: 768px) {
-  video {
-    margin-top: 0px;
-  }
-}
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-.container-fluid {
-  padding-left: 0rem;
-  padding-right: 0rem;
-}
-
-video {
-  margin-top: 67px;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  height: auto;
-  min-width: 100% !important;
+  object-position: center 48%;
+  background: #d9d9d9;
 }
 
-.auction-card {
-  margin-bottom: 25px;
+.about-section {
+  padding-block: clamp(1.75rem, 5vw, 3.5rem);
+  border-bottom: 1px solid var(--line);
 }
 
-.auction-card .auction-img {
-  position: relative;
-  overflow: hidden;
+.about-section:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
-.auction-card .auction-img img {
-  -webkit-transition: 0.4s;
-  transition: 0.4s;
+.about-section h2 {
+  color: var(--red-heading);
+  margin-bottom: 1.25rem;
 }
 
-.auction-card.style10 {
-  border-radius: 0 0px 0 0px;
-  padding: 4px 4px 4px;
-  -webkit-box-shadow: 0 0 25px rgba(0, 0, 0, 0.07);
-  box-shadow: 0 0 8px rgb(255, 142, 142);
+.about-mission,
+.about-values {
+  display: grid;
+  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
+  gap: 0.25rem 3rem;
 }
 
-.auction-card.style10 .auction-img {
-  border-radius: 0 0px 0 0px;
-}
-
-.auction-card.style10 .auction-img img {
-  border-radius: 0 0px 0 0px;
-}
-
-.auction-card.style10:hover .auction-img img {
-  -webkit-transform: scale(1.05);
-  transform: scale(1.05);
-}
-
-@media screen and (max-width: 768px) {
-  video {
-    margin-top: 0px;
-  }
-}
-* {
-  box-sizing: border-box;
+.about-mission p {
+  max-width: 43ch;
   margin: 0;
-  padding: 0;
+  font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+  line-height: 1.35;
 }
 
-.container-fluid {
-  padding-left: 0rem;
-  padding-right: 0rem;
+.about-values p {
+  max-width: 64ch;
+  color: var(--muted);
+  line-height: 1.65;
 }
 
-video {
-  margin-top: 67px;
+.about-values p:last-child {
+  margin-bottom: 0;
+}
+
+.competition-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.competition-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  height: auto;
-  min-width: 100% !important;
+  background: #d9d9d9;
 }
 
-.auction-card {
-  margin-bottom: 25px;
-}
+@media (max-width: 650px) {
+  .about-mission,
+  .about-values {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-.auction-card .auction-img {
-  position: relative;
-  overflow: hidden;
-}
+  .about-page-header img {
+    aspect-ratio: 3 / 2;
+  }
 
-.auction-card .auction-img img {
-  -webkit-transition: 0.4s;
-  transition: 0.4s;
-}
-
-.auction-card.style10 {
-  border-radius: 0 0px 0 0px;
-  padding: 4px 4px 4px;
-  -webkit-box-shadow: 0 0 25px rgba(0, 0, 0, 0.07);
-  box-shadow: 0 0 8px rgb(255, 142, 142);
-}
-
-.auction-card.style10 .auction-img {
-  border-radius: 0 0px 0 0px;
-  max-height: 373px;
-  min-height : 265px;
-  overflow: hidden;
-  object-fit: contain;
-}
-
-.auction-card.style10 .auction-img img {
-  border-radius: 0 0px 0 0px;
-}
-
-.auction-card.style10:hover .auction-img img {
-  -webkit-transform: scale(1.05);
-  transform: scale(1.05);
-}
-
-@media screen and (max-width: 768px) {
-  video {
-    margin-top: 0px;
+  .competition-photos {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

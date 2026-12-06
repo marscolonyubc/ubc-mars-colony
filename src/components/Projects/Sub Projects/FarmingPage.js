@@ -9,7 +9,7 @@ import {Badge} from "react-bootstrap";
 
 function FarmingPage(props) {
     return (
-        <div>
+        <div className="project-detail">
             <section id="sec-farming-title">
                 <div className="main-title-farming">
                     <div>
@@ -24,7 +24,7 @@ function FarmingPage(props) {
 
             <section id="sec-the-idea">
                 <div className="ideaInformations-farming">
-                    <h1 className="idea-title">THE IDEA</h1>
+                    <h1 className="idea-title">The idea</h1>
                     <div>
                         <p className="idea-text">Humans haven’t been to Mars yet, but we already know it will be a long trip.
                             The current proposed length of a crewed mission to Mars that minimizes energy required at launch 
@@ -46,13 +46,7 @@ function FarmingPage(props) {
                 <ProjectDetailsFarming/>
             </section>
 
-            <div className="contact-us">
-                <Contacts bgcolor={"red-footer"}/>
-            </div>
-
-            <div className="text-center p-3 text-white" style={{ backgroundColor: "black" }}>
-                © 2022 Copyright: UBCmarscolony.com
-            </div>
+            <Contacts />
         </div>
     );
 }

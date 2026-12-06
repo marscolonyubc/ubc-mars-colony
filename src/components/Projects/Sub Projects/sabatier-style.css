@@ -307,3 +307,56 @@
     }
 
 }
+.sabatier-timeline {
+    scroll-margin-top: var(--nav-height);
+    list-style: none;
+    margin-block: 0;
+    padding: 0;
+}
+
+.sabatier-timeline li {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    align-items: start;
+    gap: 1rem clamp(1.5rem, 5vw, 4rem);
+    padding-block: clamp(1.25rem, 4vw, 2.5rem);
+    border-bottom: 1px solid var(--line);
+}
+
+.sabatier-timeline li:last-child {
+    border-bottom: 0;
+}
+
+.sabatier-milestone-date {
+    color: var(--red-heading);
+    font-weight: 650;
+}
+
+.sabatier-milestone h3 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    font-weight: 700;
+}
+
+.sabatier-milestone p {
+    margin: 0 0 0.5rem;
+    max-width: 62ch;
+}
+
+.sabatier-timeline figure {
+    margin: 0;
+}
+
+.sabatier-timeline img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #f2f2f2;
+}
+
+@media (max-width: 650px) {
+    .sabatier-timeline li {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

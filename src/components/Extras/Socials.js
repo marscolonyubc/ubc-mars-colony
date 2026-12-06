@@ -8,9 +8,9 @@ import {
 } from 'react-icons/fa';
 import './socials.css';
 
-function Socials(props) {
+function Socials({ variant = "footer" }) {
     return (
-        <div className="footer-social-links">
+        <div className={`social-links social-links--${variant}`}>
             <a href="https://www.instagram.com/ubcmarscolony/?hl=en" title="Instagram" target="_blank" rel="noreferrer"><FaInstagram aria-hidden="true" /></a>
             <a href="https://www.linkedin.com/company/ubc-mars-colony/?originalSubdomain=ca" title="LinkedIn" target="_blank" rel="noreferrer"><FaLinkedinIn aria-hidden="true" /></a>
             <a href="https://www.facebook.com/ubcmarscolony/" title="Facebook" target="_blank" rel="noreferrer"><FaFacebookF aria-hidden="true" /></a>

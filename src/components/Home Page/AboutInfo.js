@@ -27,15 +27,18 @@ function AboutInfo() {
 
     const cover = <img className="sliding-img" src={teamPhoto} alt="UBC Mars Colony team" loading="lazy" decoding="async" />;
     return (
-        <div className="about-informations">
-            <div className="about-title">
-                <h1 className='big-title'>WHO<br/>ARE<br/>WE?</h1>
-                <div className="sliding-img about-slideshow" ref={slideArea}>
+        <section className="home-about section-space">
+            <div className="site-width home-about-layout">
+                <div className="home-about-copy">
+                    <h2>Who are we?</h2>
+                    <p>We are a UBC engineering design team working to make life on Mars sustainable. We build and test new technologies and bring STEM education to our local communities.</p>
+                    <a className="text-link" href="/about">Meet the team</a>
+                </div>
+                <div className="about-slideshow" ref={slideArea}>
                     <Suspense fallback={cover}>{loadSlider ? <AboutUsSlider /> : cover}</Suspense>
                 </div>
             </div>
-            <p className="about-desc">We are a design team focused on the goal of making life on Mars sustainable, while also expanding horizons in our local communities, through the technical innovations while nurturing growth and diversity in the next generation of STEM education.</p>
-        </div>
+        </section>
     );
 }
 

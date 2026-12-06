@@ -10,7 +10,7 @@ import ProjectStatus from "../ProjectStatus";
 
 function AirlockPage(props) {
     return (
-        <div>
+        <div className="project-detail">
             <section id="sec-airlock-title">
                 <div className="main-title-airlock">
                     <ProjectStatus ongoing={false}/>
@@ -21,7 +21,7 @@ function AirlockPage(props) {
 
             <section id="sec-the-idea">
                 <div className="ideaInformations-airlock">
-                    <h1 className="idea-title">THE IDEA</h1>
+                    <h1 className="idea-title">The idea</h1>
                     <div>
                         <p className="idea-text">The pressure on Mars is less than 1% of Earth's sea-level pressure.
                             The minimum pressure humans can survive at is about 50% of Earth's sea-level pressure, 
@@ -59,13 +59,7 @@ function AirlockPage(props) {
                 </div>
             </section>
 
-            <div className="contact-us">
-                <Contacts bgcolor={"red-footer"}/>
-            </div>
-
-            <div className="text-center p-3 text-white" style={{ backgroundColor: "black" }}>
-                © 2022 Copyright: UBCmarscolony.com
-            </div>
+            <Contacts />
         </div>
     );
 }

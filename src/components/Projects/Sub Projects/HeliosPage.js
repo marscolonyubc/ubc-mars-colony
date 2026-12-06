@@ -1,5 +1,6 @@
 import React from 'react';
-import IMAGES from "../../../images/images";
+import "./farming-helios-style.css";
+import Contacts from "../../Extras/Contacts";
 import items from "./heliosTimelineItems";
 import {Chrono} from "react-chrono";
 import ProjectDetails from "../ProjectDetails";
@@ -8,8 +9,8 @@ import {Badge} from "react-bootstrap";
 
 function HeliosPage(props) {
     return (
-        <div>
-            <section style={{background: IMAGES.heliosImg}} id="sec-helios-title">
+        <div className="project-detail">
+            <section id="sec-helios-title">
                 <div className="main-title">
                     <div>
                         <h4>
@@ -23,7 +24,7 @@ function HeliosPage(props) {
 
             <section id="sec-the-idea">
                 <div className="ideaInformations">
-                    <h1 className="idea-title">THE IDEA</h1>
+                    <h1 className="idea-title">The idea</h1>
                     <p className="idea-text">If we want to move away from using oil & gas as an energy source, 
                         we need some other source to move to. Helium-3 (He<sub>3</sub>) is one such possible energy source.
                         Future nuclear fusion reactors may be able to take advantage of He<sub>3</sub>, producing energy
@@ -42,6 +43,7 @@ function HeliosPage(props) {
                 <ProjectDetailsHelios/>
             </section>
 
+            <Contacts />
         </div>
     );
 }

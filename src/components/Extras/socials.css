@@ -1,60 +1,45 @@
-.footer-social-links{
-    font-size: 14px;
-    padding: 1rem 0;
+.social-links {
     display: flex;
-    z-index: 2;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
-.footer-social-links a{
-    width: 25px;
-    height: 25px;
+
+.social-links a {
     position: relative;
-    margin: 0 1rem;
-    display: inline-flex;
-    flex: 0 0 25px;
-    align-items: center;
-    justify-content: center;
-    color: #F7F7FF;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    color: #fff;
+}
 
-    -webkit-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -moz-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -o-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -ms-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
+.social-links--footer a {
+    width: clamp(44px, 13vw, 50px);
+    border: 1px solid #ffffffb3;
+    border-radius: 0.625rem;
 }
-.footer-social-links a svg {
-    display: block;
+
+.social-links--footer a:hover,
+.social-links--footer a:focus-visible {
+    border-color: currentColor;
+    background: #ffffff20;
 }
-.footer-social-links a:before{
-    content: "";
-    display: inline-block;
-    width: 100%;
-    height: 100%;
+
+.social-links--hero {
+    margin: 0 0 1rem;
+    gap: clamp(0.25rem, 1.1vw, 0.65rem);
+}
+
+.social-links--hero a::before {
     position: absolute;
-    top: 0;
-    left: 0;
-    pointer-events: none;
-    border: 1px solid #F7F7FF;
-
-    -webkit-border-radius: 2px;
-    -moz-border-radius: 2px;
-    border-radius: 2px;
-
-    -webkit-transform: rotate(45deg);
-    -moz-transform: rotate(45deg);
-    -o-transform: rotate(45deg);
-    -ms-transform: rotate(45deg);
+    inset: 7px;
+    border: 1px solid currentColor;
+    border-radius: 0.15rem;
     transform: rotate(45deg);
-
-    -webkit-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -moz-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -o-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    -ms-transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-    transition: all 0.17s cubic-bezier(0.300, 0.100, 0.580, 1.000);
-
+    content: "";
 }
-.footer-social-links a:hover{
-    color: black;
-}
-.footer-social-links a:hover:before{
-    background: #F7F7FF;
+
+.social-links--hero a:hover::before,
+.social-links--hero a:focus-visible::before {
+    background: #ffffff2e;
 }

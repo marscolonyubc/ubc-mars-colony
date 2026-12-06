@@ -24,3 +24,7 @@
 - Never add credentials, tokens, or other secrets to source files or commits.
 
 # MAKE SURE TO MAKE NO MISTAKES
+## Notes from Alan:
+* the branch "staging" corresponds to the staging website https://ubcmarscolony-staging.netlify.app/
+* and the main branch is https://ubcmarscolony.com/
+* note that there are no protections on these branches, so do not delete the staging branch and be careful about pushing to main

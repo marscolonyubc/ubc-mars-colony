@@ -1,3 +1,12 @@
+import sab1 from "../../../images/sabatierPage/timeline/sab1.webp";
+import sab2 from "../../../images/sabatierPage/timeline/sab2.webp";
+import sab3 from "../../../images/sabatierPage/timeline/sab3.webp";
+import sab4 from "../../../images/sabatierPage/timeline/sab4.webp";
+import sab5 from "../../../images/sabatierPage/timeline/sab5.webp";
+import sab6 from "../../../images/sabatierPage/timeline/sab6.webp";
+import sab7 from "../../../images/sabatierPage/timeline/sab7.webp";
+import sab8 from "../../../images/sabatierPage/timeline/sab8.webp";
+
 const items = [
     {
         title: "August 2019",
@@ -5,7 +14,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/5Y4nsQ2/sab1.jpg"
+                url: sab1
             },
             type: "IMAGE"
         },
@@ -19,7 +28,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/tPjD8ct/sab2.jpg"
+                url: sab2
             },
             type: "IMAGE"
         },
@@ -32,7 +41,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/Jvhv2GJ/sab3.jpg"
+                url: sab3
             },
             type: "IMAGE"
         },
@@ -45,7 +54,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/74Yp4Jg/sab4.jpg"
+                url: sab4
             },
             type: "IMAGE"
         },
@@ -59,7 +68,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/GdSrZHy/sab5.jpg"
+                url: sab5
             },
             type: "IMAGE"
         },
@@ -69,7 +78,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/x10m7gQ/sab6.png"
+                url: sab6
             },
             type: "IMAGE"
         },
@@ -84,7 +93,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/RNm7FXb/sab7.jpg"
+                url: sab7
             },
             type: "IMAGE"
         },
@@ -97,7 +106,7 @@ const items = [
         media: {
             name: "Tape Experiment",
             source: {
-                url: "https://i.ibb.co/BKnnS2s/sab8.png"
+                url: sab8
             },
             type: "IMAGE"
         },

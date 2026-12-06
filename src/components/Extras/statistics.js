@@ -1,26 +1,22 @@
-import React from 'react';
-import {Col, Row} from "react-bootstrap";
-import './statistics.css';
+import "./statistics.css";
 
-function Statistics(props) {
+const statistics = [
+    ["100+", "Applicants"],
+    ["23", "Members"],
+    ["4", "Sub-teams"],
+];
+
+export default function Statistics() {
     return (
-        <div className="statistics-container">
-            <Row className="statistics-row1">
-                <Col>
-                    <h1 className="statistics-number">100+</h1>
-                    <h1 className="statistics-number">Applicants</h1>
-                </Col>
-                <Col>
-                    <h1 className="statistics-number">23</h1>
-                    <h1 className="statistics-number">Members</h1>
-                </Col>
-                <Col>
-                    <h1 className="statistics-number">4</h1>
-                    <h1 className="statistics-number">Sub-teams</h1>
-                </Col>
-            </Row>
+        <div className="home-statistics">
+            <dl className="site-width statistics-grid">
+                {statistics.map(([value, label]) => (
+                    <div key={label}>
+                        <dt>{label}</dt>
+                        <dd>{value}</dd>
+                    </div>
+                ))}
+            </dl>
         </div>
     );
 }
-
-export default Statistics;

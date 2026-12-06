@@ -1,16 +1,15 @@
-import React from 'react';
 import "./project-card.css";
 
-function ProjectBigCard(props) {
+export default function ProjectBigCard({ bgImg, desc, link, title, contain }) {
     return (
-        <div className="project-card-main">
-            <img className="project-card-image" src={props.bgImg} alt="" loading="lazy" decoding="async" />
-            <a href={props.link} className="clickable">
-                <p className="project-desc">{props.desc}</p>
-                <h1 className="project-name">{props.title}</h1>
+        <article className="home-project-card">
+            <a href={link}>
+                <img className={contain ? "project-image-contained" : undefined} src={bgImg} alt="" loading="lazy" decoding="async" />
+                <div className="home-project-copy">
+                    <h3>{title}</h3>
+                    <p>{desc}</p>
+                </div>
             </a>
-        </div>
+        </article>
     );
 }
-
-export default ProjectBigCard;

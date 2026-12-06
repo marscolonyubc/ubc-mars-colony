@@ -4,8 +4,7 @@ import "./TeamMem.css";
 
 function TeamMember(props) {
   return (
-    <div className="m-3">
-      <div className="team-card">
+    <article className="team-card">
         <div className="team-member-info">
           <h3>{props.name}</h3>
           <span className="member-title">{props.title}</span>
@@ -18,8 +17,7 @@ function TeamMember(props) {
             </a>
           </div>
         </div>
-      </div>
-    </div>
+    </article>
   );
 }
 export default TeamMember;

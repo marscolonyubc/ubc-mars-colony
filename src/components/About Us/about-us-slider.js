@@ -20,14 +20,17 @@ function AboutUsSlider() {
   const [swiper, setSwiper] = useState(null);
 
   useEffect(() => {
-    if (!swiper || !("IntersectionObserver" in window)) return;
+    if (!swiper || swiper.destroyed || !("IntersectionObserver" in window)) return;
+
+    const sliderElement = swiper.el;
+    if (!(sliderElement instanceof Element)) return;
 
     const observer = new IntersectionObserver(([entry]) => {
       if (swiper.destroyed) return;
       if (entry.isIntersecting) swiper.autoplay.start();
       else swiper.autoplay.stop();
     });
-    observer.observe(swiper.el);
+    observer.observe(sliderElement);
     return () => observer.disconnect();
   }, [swiper]);
 

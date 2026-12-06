@@ -1,80 +1,43 @@
-import React, { useState } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
-import Container from "react-bootstrap/Container";
-
-import { Link } from "react-router-dom";
-
-import { Styled } from "../Extras/styles";
-import navLogo from "../../images/newLogo.webp";
-import ApplyButton from "./applyButton.js";
 import Offcanvas from "react-bootstrap/Offcanvas";
+import { useLocation } from "react-router-dom";
+import navLogo from "../../images/newLogo.webp";
+import ApplyButton from "./applyButton";
 
-const NavBar = (props) => {
+const navLinks = [
+  ["/", "Home"],
+  ["/about", "About"],
+  ["/projects", "Projects"],
+  ["/sponsors", "Sponsors"],
+];
+
+export default function NavBar() {
+  const { pathname } = useLocation();
+
   return (
-    <>
-      {["md"].map((expand) => (
-        <Navbar
-          key={expand}
-          expand={expand}
-          className="mb-3 p-3 justify-center"
-          fixed={"top"}
-          variant={"dark"}
-          bg={"dark"}
-        >
-          <Container fluid>
-            {/* <Navbar.Brand href="/" className="nav-brand"> */}
-            <img src={navLogo} className="nav-logo" alt="logo" />
-
-            {/* <h2 className="navbar-logo">UBC MARS COLONY</h2> */}
-            {/* </Navbar.Brand> */}
-            <Navbar.Toggle aria-controls={`offcanvasNavbar-expand-${expand}`} />
-            <Navbar.Offcanvas
-              id={`offcanvasNavbar-expand-${expand}`}
-              aria-labelledby={`offcanvasNavbarLabel-expand-${expand}`}
-              placement="end"
-            >
-              <Offcanvas.Header closeButton>
-                {/* <Offcanvas.Title id={`offcanvasNavbarLabel-expand-${expand}`}> */}
-                {/* UBC Mars Colony */}
-                {/* </Offcanvas.Title> */}
-              </Offcanvas.Header>
-              <Offcanvas.Body>
-                <Nav className="align-items-center gap-5 justify-content-end flex-grow-1 pe-3">
-                  <Nav.Link href="/" className="coolLink">
-                    Home
-                  </Nav.Link>
-
-                  <Nav.Link href="/about" className="coolLink">
-                    About
-                  </Nav.Link>
-
-                  <Nav.Link href="/projects" className="coolLink">
-                    Projects
-                  </Nav.Link>
-
-                  <Nav.Link href="/sponsors" className="coolLink">
-                    Sponsors
-                  </Nav.Link>
-
-                  <Nav.Link href="/news" className="coolLink">
-                    News
-                  </Nav.Link>
-
-                  {/*Uncomment these  when recruitment opens and change
-                          the link as well as the one found in HomeTextPart*/}
-                  {<ApplyButton
-                    text={"Apply"}
-                    target_link="https://forms.gle/RgRZqEqwXWYuBBJM9"
-                  />}
-                </Nav>
-              </Offcanvas.Body>
-            </Navbar.Offcanvas>
-          </Container>
-        </Navbar>
-      ))}
-    </>
+    <Navbar expand="md" fixed="top" variant="dark" className="site-nav">
+      <div className="site-width nav-inner">
+        <Navbar.Brand href="/" className="nav-brand">
+          <img src={navLogo} className="nav-logo" alt="UBC Mars Colony home" width="540" height="187" />
+        </Navbar.Brand>
+        <Navbar.Toggle aria-controls="site-menu" label="Toggle navigation" />
+        <Navbar.Offcanvas id="site-menu" aria-labelledby="site-menu-title" placement="end" className="site-menu">
+          <Offcanvas.Header closeButton>
+            <Offcanvas.Title id="site-menu-title">Menu</Offcanvas.Title>
+          </Offcanvas.Header>
+          <Offcanvas.Body>
+            <Nav className="site-nav-links">
+              {navLinks.map(([href, label]) => (
+                <Nav.Link key={href} href={href} active={pathname === href} aria-current={pathname === href ? "page" : undefined}>
+                  {label}
+                </Nav.Link>
+              ))}
+              <ApplyButton text="Apply" target_link="https://forms.gle/RgRZqEqwXWYuBBJM9" />
+            </Nav>
+          </Offcanvas.Body>
+        </Navbar.Offcanvas>
+      </div>
+    </Navbar>
   );
-};
-
-export default Styled(NavBar);
+}

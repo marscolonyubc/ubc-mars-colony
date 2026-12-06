@@ -1,53 +1,18 @@
-import React from 'react';
-import CustomButton from "../Extras/CustomButton";
-import ProjectStatus from "./ProjectStatus";
-
-function FeaturedProject(props) {
-    if (props.reversed) {
-        return (
-            <div className="proj-reversed">
-                <div className="proj-images">
-                    <img loading="lazy" decoding="async" alt="" className="img-project" src={props.ImageLink}/>
-                </div>
-                <div className="proj-text">
-                    <div className="proj-titles">
-                        <ProjectStatus ongoing = {props.ongoing}/>
-                        <h1>{props.Title}</h1>
-                        <h5>{props.Subtitle}</h5>
-                    </div>
-                    <div className="proj-description">
-                        <hr/>
-                        <p>{props.desc}</p>
-                        <CustomButton text={"Learn more"}
-                                    color={"red"}
-                                    target_link={props.link}/>
-                    </div>
-                </div>
-
-            </div>
-        );
-    }
-    return (
-        <div className="proj">
-            <div className="proj-images">
-                <img loading="lazy" decoding="async" alt="" className="img-project" src={props.ImageLink}/>
-            </div>
-            <div className="proj-text">
-                <div className="proj-titles">
-                    <ProjectStatus ongoing = {props.ongoing}/>
-                    <h1>{props.Title}</h1>
-                    <h5>{props.Subtitle}</h5>
-                </div>
-                <div className="proj-description">
-                    <hr/>
-                    <p>{props.desc}</p>
-                    <CustomButton text={"Learn more"}
-                                  color={"red"}
-                                  target_link={props.link}/>
-                </div>
-            </div>
-        </div>
-    );
+export default function FeaturedProject({ Title, Subtitle, desc, ImageLink, link, ongoing, contain }) {
+  return (
+    <article className="project-list-item">
+      <a className="project-list-photo" href={link} aria-label={Title}>
+        <img className={contain ? "project-image-contained" : undefined} loading="lazy" decoding="async" alt="" src={ImageLink} />
+      </a>
+      <div className="project-list-copy">
+        <p className="project-list-status">{ongoing ? "Ongoing" : "Past project"}</p>
+        <h2>{Title}</h2>
+        <p className="project-list-subtitle">{Subtitle}</p>
+        <p>{desc}</p>
+        <a className="text-link" href={link} aria-label={`Learn more about ${Title}`}>
+          Learn more
+        </a>
+      </div>
+    </article>
+  );
 }
-
-export default FeaturedProject;

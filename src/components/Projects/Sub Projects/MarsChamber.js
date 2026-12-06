@@ -7,7 +7,7 @@ import Contacts from "../../Extras/Contacts";
 
 function MarsChamber(props) {
     return (
-        <div>
+        <div className="project-detail">
             <section id="MarsChamber">
                 <div className="main-title-airlock">
                     <ProjectStatus ongoing={false}/>
@@ -18,7 +18,7 @@ function MarsChamber(props) {
 
             <section id="sec-the-idea">
                 <div className="ideaInformations-airlock">
-                    <h1 className="idea-title">THE IDEA</h1>
+                    <h1 className="idea-title">The idea</h1>
                     <div>
                         <p className="idea-text">The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team has completed the Mars Atmosphere Simulation Chamber (MASC) for use in future experiments. The chamber simulates Martian pressure, temperature, and atmospheric conditions in a safe-sized environment.</p>
                     </div>
@@ -51,13 +51,7 @@ function MarsChamber(props) {
             {/*    </div>*/}
             {/*</section>*/}
 
-            <div className="contact-us">
-                <Contacts bgcolor={"red-footer"}/>
-            </div>
-
-            <div className="text-center p-3 text-white" style={{backgroundColor: "black"}}>
-                © 2024 Copyright: UBCmarscolony.com
-            </div>
+            <Contacts />
         </div>
     );
 }

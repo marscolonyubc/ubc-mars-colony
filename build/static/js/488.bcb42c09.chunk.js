@@ -1,2 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkmarscolony)?globalThis.webpackChunkmarscolony:globalThis.webpackChunkmarscolony=[]).push([[488],{2488(){new Map,new Date}}]);
-//# sourceMappingURL=488.bcb42c09.chunk.js.map

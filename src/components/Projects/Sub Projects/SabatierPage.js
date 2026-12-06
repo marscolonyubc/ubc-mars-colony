@@ -1,20 +1,16 @@
 import React from 'react';
 import "./sabatier-style.css";
 import items from "./sabatierTimelineItems";
-import {Chrono} from "react-chrono";
 import ProjectDetails from "../ProjectDetails";
 import Contacts from "../../Extras/Contacts";
 import {Badge} from "react-bootstrap";
 
 
-const iteems = [
-    { title: 'Timeline title 1', cardTitle: 'Card Title 1' },
-    { title: 'Timeline title 2', cardTitle: 'Card Title 2' },
-];
+const timeline = [...items].reverse();
 
-function SabatierPage(props) {
+function SabatierPage() {
     return (
-        <div>
+        <div className="project-detail">
             <section id="sec-sabatier-title">
                 <div className="main-title-airlock">
                     <div>
@@ -29,7 +25,7 @@ function SabatierPage(props) {
 
             <section id="sec-the-idea">
                 <div className="ideaInformations">
-                    <h1 className="idea-title">THE IDEA</h1>
+                    <h2 className="idea-title">The idea</h2>
                     <p className="idea-text">The unique atmospheric and geological features on Mars allow for in-situ
                         production of methalox (liquid methane-liquid oxygen) propellant, which would make Mars return
                         missions more feasible. Methalox is easier to handle and store compared to conventional liquid
@@ -41,38 +37,35 @@ function SabatierPage(props) {
             </section>
 
             <div className="title-seperator">
-                <h1>Details</h1>
+                <h2>Details</h2>
             </div>
 
             <section id="sec-details">
                 <ProjectDetails/>
             </section>
 
-            <div className="title-seperator">
-                <h1>Project Timeline</h1>
-            </div>
-
-
-            <Chrono
-                cardWidth={400}
-                items={[...items].reverse()}
-                mode={"VERTICAL_ALTERNATING"}
-                useReadMore={true}
-                hideControls={"true"}
-                mediaSettings={{ align: 'right', fit: 'contain' }}
-                theme={{
-                    primary: '#bb3b3b',
-                    secondary: 'white',
-                    cardBgColor: 'white',
-                    cardForeColor: 'black',
-                    titleColor: 'black',
-                    titleColorActive: '#bb3b3b',
-                }}
-            />
-
-            <div className="text-center p-3 text-white" style={{ backgroundColor: "black" }}>
-                © 2023 Copyright: UBCmarscolony.com
-            </div>
+            <section aria-labelledby="sabatier-timeline-title">
+                <div className="title-seperator">
+                    <h2 id="sabatier-timeline-title">Project timeline</h2>
+                </div>
+                <ol className="site-width sabatier-timeline">
+                    {timeline.map(({ title, cardTitle, cardDetailedText, media }) => (
+                        <li key={cardTitle}>
+                            <div className="sabatier-milestone">
+                                <p className="sabatier-milestone-date">{title}</p>
+                                <h3>{cardTitle}</h3>
+                                {cardDetailedText && <p>{cardDetailedText}</p>}
+                            </div>
+                            {media && (
+                                <figure>
+                                    <img src={media.source.url} alt={cardTitle} loading="lazy" decoding="async" />
+                                </figure>
+                            )}
+                        </li>
+                    ))}
+                </ol>
+            </section>
+            <Contacts />
         </div>
     );
 }
