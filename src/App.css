@@ -34,6 +34,19 @@ body {
   color: var(--ink);
 }
 
+.home-page {
+  --night: #08090d;
+}
+
+.home-page :is(.home-statistics, .home-about, .home-projects) {
+  background-color: var(--night);
+  background-image:
+    radial-gradient(1px 1px at 18px 22px, #ffffff85 98%, transparent),
+    radial-gradient(1px 1px at 83px 97px, #e4a18c75 98%, transparent),
+    radial-gradient(1.2px 1.2px at 158px 49px, #ffffff6b 98%, transparent);
+  background-size: 220px 170px;
+}
+
 .home-page h2,
 .interior-page h2 {
   margin: 0;

@@ -1,4 +1,4 @@
-import{i as e,n as t,r as n}from"./Badge-S4uR8Ru2.js";import{c as r,g as i}from"./index-Cdd5Koa9.js";var a=i();function o(){return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(`style`,{type:`text/css`,children:`
+import{i as e,n as t,r as n}from"./Badge-D36Vv5yQ.js";import{c as r,g as i}from"./index-B_bnW2CR.js";var a=i();function o(){return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(`style`,{type:`text/css`,children:`
     .nav-pills .nav-link.active {
       background-color: #bb3b3b;
       color: white;

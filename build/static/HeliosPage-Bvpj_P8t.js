@@ -1,4 +1,4 @@
-import{c as e,g as t,i as n,x as r}from"./index-Cdd5Koa9.js";/* empty css                             */import"./react-chrono.esm-D6a5g0D5.js";import"./ProjectDetails-BsHvbFGR.js";import{i,n as a,r as o,t as s}from"./Badge-S4uR8Ru2.js";r();var c=t();function l(){return(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)(`style`,{type:`text/css`,children:`.nav-pills .nav-link.active {
+import{c as e,g as t,i as n,x as r}from"./index-B_bnW2CR.js";/* empty css                             */import"./react-chrono.esm-lXP4ivxB.js";import"./ProjectDetails-DJSi3iOf.js";import{i,n as a,r as o,t as s}from"./Badge-D36Vv5yQ.js";r();var c=t();function l(){return(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)(`style`,{type:`text/css`,children:`.nav-pills .nav-link.active {
       background-color: #bb3b3b;
       color: white;
     }

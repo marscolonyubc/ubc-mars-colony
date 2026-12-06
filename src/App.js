@@ -12,6 +12,7 @@ import "./styles.css";
 const Projects = lazy(() => import("./components/Projects/Projects"));
 const About = lazy(() => import("./components/About Us/About"));
 const Sponserships = lazy(() => import("./components/Sponsorships/Sponserships"));
+const IacPapers = lazy(() => import("./components/Papers/IacPapers"));
 const SabatierPage = lazy(() => import("./components/Projects/Sub Projects/SabatierPage"));
 const FarmingPage = lazy(() => import("./components/Projects/Sub Projects/FarmingPage"));
 const AirlockPage = lazy(() => import("./components/Projects/Sub Projects/AirlockPage"));
@@ -37,6 +38,7 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/projects" element={<Projects />} />
               <Route path="/about" element={<About />} />
+              <Route path="/papers" element={<IacPapers />} />
 
               <Route path="/sponsors" element={<Sponserships />} />
               <Route path="/sabatier" element={<SabatierPage />} />
@@ -45,7 +47,7 @@ function App() {
               <Route path="/helios" element={<HeliosPage />} />
               <Route path="/chamber" element={<MarsChamber />} />
 
-              <Route path="/news" element={<Navigate to="/" replace />} />
+              <Route path="/news" element={<Navigate to="/papers" replace />} />
               <Route path="/UBC-Mars-Colony-at-Careers-in-Space" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>

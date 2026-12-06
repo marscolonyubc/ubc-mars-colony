@@ -10,6 +10,7 @@ const navLinks = [
   ["/about", "About"],
   ["/projects", "Projects"],
   ["/sponsors", "Sponsors"],
+  ["/papers", "IAC Papers"],
 ];
 
 export default function NavBar() {

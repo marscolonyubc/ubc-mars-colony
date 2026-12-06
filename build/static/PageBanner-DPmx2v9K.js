@@ -1,0 +1,1 @@
+import{a as e,g as t}from"./index-B_bnW2CR.js";var n=t();function r({title:t}){return(0,n.jsxs)(`header`,{className:`page-banner`,children:[(0,n.jsx)(`img`,{src:e,alt:``,fetchpriority:`high`}),(0,n.jsx)(`div`,{className:`site-width`,children:(0,n.jsx)(`h1`,{children:t})})]})}export{r as t};
