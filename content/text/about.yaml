@@ -1,0 +1,59 @@
+# ABOUT PAGE (/about). Team leads are in team.yaml.
+# "Past competitions" shows every photo in content/images/about/competitions/
+
+title: About the team
+team_photo: about/team-photo.webp
+
+mission_heading: Our mission
+mission: |
+  To innovate at the frontier of undergraduate engineering and design solutions for living on Mars.
+
+competitions_heading: Past competitions
+
+values_heading: Our values
+values: |
+  At UBC Mars Colony, safety is the most important value to uphold. All our members are properly trained and contribute to maintaining a physically and mentally safe work environment. We make sure that all our tasks and projects are conducted with safest procedures possible while making significant progress.
+
+  We promote technical and non-technical experiential learning. During their time at UBC Mars Colony, our members utilize problem-solving, teamwork, flexibility, critical thinking, and other relevant skills to make significant progress and ensure that our projects a success.
+
+  We strive to have great communication to collaborate as a team. For our projects to be completed on time and for our members to learn during the process, collaboration is key to deliver the best possible results and keep the team moving forward.
+
+  We facilitate Mars colonization and add value to the community through our activities. We participate in competitions such as the International Astronautical Congress (IAC) to present our paper on our main project and reach out to schools to get students interested in Mars colonization and the space industry.
+
+  We are open to all regardless of age (actual or perceived), ancestry, colour, family status, marital status, physical or mental disability, place of origin, political belief, race, religion, sex, sexual orientation, gender identity or expression, or criminal conviction unrelated to employment.
+
+team_heading: Team leadership
+
+faq_heading: Frequently asked questions
+faq:
+  - question: Do I have to be an engineering student to apply?
+    answer: |
+      No. We consider people from all backgrounds, the most important requirement is an eagerness to learn!
+
+  - question: Do we get paid?
+    answer: |
+      No. We are a passionate group of volunteers.
+
+  - question: Can I apply even though I'm in first year?
+    answer: |
+      Yes, first years are welcome to apply, there are first years who successfully join UBC Mars Colony every year.
+
+  - question: When are you open for applications?
+    answer: |
+      We have 2 recruitment sessions, one in September and the other in January. But we are always accepting applications. Please feel free to send to ubcmarscolony@gmail.com
+
+  - question: Can I join the team even though I'm not a UBC student?
+    answer: |
+      “Yes. However, this is limited to non-hands on activities. This is because UBC APSC is not able to grant the same safety insurance which typical UBC student members receive after their training. Activities such as simulations, CAD designs, and coding are allowed.
+
+  - question: How big is your team?
+    answer: |
+      We have around 30 members in our whole team divided into smaller sub-teams.
+
+  - question: How much time commitment?
+    answer: |
+      We have 5 hour minimum commitment in-person for general team members every Saturday.
+
+  - question: What positions are you recruiting for?
+    answer: |
+      The available opportunities are always changing, so please check back often on our social media and website.

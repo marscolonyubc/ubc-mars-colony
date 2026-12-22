@@ -1,0 +1,86 @@
+# PROJECT PAGE: ubcmarscolony.com/sabatier  (the web address is this file's name)
+
+order: 1        # position in the project lists
+ongoing: true    # true = "Ongoing", false = "Past project"
+
+# --- Shown on the Projects page ---
+title: Sabatier Fuel Plant
+tagline: The quest for fuel on Mars
+summary: |
+  The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture.
+cover_image: projects/sabatier/cover.webp
+
+# --- Shown on the home page (delete this line to remove the project from there) ---
+home_summary: Designing a full-scale plant to manufacture rocket propellant on Mars.
+
+# --- Shown on the project's own page ---
+page_title: |
+  SABATIER
+  FUEL PLANT
+page_tagline: The quest to make fuel on Mars
+idea_background: site/mars-horizon.webp
+
+idea: |
+  The unique atmospheric and geological features on Mars allow for in-situ production of methalox (liquid methane-liquid oxygen) propellant, which would make Mars return missions more feasible. Methalox is easier to handle and store compared to conventional liquid hydrogen propellant. For example, SpaceX has unveiled plans for a reusable launch vehicle, Starship, and the accompanying Mars mission architecture, which relies on in-situ propellant production to supply fuel for the trip back to Earth. Before such a system can be deployed on Mars, a feasibility study and rigorous tests at smaller scales must be conducted on Earth.
+
+details_heading: Details
+details:
+  - tab: Reactor core
+    text: |
+      The reactor core is where the actual reaction takes place and where methane is made. It is packed with either a ruthenium or nickel-based catalyst. There is a thermocouple to measure the temperature of the gases.
+
+  - tab: Preheater
+    text: |
+      In the current design, the heating is provided by a coil of nichrome wire, tightly wound around the tube and sandwiched in between two layers of exhaust tape, encased in 5 inches of housing insulation on all sides. The highest temperature we ran it to was 700-degree Celsius.
+
+  - tab: Control Systems
+    text: |
+      The control system is responsible for regulating and reporting all operation values. This includes the temperature of the system, the valves, and the mass flow controllers.
+
+  - tab: Mass Flow Controller
+    text: |
+      The MFCs regulate the mass which passes through it. Each controller is calibrated to each of the gases which are passing through it. The maximum flow rate of the controller is 2L/min.
+
+# Newest first. "image" and "text" are optional.
+timeline:
+  - date: Present day
+    title: CH4 Production Confirmation
+    image: projects/sabatier/timeline/methane-confirmation-team.webp
+    text: |
+      Dr. Jing He at Clean Energy Research Center was kind enough to analyze our gas sample using gas chromatography. With actual direct readings of methane, we were able to confirm that our reactor was producing methane.
+
+  - date: June 2022
+    title: First Drop of Water, Evidence of Methane
+    image: projects/sabatier/timeline/2022-06-ruthenium-catalyst.webp
+    text: |
+      Although just a few drops of water this suggested that there was indeed methane being produced in the reactor. This was the moment we knew we made methane.
+
+  - date: June 2022
+    title: Sabatier Reactor Simulation Final Version
+    image: projects/sabatier/timeline/2022-06-simulation-results.webp
+    text: |
+      The trilogy comes to an end. With plans of using ruthenium instead of the nickel catalyst, the kinetics of the code needed to be altered. It was only then we found out that the math in the code was incorrect the whole time. The simulation was corrected and validated against multiple other research papers.
+
+  - date: February 2022
+    title: Dry run test
+    image: projects/sabatier/timeline/2022-02-dry-run-test.webp
+
+  - date: December 2021
+    title: Preheater Final Testing
+    image: projects/sabatier/timeline/2021-12-preheater-final-test.webp
+
+  - date: August 2021
+    title: First MFC in-frame testing
+    image: projects/sabatier/timeline/2021-08-mass-flow-controller-test.webp
+    text: |
+      This image shows our very first in-frame mass flow controller tests. These mass flow controllers are able to accurately control the amount of reactant gases entering the test reactor.
+
+  - date: November 2019
+    title: Reactor Housing Frame
+    image: projects/sabatier/timeline/2019-11-reactor-housing-frame.webp
+    text: |
+      This image shows the reactor housing frame being completed. This housing frame is strong enough to carry at least 100kg of weight. It is still used for the test reactor system.
+
+  - date: August 2019
+    title: Sabatier Heating Tape Experiment
+    image: projects/sabatier/timeline/2019-08-heating-tape-experiment.webp

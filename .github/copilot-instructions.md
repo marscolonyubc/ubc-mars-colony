@@ -2,19 +2,19 @@
 
 ## Project overview
 
-- This repository is a Create React App single-page React site; it currently has no server-side API or database.
-- Main routes are in `src/App.js`; page components are under `src/components/`.
+- This repository is a single-page React site built with Vite; it has no server-side API or database.
+- Text, images and PDFs are in `content/`. Page components are in `src/pages/`, shared ones in `src/components/`, and routes in `src/App.jsx`. See the Structure section of `CLAUDE.md`.
 - The app uses Netlify SPA routing via `public/_redirects`.
 - Application submissions are intended to use a Google Form link supplied by the site owner. Do not build form storage or a backend unless asked.
 
 ## Local development
 
-- Install dependencies with `npm ci --legacy-peer-deps`. `react-gradient-progress` declares a React 16 peer dependency while this app uses React 18.
+- Install dependencies with `npm ci`.
 - Start the dev server with `npm start`; create a production build with `npm run build`.
 - Before starting another dev server, check whether a matching server is already responding and reuse it for browser checks. Reuse an existing project terminal/session when it is exposed to the available tools; otherwise, do not assume an unexposed VS Code terminal can be controlled.
 - `package-lock.json` and `yarn.lock` are both present. Prefer npm for the documented workflow, and keep both lockfiles consistent when changing dependencies.
 - `build/` is generated output and is tracked in Git. Make source changes rather than editing generated files directly.
-- The app uses `react-scripts` 5.0.1 and Swiper 8.x. The active carousel imports its modules using the Swiper 8 API; upgrade Swiper only when updating and testing those imports too.
+- The app uses Swiper 8.x. The carousel imports its modules using the Swiper 8 API; upgrade Swiper only when updating and testing those imports too.
 
 ## Change and Git workflow
 

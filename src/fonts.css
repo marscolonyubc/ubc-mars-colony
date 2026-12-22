@@ -1,0 +1,59 @@
+/* Barlow (SIL OFL 1.1, see fonts/barlow/OFL.txt): free DIN-style face close to SpaceX's D-DIN. */
+@font-face {
+  font-family: "Barlow";
+  src: url(./fonts/barlow/barlow-latin-400-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url(./fonts/barlow/barlow-latin-500-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url(./fonts/barlow/barlow-latin-600-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url(./fonts/barlow/barlow-latin-700-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url(./fonts/barlow/barlow-latin-800-normal.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+/* Only used for the home hero title ("UBC MARS COLONY"). */
+@font-face {
+  font-family: "video-game";
+  src: url(./fonts/hero-title/GN-Koharuiro_Sunray.ttf) format("truetype");
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "video-game";
+  src: url(./fonts/hero-title/GN-Koharuiro_Sunray-latin.woff2) format("woff2");
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F;
+}
+

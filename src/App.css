@@ -1,7 +1,13 @@
-/* "html body" outranks Bootstrap's later body font rule. */
+/* "html body" outranks Bootstrap's body and link rules, which load after this file. */
 html body {
   margin: 0;
+  background-color: var(--night);
+  color: var(--ink);
   font-family: var(--font-sans);
+}
+
+html body a {
+  color: #c7edef;
 }
 
 :root {
@@ -38,7 +44,8 @@ html body {
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
   --section-space: clamp(3rem, 7vw, 6.5rem);
   --nav-height: 4.5rem;
-  --hero-height: clamp(37rem, 83svh, 54rem);
+  /* Fills the whole screen, so the statistics only appear after scrolling. */
+  --hero-height: max(37rem, 100svh);
 }
 
 .site-width {
@@ -222,30 +229,6 @@ html body {
   background: #ffffff18;
 }
 
-.text-link {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  color: var(--red);
-  font-weight: 650;
-  text-decoration: underline;
-  text-underline-offset: 0.22em;
-}
-
-.text-link:hover {
-  color: var(--ink);
-}
-
-.interior-page .text-link,
-.project-detail .text-link {
-  color: var(--red-heading);
-}
-
-.interior-page .text-link:hover,
-.project-detail .text-link:hover {
-  color: #fff;
-}
-
 .section-heading {
   display: flex;
   flex-wrap: wrap;
@@ -345,11 +328,6 @@ html body {
   border-bottom: 1px solid var(--line);
 }
 
-.home-about .text-link,
-.home-projects .text-link {
-  color: var(--paper);
-}
-
 .home-project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -363,11 +341,14 @@ html body {
   margin-bottom: clamp(1.5rem, 4vw, 3rem);
 }
 
-/* Light theme: used for the home "Our supporters" band and the sponsors page. */
+/* Light theme: used for the reading pages (about, projects, papers, sponsors) and the home "Our supporters" band. */
 .light-theme {
   --ink: #1c1f26;
   --muted: #4b5262;
-  --line: #1c1f261f;
+  --line: #1c1f262e;
+  --surface: #e6e2db;
+  /* The usual heading red is too pale on a light background. */
+  --red-heading: #a93226;
   background: #f5f2ed;
   background-image: none;
   color: var(--ink);
@@ -537,7 +518,7 @@ html body {
 @media (max-width: 767px) {
   .App {
     --nav-height: 4rem;
-    --hero-height: clamp(33rem, 82svh, 46rem);
+    --hero-height: max(33rem, 100svh);
   }
 
   .site-nav .nav-logo {
@@ -653,143 +634,4 @@ html body {
   .supporters-intro {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-
-
-.project-detail {
-  padding-top: var(--nav-height);
-  background-color: var(--night);
-  background-image: var(--starfield);
-  background-size: var(--starfield-size);
-  background-repeat: repeat;
-  color: var(--ink);
-}
-
-.project-detail :is(#sec-sabatier-title, #sec-airlock-title, #sec-farming-title, #sec-helios-title, #MarsChamber) {
-  min-height: clamp(17rem, 35vw, 29rem);
-  height: auto;
-  align-items: flex-end;
-  padding: clamp(2rem, 5vw, 4.5rem) var(--gutter);
-  box-shadow: none;
-}
-
-.project-detail > section:first-child > div {
-  width: min(100%, 76rem);
-  margin-inline: auto;
-  padding: 0;
-  text-align: left;
-}
-
-.project-detail > section:first-child h1 {
-  margin-block: 0.5rem;
-  color: #f7f7f7;
-  font: var(--heading-weight) clamp(2.15rem, 5vw, 4.15rem)/1.05 var(--font-sans);
-  letter-spacing: -0.01em;
-  text-shadow: none;
-}
-
-.project-detail > section:first-child h3 {
-  margin: 0;
-  color: #f7f7f7;
-  font-size: clamp(1rem, 2vw, 1.25rem);
-  letter-spacing: 0;
-}
-
-.project-detail #sec-the-idea {
-  background-color: transparent;
-  background-image: var(--starfield);
-  background-size: var(--starfield-size);
-  background-repeat: repeat;
-}
-
-.project-detail #sec-sabatier-title + #sec-the-idea {
-  background:
-    linear-gradient(90deg, #040507f2 0%, #040507cc 55%, #04050780 100%),
-    #202020 url("./images/sabatierPage/sabatierbg.webp") center / cover;
-}
-
-.project-detail #sec-the-idea > div {
-  display: block;
-  width: min(100% - 2 * var(--gutter), 76rem);
-  margin-inline: auto;
-  padding: clamp(2rem, 5vw, 4rem) 0;
-  background: none;
-}
-
-.project-detail #sec-the-idea :is(h1, h2),
-.project-detail .title-seperator :is(h1, h2) {
-  margin: 0;
-  font: var(--heading-weight) clamp(1.7rem, 4vw, 2.65rem)/1.1 var(--font-sans);
-  letter-spacing: -0.01em;
-  text-align: left;
-  color: var(--ink);
-}
-
-.project-detail #sec-the-idea p {
-  display: block;
-  width: auto;
-  max-width: 72ch;
-  margin-bottom: 0;
-  padding: 0;
-  color: #f7f7f7;
-  font: 1.06rem/1.65 var(--font-sans);
-  text-align: left;
-}
-
-.project-detail #sec-the-idea :is(h1, h2) {
-  margin-bottom: 1rem;
-  color: var(--project-gold);
-}
-
-/* Section headings on project pages: a plain left-aligned title, no full-width bar. */
-.project-detail .title-seperator {
-  display: block;
-  width: min(100% - 2 * var(--gutter), 76rem);
-  min-height: 0;
-  height: auto;
-  margin-inline: auto;
-  padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(1rem, 2.5vw, 1.5rem);
-  border: 0;
-  background: none;
-}
-
-.project-detail .title-seperator :is(h1, h2) {
-  color: var(--ink);
-  font-size: clamp(1.6rem, 3.4vw, 2.3rem);
-}
-
-.project-detail .title-seperator :is(h1, h2)::after {
-  display: block;
-  width: 2.5rem;
-  height: 3px;
-  margin-top: 0.75rem;
-  background: var(--project-gold);
-  content: "";
-}
-
-.project-detail #sec-details {
-  width: min(100% - 2 * var(--gutter), 76rem);
-  margin-inline: auto;
-  padding: 0 0 clamp(2rem, 5vw, 4rem);
-}
-
-.project-detail > section:first-child .badge {
-  padding: 0.45em 0.9em;
-  font-size: 0.78rem;
-  font-weight: 850;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-
-.project-detail .nav-link {
-  color: var(--muted);
-}
-
-.project-detail .nav-link:hover {
-  color: var(--red-heading);
-}
-
-.project-detail .tab-content {
-  color: var(--ink);
-  line-height: 1.7;
 }

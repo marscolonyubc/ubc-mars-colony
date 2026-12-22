@@ -1,0 +1,228 @@
+.project-detail {
+  padding-top: var(--nav-height);
+  background-color: var(--night);
+  background-image: var(--starfield);
+  background-size: var(--starfield-size);
+  color: var(--ink);
+}
+
+/* Title over the project's cover image, darkened so the text stays readable. */
+.project-hero {
+  display: flex;
+  min-height: clamp(17rem, 35vw, 29rem);
+  align-items: flex-end;
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+  background: #000000b0 center / cover no-repeat;
+  background-blend-mode: overlay;
+  color: #f7f7f7;
+}
+
+.project-status {
+  display: inline-block;
+  padding: 0.45em 0.9em;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.09em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.project-status.is-ongoing {
+  background: #15803d;
+}
+
+.project-status.is-past {
+  background: #1d4ed8;
+}
+
+.project-hero h1 {
+  margin-block: 0.75rem 0.5rem;
+  font: var(--heading-weight) clamp(2.15rem, 5vw, 4.15rem)/1.05 var(--font-sans);
+  letter-spacing: -0.01em;
+  white-space: pre-line;
+}
+
+.project-tagline {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.project-idea {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.project-idea.has-image {
+  background:
+    linear-gradient(90deg, #040507f2 0%, #040507cc 55%, #04050780 100%),
+    #202020 var(--idea-image) center / cover;
+}
+
+.project-idea h2 {
+  margin: 0 0 1rem;
+  color: var(--project-gold);
+  font: var(--heading-weight) clamp(1.7rem, 4vw, 2.65rem)/1.1 var(--font-sans);
+  letter-spacing: -0.01em;
+}
+
+.project-idea p {
+  max-width: 72ch;
+  color: #f7f7f7;
+  font-size: 1.06rem;
+  line-height: 1.65;
+}
+
+.project-idea p:last-child {
+  margin-bottom: 0;
+}
+
+.project-section {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2rem, 5vw, 4rem);
+}
+
+.project-section > h2 {
+  margin: 0 0 clamp(1rem, 2.5vw, 1.5rem);
+  font: var(--heading-weight) clamp(1.6rem, 3.4vw, 2.3rem)/1.1 var(--font-sans);
+  letter-spacing: -0.01em;
+}
+
+.project-section > h2::after {
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-top: 0.75rem;
+  background: var(--project-gold);
+  content: "";
+}
+
+.project-section .nav-link {
+  color: var(--muted);
+}
+
+.project-section .nav-link:hover {
+  color: var(--red-heading);
+}
+
+.project-section .nav-pills .nav-link.active {
+  background: var(--red);
+  color: #fff;
+}
+
+.project-section .tab-content {
+  line-height: 1.7;
+}
+
+.project-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 51rem;
+  margin-inline: auto;
+}
+
+.project-gallery img {
+  width: 16rem;
+  border-radius: var(--radius);
+}
+
+.project-timeline {
+  --timeline-indent: 3rem;
+  position: relative;
+  scroll-margin-top: var(--nav-height);
+  list-style: none;
+  margin-block: 0;
+  padding: 1rem 0 1rem var(--timeline-indent);
+}
+
+.project-timeline::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.25rem;
+  width: 2px;
+  border-radius: 999px;
+  background: linear-gradient(var(--red-heading), var(--project-gold));
+  content: "";
+}
+
+.project-timeline li {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  align-items: start;
+  gap: 1rem clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(1rem, 3vw, 1.75rem);
+}
+
+.project-timeline li::before {
+  position: absolute;
+  top: calc(clamp(1rem, 3vw, 1.75rem) + 0.35rem);
+  left: -2.25rem;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid var(--night);
+  border-radius: 50%;
+  background: var(--project-gold);
+  box-shadow: 0 0 0 1px #ffffff55;
+  content: "";
+}
+
+.project-milestone {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--red-heading);
+  border-radius: var(--radius);
+  background: #ffffff08;
+}
+
+.project-milestone-date {
+  margin-bottom: 0.55rem;
+  color: var(--red-heading);
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-milestone h3 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-weight: 700;
+}
+
+.project-milestone p {
+  margin: 0 0 0.5rem;
+  max-width: 62ch;
+}
+
+.project-timeline figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.project-timeline img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--surface);
+}
+
+@media (max-width: 650px) {
+  .project-timeline li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-timeline figure {
+    grid-column: 1;
+  }
+}
+

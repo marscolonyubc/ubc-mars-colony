@@ -4,7 +4,7 @@
     "includes": [
       "src/**/*.js",
       "src/**/*.jsx",
-      "!src/components/Not Used/**"
+      "*.mjs"
     ]
   },
   "css": {

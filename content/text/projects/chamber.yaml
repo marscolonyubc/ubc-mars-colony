@@ -1,0 +1,22 @@
+# PROJECT PAGE: ubcmarscolony.com/chamber  (the web address is this file's name)
+
+order: 2        # position in the project lists
+ongoing: false   # true = "Ongoing", false = "Past project"
+
+# --- Shown on the Projects page ---
+title: Mars Chamber
+tagline: Test for Mars on Earth
+summary: |
+  The Martian Atmospheric Simulation Chamber (MASC) is a completed project that built a chamber for testing products in simulated Martian low-temperature and low-pressure conditions.
+cover_image: projects/chamber/cover.webp
+show_whole_image: true   # fit the whole picture in its box instead of cropping it
+
+# --- Shown on the home page (delete this line to remove the project from there) ---
+home_summary: A chamber that recreates Martian temperatures and pressures for testing on Earth.
+
+# --- Shown on the project's own page ---
+page_title: Mars Chamber
+page_tagline: Test for Mars, on Earth.
+
+idea: |
+  The worst time to test your expensive new technology for the first time is when its on a planet 250 million kilometers away with no hope of any repairs if anything is wrong. Being able to test small-scale technologies in the Martian atmosphere but in the comfort of your home planet is vital to making sure the developed technology works as intended when it gets to the lonely Red Planet. Our team has completed the Mars Atmosphere Simulation Chamber (MASC) for use in future experiments. The chamber simulates Martian pressure, temperature, and atmospheric conditions in a safe-sized environment.

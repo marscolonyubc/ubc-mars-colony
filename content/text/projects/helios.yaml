@@ -1,0 +1,32 @@
+# PROJECT PAGE: ubcmarscolony.com/helios  (the web address is this file's name)
+
+order: 5        # position in the project lists
+ongoing: false   # true = "Ongoing", false = "Past project"
+
+# --- Shown on the Projects page ---
+title: Helios
+tagline: Harvesting helium-3 from the Moon
+summary: |
+  The Moon is constantly bathed in a stream of Helium-3 coming from the Sun. He-3 is a clean fuel for nuclear fusion reactors, and this project set out to plan the harvest of this resource.
+cover_image: projects/helios/cover.webp
+
+# --- Shown on the project's own page ---
+page_title: Helios
+page_tagline: Can we extract sustainable energy from the moon?
+
+idea: |
+  If we want to move away from using oil & gas as an energy source, we need some other source to move to. Helium-3 (He₃) is one such possible energy source. Future nuclear fusion reactors may be able to take advantage of He₃, producing energy without producing radioactive material. However, there is very little He₃ available on Earth, and what little there is would require more energy to extract than its fusion would produce. The moon’s regolith, on the other hand, contains a much higher percentage of He₃ than found anywhere on Earth. A mining operation on the Moon might provide humanity with the energy source we need to move into the future, but a thorough feasibility study must be done on Earth to determine if such an effort is worth it.
+
+details_heading: Mining Operation Details
+details:
+  - tab: Extraction of Lunar Regolith
+    text: |
+      The first stage of a mining operation on the Moon would be the extraction and transportation of lunar regolith to a central processing facility. The HELIOS team presented their concept for an unmanned haulage vehicle at the International Astronautical Congress (2019) in Washington DC. The next step would have been to build a small test robot, but the project was stopped after IAC.
+
+  - tab: Liberation of Volatile Gases
+    text: |
+      The second stage of the operation would involve heating the regolith to release its volatile components, which include He₃ as well as helium-4, nitrogen, methane, hydrogen, carbon dioxide, carbon monoxide, and water. This stage was planned to be presented at a future conference.
+
+  - tab: Purifying He₃
+    text: |
+      The final stage of the operation is separating the He₃ from the other volatiles and preparing it for shipment to Earth. Additional revenue could be obtained by separating out the other volatiles. This stage was planned to be presented at a future conference.

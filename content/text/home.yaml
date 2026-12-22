@@ -1,0 +1,23 @@
+# HOME PAGE
+# The slideshow shows every photo in content/images/home-slideshow/
+# The projects shown here are the ones with a "home_summary" line in content/text/projects/
+
+intro: An engineering student team
+
+statistics:
+  - value: 100+
+    label: Applicants
+  - value: 23
+    label: Members
+  - value: 4
+    label: Sub-teams
+
+about_heading: Who are we?
+about: |
+  We are a UBC engineering design team working to make life on Mars sustainable. We build and test new technologies and bring STEM education to our local communities.
+
+projects_heading: Our projects
+
+supporters_heading: Our supporters
+supporters: |
+  Our industry and community partners make this work possible. Thank you for supporting the team.

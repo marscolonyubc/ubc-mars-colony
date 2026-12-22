@@ -1,0 +1,58 @@
+# TEAM LEADERSHIP (shown on the About page)
+# To add someone: copy a whole 4-line block, paste it below, and change the details.
+# Keep the spacing at the start of each line the same as its neighbours.
+
+captains:
+  - name: Ibaad Abro
+    role: Captain
+    email: iabro@student.ubc.ca
+    linkedin: https://www.linkedin.com/in/ibaadabro/
+
+  - name: Ryza Rueda
+    role: Captain
+    email: rrueda@student.ubc.ca
+    linkedin: https://www.linkedin.com/in/ryza-rueda
+
+team_leads:
+  - subteam: Chemical
+    members:
+      - name: Clement Yeung
+        role: Chemical Lead
+        email: clyeung@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/clement-ly-yeung-b056aa394/
+
+      - name: Gus Gracey
+        role: Chemical Lead
+        email: ggracey3@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/gus-gracey-4bb699382/
+
+  - subteam: Electrical
+    members:
+      - name: Cora Shao
+        role: Electrical Lead
+        email: corashao@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/cora-shao-ece/
+
+      - name: Alan Cheng
+        role: Electrical Lead
+        email: acheng84@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/alan-chengg/
+
+  - subteam: Mechanical
+    members:
+      - name: Amber Lee
+        role: Mechanical Lead
+        email: amlee27@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/amber-lee-8a327a302/
+
+      - name: Kevin Wong
+        role: Mechanical Lead
+        email: kwong002@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/kevinwong4947/
+
+  - subteam: Operations
+    members:
+      - name: Stephanie Qian
+        role: Operations Lead
+        email: sqian18@student.ubc.ca
+        linkedin: https://www.linkedin.com/in/stephanie-qian-020a74303/
