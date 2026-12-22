@@ -9,7 +9,8 @@ import SponsorsSlider from "../Sponsorships/SponsorsSlider";
 import { Parallax } from "react-parallax";
 import IMAGES from "../../images/images.js";
 import mobileHero from "../../images/main-bg-mobile.webp";
-import ProjectBigCard from "./ProjectBigCard";
+import ProjectRow from "./ProjectRow";
+import PlantSection from "../Plant/PlantSection";
 
 const ParticleBg = lazy(() => import("./ParticleBg"));
 const desktopMotionQuery =
@@ -74,6 +75,7 @@ export default function Home() {
         <HomeHero />
         <Statistics />
         <AboutInfo />
+        <PlantSection />
 
         <section className="home-projects section-space">
           <div className="site-width">
@@ -81,21 +83,7 @@ export default function Home() {
               <h2>Our projects</h2>
               <a className="site-button site-button-outline" href="/projects">View all projects</a>
             </div>
-            <div className="home-project-grid">
-              <ProjectBigCard
-                bgImg={IMAGES.sabatierImg}
-                title="Sabatier Fuel Plant"
-                link="/sabatier"
-                desc="Designing a full-scale plant to manufacture rocket propellant on Mars."
-              />
-              <ProjectBigCard
-                bgImg={IMAGES.marsChamber}
-                contain
-                title="Mars Chamber"
-                link="/chamber"
-                desc="A chamber that recreates Martian temperatures and pressures for testing on Earth."
-              />
-            </div>
+            <ProjectRow />
           </div>
         </section>
 

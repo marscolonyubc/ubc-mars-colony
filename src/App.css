@@ -38,7 +38,8 @@ html body {
   --gutter: clamp(1.25rem, 5vw, 4.5rem);
   --section-space: clamp(3rem, 7vw, 6.5rem);
   --nav-height: 4.5rem;
-  --hero-height: clamp(37rem, 83svh, 54rem);
+  /* Full screen: the fixed nav sits over the top of the hero */
+  --hero-height: 100vh;
 }
 
 .site-width {
@@ -350,12 +351,6 @@ html body {
   color: var(--paper);
 }
 
-.home-project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.25rem, 3vw, 2.5rem);
-}
-
 .supporters-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
@@ -363,11 +358,13 @@ html body {
   margin-bottom: clamp(1.5rem, 4vw, 3rem);
 }
 
-/* Light theme: used for the home "Our supporters" band and the sponsors page. */
+/* Light theme: used for the home "Our supporters" band and the About, Projects, Papers and Sponsors pages. */
 .light-theme {
   --ink: #1c1f26;
   --muted: #4b5262;
-  --line: #1c1f261f;
+  --line: #1c1f2633;
+  --red-heading: var(--red-bold);
+  --surface: #e4dfd7;
   background: #f5f2ed;
   background-image: none;
   color: var(--ink);
@@ -534,10 +531,15 @@ html body {
   }
 }
 
+@supports (height: 100svh) {
+  :root {
+    --hero-height: 100svh;
+  }
+}
+
 @media (max-width: 767px) {
   .App {
     --nav-height: 4rem;
-    --hero-height: clamp(33rem, 82svh, 46rem);
   }
 
   .site-nav .nav-logo {
@@ -649,7 +651,6 @@ html body {
 }
 
 @media (max-width: 650px) {
-  .home-project-grid,
   .supporters-intro {
     grid-template-columns: minmax(0, 1fr);
   }

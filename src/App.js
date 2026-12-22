@@ -15,6 +15,7 @@ const About = lazy(() => import("./components/About Us/About"));
 const Sponserships = lazy(() => import("./components/Sponsorships/Sponserships"));
 const IacPapers = lazy(() => import("./components/Papers/IacPapers"));
 const SabatierPage = lazy(() => import("./components/Projects/Sub Projects/SabatierPage"));
+const PlantProjectPage = lazy(() => import("./components/Projects/Sub Projects/PlantProjectPage"));
 const FarmingPage = lazy(() => import("./components/Projects/Sub Projects/FarmingPage"));
 const AirlockPage = lazy(() => import("./components/Projects/Sub Projects/AirlockPage"));
 const HeliosPage = lazy(() => import("./components/Projects/Sub Projects/HeliosPage"));
@@ -52,6 +53,8 @@ function App() {
 
               <Route path="/sponsors" element={<Sponserships />} />
               <Route path="/sabatier" element={<SabatierPage />} />
+              <Route path="/resm" element={<PlantProjectPage id="resm" />} />
+              <Route path="/mwe" element={<PlantProjectPage id="mwe" />} />
               <Route path="/farming" element={<FarmingPage />} />
               <Route path="/airlock" element={<AirlockPage />} />
               <Route path="/helios" element={<HeliosPage />} />

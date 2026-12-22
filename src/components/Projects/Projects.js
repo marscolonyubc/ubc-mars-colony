@@ -3,20 +3,32 @@ import PageBanner from "../Extras/PageBanner";
 import IMAGES from "../../images/images";
 import Contacts from "../Extras/Contacts";
 import FeaturedProject from "./FeaturedProject";
+import { PLANT_PROJECTS } from "../Plant/plantProjects";
 import "./Projects.css";
 
 const Projects = () => {
   return (
     <>
-      <main className="interior-page">
-        <PageBanner title="Our projects" />
+      <main className="interior-page light-theme">
+        <PageBanner title="Our projects" toLight />
         <div className="site-width project-list section-space">
-          <FeaturedProject Title={"Sabatier Fuel Plant"}
+          {[PLANT_PROJECTS.resm, PLANT_PROJECTS.mwe].map((p) => (
+            <FeaturedProject key={p.id}
+                             Title={p.name}
+                             Subtitle={p.fullName}
+                             desc={p.summary}
+                             ImageLink={p.img}
+                             link={p.link}
+                             ongoing={p.ongoing}
+            />
+          ))}
+          <FeaturedProject Title={"Sabatier Reactor"}
                            Subtitle={"The quest for fuel on Mars"}
-                           desc={"The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture."}
-                           ImageLink={IMAGES.sabatierImg}
+                           desc={"Our completed lab-scale reactor. Mass flow controllers feed it hydrogen and carbon dioxide, which react over a catalyst to make methane, the fuel half of methalox rocket propellant."}
+                           ImageLink={PLANT_PROJECTS.sabatier.img}
                            link="/sabatier"
-                           ongoing={true}
+                           ongoing={false}
+                           status={PLANT_PROJECTS.sabatier.status}
           />
           <FeaturedProject Title={"Mars Chamber"}
                            Subtitle={"Test for Mars on Earth"}

@@ -12,7 +12,7 @@ const competitionPhotos = [iac, pastCompetition2, pastCompetition3];
 export default function About() {
   return (
     <>
-      <main className="interior-page about-page">
+      <main className="interior-page light-theme about-page">
         <header className="site-width about-page-header">
           <h1>About the team</h1>
           <img src={teamPhoto} alt="UBC Mars Colony team" fetchpriority="high" />

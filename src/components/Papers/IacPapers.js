@@ -68,8 +68,8 @@ const conferences = [
 export default function IacPapers() {
   return (
     <>
-      <main className="interior-page iac-papers-page">
-        <PageBanner title="Papers" />
+      <main className="interior-page light-theme iac-papers-page">
+        <PageBanner title="Papers" toLight />
         <section className="site-width iac-archive section-space" aria-label="Conference papers">
           <p className="iac-archive-intro">
             Explore research UBC Mars Colony has presented at international conferences, including the

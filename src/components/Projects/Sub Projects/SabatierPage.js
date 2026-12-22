@@ -3,6 +3,7 @@ import "./sabatier-style.css";
 import items from "./sabatierTimelineItems";
 import ProjectDetails from "../ProjectDetails";
 import Contacts from "../../Extras/Contacts";
+import PlantSection from "../../Plant/PlantSection";
 import {Badge} from "react-bootstrap";
 
 
@@ -15,10 +16,10 @@ function SabatierPage() {
                 <div className="main-title-airlock">
                     <div>
                         <h4>
-                            <Badge pill bg="success">Ongoing</Badge>
+                            <Badge pill bg="success">Complete</Badge>
                         </h4>
                     </div>
-                    <h1> SABATIER <br/> FUEL PLANT</h1>
+                    <h1> SABATIER <br/> REACTOR</h1>
                     <h3><i>The quest to make fuel on Mars</i></h3>
                 </div>
             </section>
@@ -35,6 +36,8 @@ function SabatierPage() {
                         Mars, a feasibility study and rigorous tests at smaller scales must be conducted on Earth.</p>
                 </div>
             </section>
+
+            <PlantSection current="sabatier" title="Where Sabatier fits" />
 
             <div className="title-seperator">
                 <h2>Details</h2>

@@ -15,9 +15,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: #111827e8;
-  box-shadow: 0 1rem 2.5rem #0004;
-  backdrop-filter: blur(0.5rem);
+  background: #fff;
 }
 
 .iac-conference > summary {
@@ -54,7 +52,7 @@
 }
 
 .iac-conference > summary:hover {
-  background: #ffffff08;
+  background: #1c1f260a;
 }
 
 .iac-conference > summary h2 {
@@ -127,7 +125,6 @@
 .iac-paper p {
   max-width: 72ch;
   margin: 0 0 1.4rem;
-  color: var(--muted);
   line-height: 1.7;
 }
 

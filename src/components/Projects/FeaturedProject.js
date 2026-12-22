@@ -1,4 +1,4 @@
-export default function FeaturedProject({ Title, Subtitle, desc, ImageLink, link, ongoing, contain }) {
+export default function FeaturedProject({ Title, Subtitle, desc, ImageLink, link, ongoing, contain, status }) {
   return (
     <article className="project-list-item">
       <a className="project-list-photo" href={link} aria-label={Title}>
@@ -6,7 +6,7 @@ export default function FeaturedProject({ Title, Subtitle, desc, ImageLink, link
       </a>
       <div className="project-list-copy">
         <p className={`project-list-status ${ongoing ? "is-ongoing" : "is-past"}`}>
-          {ongoing ? "Ongoing" : "Past project"}
+          {status ?? (ongoing ? "Ongoing" : "Past project")}
         </p>
         <h2>{Title}</h2>
         <p className="project-list-subtitle">{Subtitle}</p>
