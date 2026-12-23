@@ -22,7 +22,7 @@
 | Sponsorship guide | Put the PDF in `content/pdfs/`, then update its name in `content/text/sponsors.yaml` |
 | Papers | Put the PDF in `content/pdfs/`, then copy an existing paper in `content/text/papers.yaml` |
 
-**To add a project,** copy a file in `content/text/projects/` and rename it. The file name becomes the web address: `rover.yaml` appears at `/rover`. Put its photos in `content/images/projects/rover/`; any in a `gallery` folder there are shown automatically.
+**To add a project,** copy a file in `content/text/projects/` and rename it. The file name becomes the web address: `sabatier.yaml` appears at `/sabatier`. Put its photos in `content/images/projects/sabatier/`; any in a `gallery` folder there are shown automatically.
 
 ### Editing text files
 
@@ -48,18 +48,17 @@ answer: |
 
 ## Set up your computer (once)
 
-1. Install [Node.js](https://nodejs.org/) (LTS version), [GitHub Desktop](https://desktop.github.com/) and [VS Code](https://code.visualstudio.com/).
+1. Install [Node.js](https://nodejs.org/) (LTS version) and [VS Code](https://code.visualstudio.com/).
 2. Ask a team lead for access to `marscolonyubc/ubc-mars-colony` on GitHub.
-3. In GitHub Desktop, choose **File → Clone repository** and pick it.
-4. Choose **Repository → Open in Visual Studio Code**. In VS Code, choose **Terminal → New Terminal** and run `npm ci`.
+3. Clone the repository by running `git clone https://github.com/marscolonyubc/ubc-mars-colony.git`
+4. Open **Visual Studio Code**, and open the folder containing the cloned repo. In VS Code, choose **Terminal → New Terminal** and run `npm ci`.
 
 ## Make a change
 
-1. In GitHub Desktop, switch to the **`staging`** branch and click **Fetch/Pull**.
+1. Use `git switch staging` to switch to the staging branch, and run `git pull` to sync with what's currently on the github.
 2. In the VS Code terminal, run `npm start`. The site opens in your browser and updates when you save a file.
 3. Make your change and look at it, including in a narrow, phone-sized window. Press **Ctrl + C** in the terminal to stop.
 4. Run `npm run check`. It should finish with `✓ built`.
-5. In GitHub Desktop, write a short summary, then **Commit** and **Push**.
 6. After a few minutes, check the test site. If it looks right, ask a team lead to merge `staging` into `main`, which updates the live site.
 
 > Never delete `staging`, and don't push straight to `main`.
@@ -67,7 +66,7 @@ answer: |
 ## If something goes wrong
 
 - **The page shows an error:** read the message. It names the file, and usually the line, to fix.
-- **You want to undo a change:** in GitHub Desktop, right-click the file and choose **Discard changes**.
+- **You want to undo a change:** you can revert to a specific commit, probably use AI to fix this. 
 - **`npm` isn't recognised:** install Node.js, then close and reopen VS Code.
 - **The site didn't update:** wait five minutes, then press **Ctrl + Shift + R**.
 
