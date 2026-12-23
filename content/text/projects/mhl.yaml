@@ -1,0 +1,26 @@
+# PROJECT PAGE: ubcmarscolony.com/mhl  (the web address is this file's name)
+# PLACEHOLDER TEXT: replace every "Lorem ipsum" paragraph and the cover picture with the real ones.
+
+order: 1        # position in the project lists
+ongoing: true    # true = "Ongoing", false = "Past project"
+short_name: MHL   # short name shown on badges
+featured: true   # shown first on the Projects page, with a "Sponsor this project" button
+
+# --- Shown on the Projects page ---
+title: Martian Heap Leach
+tagline: A column leach experiment
+summary: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+cover_image: projects/mhl/cover-placeholder.webp
+
+# --- Shown on the home page card (optional: without it the tagline is used) ---
+home_summary: A column leach experiment, and our newest project.
+
+# --- Shown on the project's own page ---
+page_title: Martian Heap Leach
+page_tagline: A column leach experiment
+
+idea: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

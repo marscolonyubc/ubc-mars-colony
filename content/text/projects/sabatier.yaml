@@ -1,7 +1,13 @@
 # PROJECT PAGE: ubcmarscolony.com/sabatier  (the web address is this file's name)
 
-order: 1        # position in the project lists
+order: 4        # position in the project lists
 ongoing: true    # true = "Ongoing", false = "Past project"
+short_name: Sabatier   # short name shown on badges and the fuel plant picture
+
+# --- Part of the fuel plant picture on the Projects page ---
+system_step: 3
+system_label: Hydrogen and CO₂ to methane
+system_role: Combines hydrogen from MWE with carbon dioxide from the Martian air to make methane fuel, and returns the leftover water to MWE.
 
 # --- Shown on the Projects page ---
 title: Sabatier Fuel Plant
@@ -10,7 +16,7 @@ summary: |
   The Sabatier Fuel Plant Project aims to propose plans for a full-scale propellant manufacturing plant based on SpaceX's Mars mission architecture.
 cover_image: projects/sabatier/cover.webp
 
-# --- Shown on the home page (delete this line to remove the project from there) ---
+# --- Shown on the home page card (optional: without it the tagline is used) ---
 home_summary: Designing a full-scale plant to manufacture rocket propellant on Mars.
 
 # --- Shown on the project's own page ---

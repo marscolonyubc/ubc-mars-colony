@@ -1,6 +1,6 @@
 # PROJECT PAGE: ubcmarscolony.com/chamber  (the web address is this file's name)
 
-order: 2        # position in the project lists
+order: 5        # position in the project lists
 ongoing: false   # true = "Ongoing", false = "Past project"
 
 # --- Shown on the Projects page ---
@@ -11,7 +11,7 @@ summary: |
 cover_image: projects/chamber/cover.webp
 show_whole_image: true   # fit the whole picture in its box instead of cropping it
 
-# --- Shown on the home page (delete this line to remove the project from there) ---
+# --- Shown on the home page card (optional: without it the tagline is used) ---
 home_summary: A chamber that recreates Martian temperatures and pressures for testing on Earth.
 
 # --- Shown on the project's own page ---

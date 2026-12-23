@@ -47,6 +47,7 @@ export default function HomeHero() {
           <a className="site-button site-button-outline" href={site.apply_link} target="_blank" rel="noreferrer">Apply now</a>
         </div>
       </div>
+      {home.hero_image_credit && <p className="hero-credit">{home.hero_image_credit}</p>}
     </div>
   );
 

@@ -1,6 +1,6 @@
 # PROJECT PAGE: ubcmarscolony.com/airlock  (the web address is this file's name)
 
-order: 4        # position in the project lists
+order: 7        # position in the project lists
 ongoing: false   # true = "Ongoing", false = "Past project"
 
 # --- Shown on the Projects page ---

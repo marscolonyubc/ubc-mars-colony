@@ -1,0 +1,1 @@
+import{C as e,l as t}from"./index-CzaMNlzv.js";var n=e();function r({title:e,toLight:r=!1}){return(0,n.jsxs)(`header`,{className:r?`page-banner banner-to-light`:`page-banner`,children:[(0,n.jsx)(`img`,{src:t(`site/mars-surface.webp`),alt:``,fetchpriority:`high`}),(0,n.jsx)(`div`,{className:`site-width`,children:(0,n.jsx)(`h1`,{children:e})})]})}export{r as t};

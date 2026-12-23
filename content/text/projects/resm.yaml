@@ -1,0 +1,30 @@
+# PROJECT PAGE: ubcmarscolony.com/resm  (the web address is this file's name)
+# PLACEHOLDER TEXT: replace every "Lorem ipsum" paragraph and the cover picture with the real ones.
+
+order: 2        # position in the project lists
+ongoing: true    # true = "Ongoing", false = "Past project"
+short_name: RESM   # short name shown on badges and the fuel plant picture
+
+# --- Part of the fuel plant picture on the Projects page ---
+system_step: 1   # 1 = first step of the fuel plant
+system_label: Solar power
+system_role: Collects sunlight and supplies the electricity that every other part of the plant runs on.
+
+# --- Shown on the Projects page ---
+title: Renewable Energy Source on Mars
+tagline: A solar power station for the fuel plant
+summary: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+cover_image: projects/resm/cover-placeholder.webp
+
+# --- Shown on the home page card (optional: without it the tagline is used) ---
+home_summary: A solar power station that keeps the fuel plant running.
+
+# --- Shown on the project's own page ---
+page_title: Renewable Energy Source on Mars
+page_tagline: A solar power station for the fuel plant
+
+idea: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

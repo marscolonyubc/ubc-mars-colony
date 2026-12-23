@@ -25,3 +25,14 @@ export const imagesInFolder = (folder) =>
 export const projects = Object.entries(projectFiles)
   .map(([path, project]) => ({ ...project, slug: path.split("/").pop().replace(".yaml", "") }))
   .sort((a, b) => a.order - b.order);
+
+/** Projects marked "featured: true", shown first on the Projects page. */
+export const featuredProjects = projects.filter((project) => project.featured);
+
+/** The parts of the fuel plant (projects with a "system_step"), in step order. */
+export const systemProjects = projects
+  .filter((project) => project.system_step && !project.featured)
+  .sort((a, b) => a.system_step - b.system_step);
+
+/** Every other project. */
+export const otherProjects = projects.filter((project) => !project.featured && !project.system_step);

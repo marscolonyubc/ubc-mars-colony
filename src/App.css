@@ -92,6 +92,15 @@ html body a {
   background: var(--nav-bg);
   color: #fff;
   border-bottom: 1px solid #ffffff29;
+  transition: transform 150ms ease-out;
+}
+
+/* Hidden at the top of the home page on wider screens; it comes back on scroll or when a keyboard user
+   tabs into it. On phones (below Bootstrap's md breakpoint) the bar always stays. */
+@media (min-width: 768px) {
+  .site-nav.navbar.site-nav-hidden:not(:focus-within) {
+    transform: translateY(-100%);
+  }
 }
 
 .site-nav .nav-inner {
@@ -155,6 +164,7 @@ html body a {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .site-nav.navbar,
   .site-nav-links .nav-link,
   .site-nav-links .nav-link::after {
     transition: none;
@@ -265,6 +275,16 @@ html body a {
   color: #f5f5f5;
 }
 
+.hero-credit {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin: 1.25rem 0 0;
+  color: #f5f5f5b3;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
 .hero-intro {
   margin-bottom: 0.8rem;
   font-size: clamp(0.86rem, 1.3vw, 1rem);
@@ -276,7 +296,7 @@ html body a {
 .hero-title {
   text-shadow: 2px 2px #670707;
   margin: 0 0 1rem;
-  font: clamp(2.5rem, 6vw, 5.4rem)/1.03 "video-game", "Arial Black", sans-serif;
+  font: clamp(3rem, 7.8vw, 7rem)/1.03 "video-game", "Arial Black", sans-serif;
 }
 
 .hero-title span {
@@ -326,12 +346,6 @@ html body a {
 
 .home-about {
   border-bottom: 1px solid var(--line);
-}
-
-.home-project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.25rem, 3vw, 2.5rem);
 }
 
 .supporters-intro {
@@ -625,12 +639,11 @@ html body a {
   }
 
   .hero-title {
-    font-size: clamp(2.35rem, 9.2vw, 4.25rem);
+    font-size: clamp(2.6rem, 10.5vw, 5rem);
   }
 }
 
 @media (max-width: 650px) {
-  .home-project-grid,
   .supporters-intro {
     grid-template-columns: minmax(0, 1fr);
   }

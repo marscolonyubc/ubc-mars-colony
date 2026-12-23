@@ -3,15 +3,16 @@ import home from "../../content/text/home.yaml";
 import site from "../../content/text/site.yaml";
 import Footer from "../components/Footer";
 import HomeHero from "../components/HomeHero";
+import ProjectRow from "../components/ProjectRow";
 import SponsorsSlider from "../components/SponsorsSlider";
 import Statistics from "../components/Statistics";
 import { Paragraphs } from "../components/Text";
-import { imagesInFolder, imageUrl, projects } from "../content";
+import { imagesInFolder, projects } from "../content";
 import "./Home.css";
 
 const PhotoSlideshow = lazy(() => import("../components/PhotoSlideshow"));
 const slideshowPhotos = imagesInFolder("home-slideshow");
-const homeProjects = projects.filter((project) => project.home_summary);
+const homeProjects = projects.filter((project) => project.show_on_home !== false);
 
 function AboutSection() {
   const slideArea = useRef(null);
@@ -56,26 +57,6 @@ function AboutSection() {
   );
 }
 
-function ProjectCard({ project }) {
-  return (
-    <article className="home-project-card">
-      <a href={`/${project.slug}`}>
-        <img
-          className={project.show_whole_image ? "project-image-contained" : undefined}
-          src={imageUrl(project.cover_image)}
-          alt=""
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="home-project-copy">
-          <h3>{project.title}</h3>
-          <p>{project.home_summary}</p>
-        </div>
-      </a>
-    </article>
-  );
-}
-
 export default function Home() {
   return (
     <>
@@ -90,12 +71,8 @@ export default function Home() {
               <h2>{home.projects_heading}</h2>
               <a className="site-button site-button-outline" href="/projects">View all projects</a>
             </div>
-            <div className="home-project-grid">
-              {homeProjects.map((project) => (
-                <ProjectCard key={project.slug} project={project} />
-              ))}
-            </div>
           </div>
+          <ProjectRow projects={homeProjects} label={home.projects_heading} />
         </section>
 
         <section className="home-supporters light-theme section-space">

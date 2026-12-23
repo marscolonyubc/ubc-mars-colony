@@ -1,6 +1,6 @@
 # PROJECT PAGE: ubcmarscolony.com/helios  (the web address is this file's name)
 
-order: 5        # position in the project lists
+order: 8        # position in the project lists
 ongoing: false   # true = "Ongoing", false = "Past project"
 
 # --- Shown on the Projects page ---

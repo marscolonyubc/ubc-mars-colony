@@ -7,7 +7,7 @@ import papersPage from "../content/text/papers.yaml";
 import team from "../content/text/team.yaml";
 import contentPlugin from "../vite-content-plugin.mjs";
 import App from "./App";
-import { imagesInFolder, projects } from "./content";
+import { imagesInFolder, projects, systemProjects } from "./content";
 import About from "./pages/About";
 import Papers from "./pages/Papers";
 import ProjectPage from "./pages/ProjectPage";
@@ -45,8 +45,8 @@ test("home page shows the title and the chosen projects, without animation on ph
   expect(container.querySelector(".static-hero picture source")).toHaveAttribute("srcset");
   expect(container.querySelector("canvas")).toBeNull();
   expect(container.querySelector(".photo-slideshow")).toBeNull();
-  expect(container.querySelectorAll(".home-project-card")).toHaveLength(
-    projects.filter((project) => project.home_summary).length,
+  expect(container.querySelectorAll(".project-tile")).toHaveLength(
+    projects.filter((project) => project.show_on_home !== false).length,
   );
   expectEveryImageToHaveAnAddress(container);
 });
@@ -90,12 +90,14 @@ test("sponsors page links the guide and shows every logo", () => {
   expect(container.querySelectorAll(".sponsors-slide:first-child img")).toHaveLength(imagesInFolder("sponsors").length);
 });
 
-test("projects page links to every project", () => {
+test("projects page links to every project, and the fuel plant picture links to each of its parts", () => {
   const { container } = render(<Projects />);
 
-  for (const { title, slug } of projects) {
-    expect(screen.getByRole("link", { name: `Learn more about ${title}` })).toHaveAttribute("href", `/${slug}`);
+  for (const { slug } of projects) {
+    expect(container.querySelector(`main a[href="/${slug}"]`)).not.toBeNull();
   }
+  expect(container.querySelectorAll(".plant-label")).toHaveLength(systemProjects.length);
+  expect(container.querySelectorAll(".system-step")).toHaveLength(systemProjects.length);
   expectEveryImageToHaveAnAddress(container);
 });
 
@@ -112,6 +114,9 @@ test.each(projects.map((project) => [project.slug, project]))("project page: %s"
   expect(screen.queryAllByRole("tab")).toHaveLength(project.details?.length ?? 0);
   expect(container.querySelectorAll(".project-timeline > li")).toHaveLength(project.timeline?.length ?? 0);
   expect(container.querySelector(".project-hero").style.backgroundImage).not.toContain("undefined");
+  expect(container.querySelector(".project-back")).toHaveAttribute("href", "/projects");
+  expect(container.querySelectorAll(".project-more .project-tile")).toHaveLength(projects.length - 1);
+  expect(container.querySelector(".project-plant") !== null).toBe(systemProjects.some((item) => item.slug === slug));
   expectEveryImageToHaveAnAddress(container);
 });
 

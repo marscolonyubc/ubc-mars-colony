@@ -1,8 +1,12 @@
 # HOME PAGE
 # The slideshow shows every photo in content/images/home-slideshow/
-# The projects shown here are the ones with a "home_summary" line in content/text/projects/
+# Every project in content/text/projects/ is shown here, in their "order".
+# To leave one off the home page, add "show_on_home: false" to its file.
 
 intro: An engineering student team
+
+# Small credit line in the corner of the big Mars picture at the top
+hero_image_credit: "Mars image: NASA/JPL-Caltech (Viking Orbiter mosaic)"
 
 statistics:
   - value: 100+

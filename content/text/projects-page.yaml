@@ -1,0 +1,42 @@
+# PROJECTS PAGE (ubcmarscolony.com/projects) and the links between project pages.
+# The projects themselves are the files in content/text/projects/.
+#  - "featured: true" puts a project at the top.
+#  - "system_step: 1, 2, 3" puts a project in the fuel plant section, in that order.
+#  - Every other project is listed at the bottom.
+
+title: Our projects
+
+featured_label: Featured project
+sponsor_button: Sponsor this project
+learn_more: Learn more
+
+system_heading: Making fuel on Mars
+system_intro: |
+  Three of our projects are parts of one plant. Sunlight powers it, Martian water and air go in, and rocket fuel and oxygen come out.
+system_hint: Select a part of the plant to open its project page.
+step_label: Step
+
+others_heading: Past projects
+
+# Small labels on the fuel plant picture (not links)
+plant_labels:
+  ice: Ice and water
+  co2: CO₂ from the air
+  storage: Methane and oxygen tanks
+  rocket: To the launch vehicle
+
+# Colour key under the fuel plant picture
+legend:
+  power: Power
+  water: Water
+  hydrogen: Hydrogen
+  oxygen: Oxygen
+  co2: Carbon dioxide
+  methane: Methane
+
+# On each project page
+back_link: All projects
+plant_heading: How it fits together
+previous_step: Previous step
+next_step: Next step
+more_projects: More projects

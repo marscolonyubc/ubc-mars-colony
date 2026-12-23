@@ -3,9 +3,12 @@ import Nav from "react-bootstrap/Nav";
 import Row from "react-bootstrap/Row";
 import Tab from "react-bootstrap/Tab";
 import { Navigate, useParams } from "react-router-dom";
+import page from "../../content/text/projects-page.yaml";
 import Footer from "../components/Footer";
+import FuelPlantRender from "../components/FuelPlantRender";
+import ProjectRow from "../components/ProjectRow";
 import { Paragraphs, Text } from "../components/Text";
-import { imagesInFolder, imageUrl, projects } from "../content";
+import { imagesInFolder, imageUrl, projects, systemProjects } from "../content";
 import "./ProjectPage.css";
 
 function DetailTabs({ details }) {
@@ -56,6 +59,44 @@ function Timeline({ milestones }) {
   );
 }
 
+/** For the fuel plant projects: the drawing with this part lit up, and links to the steps before and after. */
+function PlantSection({ slug }) {
+  const index = systemProjects.findIndex((project) => project.slug === slug);
+  if (index < 0) return null;
+  const previous = systemProjects[index - 1];
+  const next = systemProjects[index + 1];
+
+  return (
+    <section className="site-width project-section project-plant">
+      <h2>{page.plant_heading}</h2>
+      <p className="project-plant-role">
+        <Text>{systemProjects[index].system_role}</Text>
+      </p>
+      <FuelPlantRender projects={systemProjects} current={slug} />
+      <nav className="project-step-nav" aria-label={page.system_heading}>
+        {previous ? (
+          <a href={`/${previous.slug}`} className="is-previous">
+            <small>← {page.previous_step}</small>
+            <span>
+              {previous.short_name}: <Text>{previous.system_label}</Text>
+            </span>
+          </a>
+        ) : (
+          <span />
+        )}
+        {next && (
+          <a href={`/${next.slug}`} className="is-next">
+            <small>{page.next_step} →</small>
+            <span>
+              {next.short_name}: <Text>{next.system_label}</Text>
+            </span>
+          </a>
+        )}
+      </nav>
+    </section>
+  );
+}
+
 /** One page for every file in content/text/projects/. Sections without content are left out. */
 export default function ProjectPage() {
   const { slug } = useParams();
@@ -69,6 +110,9 @@ export default function ProjectPage() {
     <div className="project-detail">
       <header className="project-hero" style={{ backgroundImage: `url("${imageUrl(project.cover_image)}")` }}>
         <div className="site-width">
+          <a className="project-back" href="/projects">
+            ← {page.back_link}
+          </a>
           <span className={`project-status ${project.ongoing ? "is-ongoing" : "is-past"}`}>
             {project.ongoing ? "Ongoing" : "Past project"}
           </span>
@@ -86,6 +130,8 @@ export default function ProjectPage() {
           <Paragraphs>{project.idea}</Paragraphs>
         </div>
       </section>
+
+      <PlantSection slug={slug} />
 
       {project.details?.length > 0 && (
         <section className="site-width project-section">
@@ -111,6 +157,11 @@ export default function ProjectPage() {
           </div>
         </section>
       )}
+
+      <section className="project-section project-more">
+        <h2 className="site-width">{page.more_projects}</h2>
+        <ProjectRow projects={projects.filter((item) => item.slug !== slug)} label={page.more_projects} />
+      </section>
 
       <Footer />
     </div>

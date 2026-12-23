@@ -226,3 +226,83 @@
   }
 }
 
+
+/* Way back to the Projects page, above the title */
+.project-detail .project-back {
+  display: block;
+  width: fit-content;
+  margin-bottom: 1rem;
+  color: #f7f7f7;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.project-detail .project-back:is(:hover, :focus-visible) {
+  color: var(--project-gold);
+  opacity: 1;
+}
+
+/* Fuel plant projects: where this part sits in the plant */
+.project-plant-role {
+  max-width: 62ch;
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-size: 1.06rem;
+  line-height: 1.6;
+}
+
+.project-step-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.project-detail .project-step-nav a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: #ffffff0a;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 180ms ease, background 180ms ease;
+}
+
+.project-detail .project-step-nav a.is-next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.project-detail .project-step-nav a:is(:hover, :focus-visible) {
+  border-color: var(--project-gold);
+  background: #ffffff14;
+}
+
+.project-step-nav small {
+  color: var(--project-gold);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* The row of other projects at the bottom runs edge to edge */
+.project-more > h2.site-width {
+  margin-inline: auto;
+  margin-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-detail .project-step-nav a {
+    transition: none;
+  }
+}
